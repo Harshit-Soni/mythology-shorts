@@ -459,8 +459,8 @@
           "id": "vamana",
           "pose": "asking",
           "x": 0.46,
-          "y": 1.25,
-          "scale": 2.0,
+          "y": 0.98,
+          "scale": 2.4,
           "flip": false,
           "action": "still",
           "expression": "calm",
@@ -1236,8 +1236,8 @@
           "id": "bali",
           "pose": "kneeling-bowed",
           "x": 0.56,
-          "y": 1.0,
-          "scale": 1.7,
+          "y": 0.79,
+          "scale": 1.5,
           "flip": true,
           "action": "still",
           "expression": "calm",
@@ -1363,8 +1363,8 @@
           "id": "bali",
           "pose": "kneeling-bowed",
           "x": 0.56,
-          "y": 1.0,
-          "scale": 1.7,
+          "y": 0.79,
+          "scale": 1.5,
           "flip": true,
           "action": "still",
           "expression": "moved"
@@ -1620,39 +1620,39 @@
     "characters": [
       {
         "id": "vamana",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "standing": "new",
-          "walking": "new",
-          "asking": "new"
+          "standing": "library",
+          "walking": "library",
+          "asking": "library"
         }
       },
       {
         "id": "bali",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "standing": "new",
-          "enthroned": "new",
-          "giving": "new",
-          "arms-wide": "new",
-          "pouring-water": "new",
-          "resolute": "new",
-          "kneeling-bowed": "new"
+          "standing": "library",
+          "enthroned": "library",
+          "giving": "library",
+          "arms-wide": "library",
+          "pouring-water": "library",
+          "resolute": "library",
+          "kneeling-bowed": "library"
         }
       },
       {
         "id": "shukracharya",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "warning": "new",
-          "cursing": "new"
+          "warning": "library",
+          "cursing": "library"
         }
       },
       {
         "id": "vishnu",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "blessing": "new"
+          "blessing": "library"
         }
       }
     ],
@@ -1679,7 +1679,7 @@
       },
       {
         "id": "sutala",
-        "status": "new"
+        "status": "library"
       }
     ],
     "props": [
@@ -1689,11 +1689,11 @@
       },
       {
         "id": "trivikrama-step",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "alms-line",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "coins",
@@ -1701,7 +1701,7 @@
       },
       {
         "id": "trivikrama",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "throne-icon",
@@ -1709,7 +1709,7 @@
       },
       {
         "id": "vibhishana-leaving",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "shaap-stamp",

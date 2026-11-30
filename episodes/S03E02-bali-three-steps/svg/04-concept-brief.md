@@ -28,5 +28,5 @@ New looks with no approved precedent. Like S03E01, they're made in code from the
 - Bali's seven poses and his expressions, including a calm, firm close-up and kneeling with his head bowed. Vamana's three poses. Shukracharya, from the sage rig: an old guru in white, worried, then cursing. Vishnu blessing.
 - Sutala (a jewelled realm below the earth, lit by lamps), the giant's step, the line of people receiving gifts, and Vibhishana leaving.
 
-## Decisions
-*(to fill in after the owner picks)*
+## Decisions (owner, 2026-12-01)
+- **Bali A, Vamana A, Vishnu A, Trivikrama B**, as recommended. `make-cast.py` and `make-props.py` build them.

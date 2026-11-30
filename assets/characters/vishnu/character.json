@@ -1,0 +1,25 @@
+{
+  "id": "vishnu",
+  "divine": true,
+  "name": {
+    "en": "Vishnu",
+    "hi": "विष्णु"
+  },
+  "role": "The preserver",
+  "look": "Concept A: deep blue, four arms with conch and discus, a tall crown, yellow silk, halo.",
+  "sourceNotes": "Not to be mistaken for Krishna or Rama: four arms, discus, no peacock feather, no bow.",
+  "poses": [
+    "blessing"
+  ],
+  "appearsIn": [
+    "S03E02"
+  ],
+  "files": {
+    "blessing": "blessing.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "blessing": "right"
+  },
+  "notes": "Made in code by episodes/S03E02-bali-three-steps/svg/make-cast.py. Mirror with flip."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bali",
+  "divine": false,
+  "name": {
+    "en": "Bali (Mahabali)",
+    "hi": "बलि"
+  },
+  "role": "The generous asura king, grandson of Prahlada; a Chiranjeevi",
+  "look": "Concept A: warm skin, a tall gold crown, a curled moustache, red and gold. Never a monster.",
+  "sourceNotes": "Bhagavata 8.15-23; Valmiki 1.28. Colours are a design choice.",
+  "poses": [
+    "standing",
+    "enthroned",
+    "giving",
+    "arms-wide",
+    "pouring-water",
+    "resolute",
+    "kneeling-bowed"
+  ],
+  "appearsIn": [
+    "S03E02"
+  ],
+  "files": {
+    "arms-wide": "arms-wide.svg",
+    "enthroned": "enthroned.svg",
+    "enthroned__smile": "enthroned__smile.svg",
+    "giving": "giving.svg",
+    "kneeling-bowed": "kneeling-bowed.svg",
+    "kneeling-bowed__moved": "kneeling-bowed__moved.svg",
+    "pouring-water": "pouring-water.svg",
+    "resolute": "resolute.svg",
+    "standing": "standing.svg",
+    "standing__awed": "standing__awed.svg",
+    "standing__smile": "standing__smile.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "standing": "right",
+    "enthroned": "right",
+    "giving": "right",
+    "arms-wide": "right",
+    "pouring-water": "right",
+    "resolute": "right",
+    "kneeling-bowed": "right"
+  },
+  "notes": "Made in code by episodes/S03E02-bali-three-steps/svg/make-cast.py. Mirror with flip."
+}

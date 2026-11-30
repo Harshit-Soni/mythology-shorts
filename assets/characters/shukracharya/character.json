@@ -1,0 +1,28 @@
+{
+  "id": "shukracharya",
+  "divine": false,
+  "name": {
+    "en": "Shukracharya",
+    "hi": "शुक्राचार्य"
+  },
+  "role": "Bali's guru, of Bhrigu's line",
+  "look": "The sage rig: white cloth, white hair and beard.",
+  "sourceNotes": "Bhagavata 8.19.29-43, 8.20.14-15. Two eyes: the lost-eye story is a later telling.",
+  "poses": [
+    "warning",
+    "cursing"
+  ],
+  "appearsIn": [
+    "S03E02"
+  ],
+  "files": {
+    "cursing": "cursing.svg",
+    "warning": "warning.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "warning": "right",
+    "cursing": "right"
+  },
+  "notes": "Made in code by episodes/S03E02-bali-three-steps/svg/make-cast.py. Mirror with flip."
+}

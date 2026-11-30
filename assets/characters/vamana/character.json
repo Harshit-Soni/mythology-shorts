@@ -1,0 +1,31 @@
+{
+  "id": "vamana",
+  "divine": true,
+  "name": {
+    "en": "Vamana",
+    "hi": "वामन"
+  },
+  "role": "Vishnu as a dwarf brahmin boy",
+  "look": "Concept A: shyama blue-dark, saffron cloth, deerskin, sacred thread, topknot, parasol, water-pot; child size.",
+  "sourceNotes": "Bhagavata 8.18.2, 14-17, 23-25.",
+  "poses": [
+    "standing",
+    "walking",
+    "asking"
+  ],
+  "appearsIn": [
+    "S03E02"
+  ],
+  "files": {
+    "asking": "asking.svg",
+    "standing": "standing.svg",
+    "walking": "walking.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "standing": "right",
+    "walking": "right",
+    "asking": "right"
+  },
+  "notes": "Made in code by episodes/S03E02-bali-three-steps/svg/make-cast.py. Mirror with flip."
+}

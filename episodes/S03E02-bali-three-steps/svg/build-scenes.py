@@ -86,7 +86,7 @@ scenes = [sting,
  # 3 the boy at the yagna
  S('s03', 3, YG, light='dawn', narr=N(3), fx=[fire, embers(10)], chars=[VM('walking', 0.3, 0.84, 0.48, action='step-forward', expression='calm'), B('standing', 0.76, 0.84, 0.95, expression='calm')], text=title('The yagna', 'यज्ञ'),
    cam=zoom(1.0, 1.05, [0.45, 0.55]), cues=[title_in('yagna', 'यज्ञ'), cut('three', 'तीन', 's03b')], sfx=[snd('temple-bells', at=0.1, vol=0.35)], notes='The boy with umbrella, staff and water-pot walks in, shining. Bhag. 8.18.23-25.'),
- S('s03b', 3, YG, light='dawn', fx=[fire], chars=[VM('asking', 0.46, 1.25, 2.0, expression='calm', speaking=True)], cam=zoom(1.0, 1.06, [0.46, 0.4]),
+ S('s03b', 3, YG, light='dawn', fx=[fire], chars=[VM('asking', 0.46, 0.98, 2.4, expression='calm', speaking=True)], cam=zoom(1.0, 1.06, [0.46, 0.4]),
    notes='Close: three fingers raised. "Three steps, measured by my own feet." 8.19.16.'),
  # 4 "Only three steps?"
  S('s04', 4, YG, light='dawn', narr=N(4), fx=[fire], chars=[VM('standing', 0.28, 0.84, 0.48, expression='calm'), B('arms-wide', 0.7, 1.1, 1.65, expression='smile', speaking=True)], cam=zoom(1.0, 1.05, [0.6, 0.4]),
@@ -117,12 +117,12 @@ scenes = [sting,
  S('s09', 9, HS, variant='night', light='divine', narr=N(9), fx=[stars(40), glow(0.5, 0.3, 0.4, GOLD)], props=[P('trivikrama', 0.5, 0.5, 1.7, 'still')], chars=[B('standing', 0.5, 0.86, 0.34, flip=False, expression='awed')],
    cam=zoom(1.0, 1.05, [0.5, 0.5]), music=0.5, notes='The giant form, gentle, looks down at tiny Bali. "Where do I put my third step?" 8.21.29.'),
  # 10 on my head
- S('s10', 10, YG, light='divine', narr=N(10), fx=[rays(0.5, 0.0, '#FFE6B0'), glow(0.5, 0.3, 0.3, GOLD)], chars=[B('kneeling-bowed', 0.56, 1.0, 1.7, expression='calm', speaking=True)], cam=zoom(1.0, 1.06, [0.5, 0.45]),
+ S('s10', 10, YG, light='divine', narr=N(10), fx=[rays(0.5, 0.0, '#FFE6B0'), glow(0.5, 0.3, 0.3, GOLD)], chars=[B('kneeling-bowed', 0.56, 0.79, 1.5, expression='calm', speaking=True)], cam=zoom(1.0, 1.06, [0.5, 0.45]),
    sfx=[snd('temple-bells', at=0.2, vol=0.4)], music=0.4, notes='He kneels and bows his head; a soft light comes down toward him. He chose it. 8.22.2.'),
  # 11 Vishnu's words
  S('s11', 11, HS, light='divine', narr=N(11), fx=[rays(0.5, 0.3), glow(0.5, 0.4, 0.4, GOLD)], chars=[C('vishnu', 'blessing', 0.46, 1.4, 2.6, action='still', expression='smile', speaking=True)], cam=zoom(1.0, 1.06, [0.46, 0.36]),
    cues=[cut('everything', 'सब', 's11b')], sfx=[snd('shimmer-descend', at=0, vol=0.5)], music=0.8, notes='Vishnu in his own form, blessing, looking down at Bali. 8.22.33-35.'),
- S('s11b', 11, YG, light='divine', fx=[glow(0.5, 0.45, 0.3, GOLD)], chars=[B('kneeling-bowed', 0.56, 1.0, 1.7, expression='moved')], cam=zoom(1.0, 1.05), music=0.8, notes='Bali, looking up, moved.'),
+ S('s11b', 11, YG, light='divine', fx=[glow(0.5, 0.45, 0.3, GOLD)], chars=[B('kneeling-bowed', 0.56, 0.79, 1.5, expression='moved')], cam=zoom(1.0, 1.05), music=0.8, notes='Bali, looking up, moved.'),
  # 12 Sutala, and heaven one day
  S('s12', 12, SU, light='fire', narr=N(12), fx=[glow(0.5, 0.45, 0.4, SAFF), dust(8)], chars=[B('enthroned', 0.5, 0.62, 0.9, flip=False, expression='smile')], text=tag('Sutala', 'सुतल लोक', 'a kingdom of his own', 'उनका अपना राज्य'),
    cam=zoom(1.0, 1.05, [0.5, 0.45]), cues=[cut('heaven', 'स्वर्ग', 's12b')], sfx=[snd('temple-bells', at=0, vol=0.4)], notes='A jewelled realm under Vishnu\'s protection. 8.22.32-35.'),
