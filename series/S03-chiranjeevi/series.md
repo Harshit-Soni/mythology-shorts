@@ -21,7 +21,7 @@ S01E08 promises "Next season on Shraap: Ashwatthama". So he is **not** an episod
 | # | Who | Why he lives on (to verify) | Primary sources to read first | Library reuse | Status |
 |---|---|---|---|---|---|
 | E01 | **Hanuman** | A boon from Rama: to live as long as Rama's story is told on earth | Valmiki Ramayana, Uttara Kanda (valmiki.iitk.ac.in); the boons of the gods in his childhood | New: Hanuman, Rama (a new domain: concept check first) | 7 Ready to publish (`episodes/S03E01-hanuman-never-died/`) |
-| E02 | **Bali** | Vamana's three steps; Bali goes to rule Sutala, promised to be a future Indra | Bhagavata Purana, book 8; Vamana Purana (wisdomlib) | `indra`, heaven backgrounds, `three-steps` | 1 Research (`episodes/S03E02-bali-three-steps/`) |
+| E02 | **Bali** | Vamana's three steps; Bali goes to rule Sutala, promised to be a future Indra | Bhagavata Purana, book 8; Vamana Purana (wisdomlib) | `indra`, heaven backgrounds, `three-steps` | 2 Script (`episodes/S03E02-bali-three-steps/`) |
 | E03 | **Vibhishana** | Ravana's brother who joined Rama; crowned king of Lanka, told to rule long | Valmiki Ramayana, Yuddha and Uttara Kanda | Rama, Hanuman from E01 | Planned |
 | E04 | **Parashurama** | The warrior-sage who lives on, doing penance on Mahendra mountain | Mahabharata (Shanti, Udyoga); Puranas | `parashurama`, `mahendra-ashram` | Planned |
 | E05 | **Markandeya** | The boy fated to die at sixteen, saved from death by Shiva | Markandeya Purana; Mahabharata (Vana, Markandeya's tales) | sage rigs | Planned |
