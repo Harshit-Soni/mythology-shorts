@@ -1,53 +1,1130 @@
 {
   "id": "S03E02",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The King Who Gave Away Three Steps",
+    "hi": "वो राजा, जिसने तीन पग दान दिए"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Bhagavata Purana, Book 8",
+    "hi": "भागवत पुराण, स्कंध 8"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
     "scene": "s01",
     "at": 0.5,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Chiranjeevi · Episode 2",
+      "hi": "चिरंजीवी · भाग 2"
     },
     "title": {
-      "en": "{{TITLE}}",
-      "hi": "{{TITLE_HI}}"
+      "en": "The King Who Gave Away Three Steps",
+      "hi": "वो राजा, जिसने तीन पग दान दिए"
+    },
+    "titleLines": {
+      "en": [
+        "Three Steps",
+        "of Land"
+      ],
+      "hi": [
+        "तीन पग",
+        "ज़मीन"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "chiranjeevi-seal",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CHIRANJEEVI II",
+        "hi": "चिरंजीवी II",
+        "style": "stamp-gold"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.6
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.8
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Series sting for S03 Chiranjeevi, reused every episode: the border closes, an undying lamp lands, numbered II."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        },
+        {
+          "type": "embers",
+          "n": 10
+        }
+      ],
       "characters": [
         {
-          "id": "character-id",
+          "id": "vamana",
           "pose": "standing",
-          "expression": "neutral",
-          "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
+          "x": 0.26,
+          "y": 0.84,
+          "scale": 0.42,
           "flip": false,
-          "action": "idle"
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "bali",
+          "pose": "standing",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "smile"
         }
       ],
       "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "A boy asked a king for three steps of land. The king said yes, and lost the whole universe.",
+        "hi": "एक बालक ने एक राजा से तीन पग ज़मीन माँगी। राजा ने हाँ कहा, और पूरा ब्रह्मांड खो दिया।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "lost",
+            "hi": "खो"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "A tiny boy with an umbrella before a tall king, at the fire altar. Thumbnail candidate."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 40
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.4,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "trivikrama-step",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.5,
+          "action": "glint"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.06,
+        "to": 1.0
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "dissolve",
+      "notes": "Where it goes: a giant foot of light crossing the stars."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "indra-sabha",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "enthroned",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "smile"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "The king was Bali, a generous asura king. He had won all three worlds, and gave whatever anyone asked.",
+        "hi": "वो राजा थे बलि, एक दानी असुर राजा। उन्होंने तीनों लोक जीत लिए थे, और जो भी माँगता, उसे देते थे।"
+      },
+      "onScreenText": {
+        "en": "Bali",
+        "hi": "बलि",
+        "style": "name-tag",
+        "sub": {
+          "en": "an asura king",
+          "hi": "असुर राजा"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "gave",
+            "hi": "माँगता"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "On Indra's own throne: he has won the three worlds. Bhag. 8.15.33."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "amaravati-court",
+      "light": "dawn",
+      "fx": [],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "giving",
+          "x": 0.74,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "alms-line",
+          "x": 0.32,
+          "y": 0.8,
+          "scale": 1.1,
+          "action": "still"
+        },
+        {
+          "id": "coins",
+          "x": 0.56,
+          "y": 0.8,
+          "scale": 0.4,
+          "action": "scatter"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "coins-spill",
+          "at": 0.3,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Giving to all who ask (Valmiki 1.28.6): a line of people, gold in his hands. Never a monster."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        },
+        {
+          "type": "embers",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "vamana",
+          "pose": "walking",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 0.48,
+          "flip": false,
+          "action": "step-forward",
+          "expression": "calm"
+        },
+        {
+          "id": "bali",
+          "pose": "standing",
+          "x": 0.76,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.45,
+          0.55
+        ]
+      },
+      "narration": {
+        "en": "One day, a small brahmin boy came to his yagna, a great fire ritual. He asked for just three steps of land, measured by his own feet.",
+        "hi": "एक दिन उनके यज्ञ में एक छोटा-सा ब्राह्मण बालक आया। उसने बस तीन पग ज़मीन माँगी, अपने ही छोटे पैरों से नापकर।"
+      },
+      "onScreenText": {
+        "en": "The yagna",
+        "hi": "यज्ञ",
+        "style": "plate"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "yagna",
+            "hi": "यज्ञ"
+          },
+          "do": "title-in"
+        },
+        {
+          "onWord": {
+            "en": "three",
+            "hi": "तीन"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0.1,
+          "volume": 0.35
+        }
+      ],
+      "transition": "cut",
+      "notes": "The boy with umbrella, staff and water-pot walks in, shining. Bhag. 8.18.23-25."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vamana",
+          "pose": "asking",
+          "x": 0.46,
+          "y": 1.25,
+          "scale": 2.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.46,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: three fingers raised. \"Three steps, measured by my own feet.\" 8.19.16."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vamana",
+          "pose": "standing",
+          "x": 0.28,
+          "y": 0.84,
+          "scale": 0.48,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "bali",
+          "pose": "arms-wide",
+          "x": 0.7,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": true,
+          "action": "still",
+          "expression": "smile",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.6,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "Bali smiled: \"Only three steps? Ask for more!\" But the boy wanted nothing else. So Bali said yes.",
+        "hi": "बलि मुस्कुराए: \"बस तीन पग? और माँगो!\" पर बालक को और कुछ नहीं चाहिए था। तो बलि ने हाँ कहा।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "yes",
+            "hi": "हाँ"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.35
+        }
+      ],
+      "transition": "cut",
+      "notes": "Bali smiling, arms wide: ask for more! 8.19.18-20."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        },
+        {
+          "type": "sparks",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "pouring-water",
+          "x": 0.56,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.55,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.35
+        }
+      ],
+      "transition": "cut",
+      "notes": "He lifts the water-pot to seal the gift. 8.19.28."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "shukracharya",
+          "pose": "warning",
+          "x": 0.3,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": false,
+          "action": "still",
+          "expression": "worried"
+        },
+        {
+          "id": "bali",
+          "pose": "standing",
+          "x": 0.72,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "Then his guru, Shukracharya, stopped him: \"That boy is Vishnu himself. Take back your word!\"",
+        "hi": "तभी उनके गुरु, शुक्राचार्य ने उन्हें रोका: \"ये बालक स्वयं विष्णु हैं। अपना वचन वापस लो!\""
+      },
+      "onScreenText": {
+        "en": "Shukracharya",
+        "hi": "शुक्राचार्य",
+        "style": "name-tag",
+        "sub": {
+          "en": "Bali's guru",
+          "hi": "बलि के गुरु"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Vishnu",
+            "hi": "विष्णु"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "heartbeat",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "The old guru stops him, urgent. A worried teacher, not a villain. 8.19.29-30."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "shukracharya",
+          "pose": "warning",
+          "x": 0.46,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "worried",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "push-in-fast",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.46,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "Close: \"This boy is Vishnu himself.\" 8.19.30-35."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        },
+        {
+          "type": "embers",
+          "n": 12
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "resolute",
+          "x": 0.54,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.54,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "Bali said: \"I am the grandson of Prahlada, Vishnu's greatest devotee. A promise is a promise. I will not break it.\"",
+        "hi": "बलि बोले: \"मैं प्रह्लाद का पोता हूँ। वचन, वचन होता है। मैं उसे नहीं तोड़ूँगा।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "promise",
+            "hi": "वचन"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        }
+      ],
+      "sfx": [],
+      "music": 0.8,
+      "transition": "cut",
+      "notes": "Close: calm, firm. 8.20.3-5."
+    },
+    {
+      "id": "s06b",
+      "beat": 6,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        },
+        {
+          "type": "embers",
+          "n": 12
+        }
+      ],
+      "characters": [
+        {
+          "id": "shukracharya",
+          "pose": "warning",
+          "x": 0.3,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": false,
+          "action": "still",
+          "expression": "worried"
+        },
+        {
+          "id": "bali",
+          "pose": "resolute",
+          "x": 0.72,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.6,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.8,
+      "transition": "cut",
+      "notes": "He turns from his guru: \"I will not break it.\""
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "sparks",
+          "n": 16
+        }
+      ],
+      "characters": [
+        {
+          "id": "shukracharya",
+          "pose": "cursing",
+          "x": 0.46,
+          "y": 1.16,
+          "scale": 1.8,
+          "flip": false,
+          "action": "raise-hand",
+          "expression": "angry",
+          "speaking": true
+        }
+      ],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.5,
+          "y": 0.2,
+          "scale": 0.7,
+          "action": "stamp-in"
+        }
+      ],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "His guru cursed him for it: \"Soon, you will lose everything.\"",
+        "hi": "गुरु ने इसके लिए उन्हें शाप दिया: \"जल्द ही तुम सब कुछ खो दोगे।\""
+      },
+      "onScreenText": {
+        "en": "CURSED",
+        "hi": "शाप",
+        "style": "stamp-gold"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "cursed",
+            "hi": "शाप"
+          },
+          "do": "stamp-next",
+          "target": "shaap-stamp"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "thunder-crack",
+          "at": 0,
+          "volume": 0.5
+        },
+        {
+          "id": "stamp-thud",
+          "onWord": {
+            "en": "cursed",
+            "hi": "शाप"
+          },
+          "volume": 0.8,
+          "offset": 0.1
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "8.20.14-15."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.36,
+          "y": 0.6,
+          "r": 0.35,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.36,
+          "y": 0.5,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "vamana",
+          "pose": "standing",
+          "x": 0.36,
+          "y": 0.84,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "bali",
+          "pose": "standing",
+          "x": 0.78,
+          "y": 0.84,
+          "scale": 0.7,
+          "flip": true,
+          "action": "still",
+          "expression": "awed"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 0.9,
+        "focus": [
+          0.36,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Then the boy, Vamana, began to grow. With one step, he covered the earth. With the second, the sky.",
+        "hi": "फिर वो बालक, वामन, बढ़ने लगे। एक पग में उन्होंने धरती नाप ली। दूसरे में, आकाश।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "one",
+            "hi": "एक"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        },
+        {
+          "onWord": {
+            "en": "second",
+            "hi": "दूसरे"
+          },
+          "do": "hard-cut-to",
+          "target": "s08c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.2,
+      "transition": "cut",
+      "notes": "He begins to grow; the camera pulls back as he fills the frame. 8.20.21."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "dawn",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "trivikrama",
+          "x": 0.5,
+          "y": 0.55,
+          "scale": 1.7,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "crane-up",
+        "from": 0.06,
+        "to": -0.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "music": 1.2,
+      "transition": "cut",
+      "notes": "The giant form, Trivikrama, made of light and stars; one foot on the earth. 8.21.31."
+    },
+    {
+      "id": "s08c",
+      "beat": 8,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 50
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "trivikrama-step",
+          "x": 0.5,
+          "y": 0.36,
+          "scale": 1.6,
+          "action": "glint"
+        }
+      ],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
@@ -58,28 +1135,591 @@
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "music": 1.2,
+      "transition": "dissolve",
+      "notes": "The second step, over the heavens. 8.20.34."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 40
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.3,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "standing",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 0.34,
+          "flip": false,
+          "action": "still",
+          "expression": "awed"
+        }
+      ],
+      "props": [
+        {
+          "id": "trivikrama",
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.7,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Nothing was left. Vamana asked: \"Where do I put my third step?\"",
+        "hi": "कुछ नहीं बचा। वामन ने पूछा: \"तीसरा पग कहाँ रखूँ?\""
+      },
+      "onScreenText": null,
+      "cues": [],
       "sfx": [],
+      "music": 0.5,
       "transition": "cut",
-      "notes": ""
+      "notes": "The giant form, gentle, looks down at tiny Bali. \"Where do I put my third step?\" 8.21.29."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.0,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.3,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "kneeling-bowed",
+          "x": 0.56,
+          "y": 1.0,
+          "scale": 1.7,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "Bali bowed his head: \"Here. On my head.\"",
+        "hi": "बलि ने सिर झुका दिया: \"यहाँ। मेरे सिर पर।\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0.2,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.4,
+      "transition": "cut",
+      "notes": "He kneels and bows his head; a soft light comes down toward him. He chose it. 8.22.2."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.4,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vishnu",
+          "pose": "blessing",
+          "x": 0.46,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "smile",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.46,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "Vishnu said: \"You kept your word, even when it cost you everything.\"",
+        "hi": "विष्णु बोले: \"तुमने अपना वचन निभाया, सब कुछ खोकर भी।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "everything",
+            "hi": "सब"
+          },
+          "do": "hard-cut-to",
+          "target": "s11b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.8,
+      "transition": "cut",
+      "notes": "Vishnu in his own form, blessing, looking down at Bali. 8.22.33-35."
+    },
+    {
+      "id": "s11b",
+      "beat": 11,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "kneeling-bowed",
+          "x": 0.56,
+          "y": 1.0,
+          "scale": 1.7,
+          "flip": true,
+          "action": "still",
+          "expression": "moved"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "music": 0.8,
+      "transition": "cut",
+      "notes": "Bali, looking up, moved."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "sutala",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.4,
+          "color": "#F2A541",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "enthroned",
+          "x": 0.5,
+          "y": 0.62,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "smile"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "So Vishnu gave him a kingdom of his own, Sutala, under his protection. And one day, in a future age, Bali will be king of heaven.",
+        "hi": "तो विष्णु ने उन्हें एक नया राज्य दिया, सुतल लोक, अपनी रक्षा में। और एक दिन, आने वाले युग में, बलि स्वर्ग के राजा बनेंगे।"
+      },
+      "onScreenText": {
+        "en": "Sutala",
+        "hi": "सुतल लोक",
+        "style": "name-tag",
+        "sub": {
+          "en": "a kingdom of his own",
+          "hi": "उनका अपना राज्य"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "heaven",
+            "hi": "स्वर्ग"
+          },
+          "do": "hard-cut-to",
+          "target": "s12b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "A jewelled realm under Vishnu's protection. 8.22.32-35."
+    },
+    {
+      "id": "s12b",
+      "beat": 12,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.4,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "stars",
+          "n": 20
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "throne-icon",
+          "x": 0.5,
+          "y": 0.52,
+          "scale": 1.1,
+          "action": "glint"
+        }
+      ],
+      "camera": {
+        "move": "crane-up",
+        "from": 0.05,
+        "to": -0.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.1,
+      "transition": "dissolve",
+      "notes": "Heaven's throne, empty, waiting: Indra in the age of Savarni. 8.22.31."
+    },
+    {
+      "id": "s13",
+      "beat": 13,
+      "type": "character",
+      "background": "sutala",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.4,
+          "r": 0.3,
+          "color": "#F2A541",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "bali",
+          "pose": "enthroned",
+          "x": 0.5,
+          "y": 0.78,
+          "scale": 2.4,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.38
+        ]
+      },
+      "narration": {
+        "en": "Until then, he lives on, waiting. That's why Bali is a Chiranjeevi.",
+        "hi": "तब तक वो जीवित हैं, प्रतीक्षा में। इसीलिए बलि चिरंजीवी हैं।"
+      },
+      "onScreenText": {
+        "en": "Chiranjeevi",
+        "hi": "चिरंजीवी",
+        "style": "name-tag",
+        "sub": {
+          "en": "one who never died",
+          "hi": "जो कभी नहीं मरे"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "music": 1.0,
+      "transition": "dissolve",
+      "notes": "Close: Bali on his throne, looking up. Waiting."
+    },
+    {
+      "id": "s14",
+      "beat": 14,
+      "type": "prop-hero",
+      "background": "parchment-card",
+      "fx": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "vibhishana-leaving",
+          "x": 0.5,
+          "y": 0.56,
+          "scale": 1.5,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "Next: Vibhishana, the brother who left Ravana for Rama.",
+        "hi": "अगली बार: विभीषण, वो भाई जिसने रावण को छोड़कर राम को चुना।"
+      },
+      "onScreenText": {
+        "en": "Vibhishana",
+        "hi": "विभीषण",
+        "style": "name-tag",
+        "sub": {
+          "en": "next episode",
+          "hi": "अगली कड़ी"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "overlay": "folk-art-border",
+      "transition": "cut-to-black",
+      "notes": "A rakshasa's silhouette walking away from a dark palace toward a light. (S03E03, to research.)"
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "vamana",
+        "status": "new",
+        "poses": {
+          "standing": "new",
+          "walking": "new",
+          "asking": "new"
+        }
+      },
+      {
+        "id": "bali",
+        "status": "new",
+        "poses": {
+          "standing": "new",
+          "enthroned": "new",
+          "giving": "new",
+          "arms-wide": "new",
+          "pouring-water": "new",
+          "resolute": "new",
+          "kneeling-bowed": "new"
+        }
+      },
+      {
+        "id": "shukracharya",
+        "status": "new",
+        "poses": {
+          "warning": "new",
+          "cursing": "new"
+        }
+      },
+      {
+        "id": "vishnu",
+        "status": "new",
+        "poses": {
+          "blessing": "new"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "mahendra-ashram",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "indra-sabha",
+        "status": "library"
+      },
+      {
+        "id": "amaravati-court",
+        "status": "library"
+      },
+      {
+        "id": "sutala",
+        "status": "new"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "chiranjeevi-seal",
+        "status": "library"
+      },
+      {
+        "id": "trivikrama-step",
+        "status": "new"
+      },
+      {
+        "id": "alms-line",
+        "status": "new"
+      },
+      {
+        "id": "coins",
+        "status": "library"
+      },
+      {
+        "id": "trivikrama",
+        "status": "new"
+      },
+      {
+        "id": "throne-icon",
+        "status": "library"
+      },
+      {
+        "id": "vibhishana-leaving",
+        "status": "new"
+      },
+      {
+        "id": "shaap-stamp",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
