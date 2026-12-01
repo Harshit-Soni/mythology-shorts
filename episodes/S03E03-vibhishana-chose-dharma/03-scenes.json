@@ -783,7 +783,7 @@
           "id": "vibhishana",
           "pose": "flying",
           "x": 0.45,
-          "y": 0.62,
+          "y": 0.78,
           "scale": 1.0,
           "flip": false,
           "action": "ascend",
@@ -1078,8 +1078,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "killed",
-            "hi": "मारा"
+            "en": "And",
+            "hi": "और"
           },
           "do": "hard-cut-to",
           "target": "s11b"
@@ -1113,14 +1113,14 @@
         {
           "id": "fallen-crown",
           "x": 0.5,
-          "y": 0.72,
+          "y": 0.56,
           "scale": 1.1,
           "action": "still"
         },
         {
           "id": "glowing-arrow",
           "x": 0.56,
-          "y": 0.6,
+          "y": 0.44,
           "scale": 0.6,
           "action": "still"
         }
