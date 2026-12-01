@@ -1,85 +1,1449 @@
 {
   "id": "S03E03",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Brother Who Chose the Other Side",
+    "hi": "वो भाई, जिसने दूसरा पक्ष चुना"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Valmiki Ramayana, Yuddha & Uttara Kanda",
+    "hi": "वाल्मीकि रामायण, युद्ध और उत्तर कांड"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
     "scene": "s01",
     "at": 0.5,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Chiranjeevi · Episode 3",
+      "hi": "चिरंजीवी · भाग 3"
     },
     "title": {
-      "en": "{{TITLE}}",
-      "hi": "{{TITLE_HI}}"
+      "en": "The Brother Who Chose the Other Side",
+      "hi": "वो भाई, जिसने दूसरा पक्ष चुना"
+    },
+    "titleLines": {
+      "en": [
+        "Ravana Asked.",
+        "His Brother Got It."
+      ],
+      "hi": [
+        "रावण ने माँगी,",
+        "भाई को मिली"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "chiranjeevi-seal",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CHIRANJEEVI III",
+        "hi": "चिरंजीवी III",
+        "style": "stamp-gold"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.6
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.8
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Series sting for S03 Chiranjeevi, reused every episode: the border closes, an undying lamp lands, numbered III."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
+      "background": "lanka-court",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 12
+        }
+      ],
       "characters": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
+          "id": "ravana",
+          "pose": "enthroned",
           "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
+          "y": 0.6,
+          "scale": 0.9,
           "flip": false,
-          "action": "idle"
+          "action": "still",
+          "expression": "proud"
         }
       ],
       "props": [],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.42
+        ]
+      },
+      "narration": {
+        "en": "Ravana asked a god for immortality, and still died. His youngest brother never asked for it, and got it anyway.",
+        "hi": "रावण ने अमरता माँगी, फिर भी मारा गया। उसके सबसे छोटे भाई ने माँगी ही नहीं, फिर भी उन्हें मिल गई।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "youngest",
+            "hi": "छोटे"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ten-headed Ravana on his golden throne. Thumbnail candidate."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.4,
+          "r": 0.35,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 20
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "praying",
+          "x": 0.48,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.48,
+          0.36
+        ]
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0.1,
+          "volume": 0.35
+        }
+      ],
+      "transition": "dissolve",
+      "notes": "His youngest brother: calm, palms joined, in a soft light."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "himalaya-gorge",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "praying",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "ravana",
+          "pose": "tapas",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Long ago, the rakshasa king Ravana and his youngest brother, Vibhishana, prayed to Brahma for thousands of years.",
+        "hi": "बहुत पहले, रावण और उसके सबसे छोटे भाई विभीषण ने ब्रह्मा की तपस्या की।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Vibhishana",
+            "hi": "विभीषण"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.35
+        }
+      ],
+      "transition": "cut",
+      "notes": "Two brothers in penance, side by side. 7.10.1-12."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "himalaya-gorge",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "praying",
+          "x": 0.48,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.48,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Vibhishana",
+        "hi": "विभीषण",
+        "style": "name-tag",
+        "sub": {
+          "en": "Ravana's youngest brother",
+          "hi": "रावण के सबसे छोटे भाई"
+        }
+      },
+      "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "Close, with his name."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.3,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brahma",
+          "pose": "blessing",
+          "x": 0.3,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "ravana",
+          "pose": "asking",
+          "x": 0.72,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "proud",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "Ravana asked never to die: no god or demon should be able to kill him. Humans, he said, were like straw.",
+        "hi": "रावण ने अमर होने का वर माँगा: कोई देवता या असुर उसे मार न सके। इंसान, उसने कहा, तिनके हैं।"
+      },
+      "onScreenText": {
+        "en": "Brahma",
+        "hi": "ब्रह्मा",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Humans",
+            "hi": "इंसान"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ravana before Brahma: \"never to die; no god or demon may kill me\". 7.10.16-17."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [],
+      "characters": [
+        {
+          "id": "ravana",
+          "pose": "asking",
+          "x": 0.52,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": true,
+          "action": "still",
+          "expression": "proud",
+          "speaking": true
+        }
+      ],
+      "props": [
+        {
+          "id": "grass-blade",
+          "x": 0.24,
+          "y": 0.42,
+          "scale": 0.5,
+          "action": "circle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.52,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: \"humans are straw\". A wisp of straw drifts. 7.10.18."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.4,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "praying",
+          "x": 0.48,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.48,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "Vibhishana asked for one thing only: \"Let my mind always stay with what is right.\"",
+        "hi": "विभीषण ने बस एक चीज़ माँगी: \"मेरा मन हमेशा धर्म पर टिका रहे।\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "Close: palms joined. 7.10.27."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.6,
+          "y": 0.35,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.62,
+          "y": 0.55,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "brahma",
+          "pose": "blessing",
+          "x": 0.3,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "smile",
+          "speaking": true
+        },
+        {
+          "id": "vibhishana",
+          "pose": "praying",
+          "x": 0.68,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "seal-stamp",
+          "x": 0.5,
+          "y": 0.2,
+          "scale": 0.6,
+          "action": "stamp-in"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "Brahma was so pleased, he gave him what Ravana had asked for: \"You will never die.\"",
+        "hi": "ब्रह्मा प्रसन्न हुए, और उन्हें वो दे दिया, जो रावण ने माँगा था: \"तुम कभी नहीं मरोगे।\""
+      },
+      "onScreenText": {
+        "en": "AMAR",
+        "hi": "अमर",
+        "style": "stamp-gold"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "die",
+            "hi": "मरोगे"
+          },
+          "do": "stamp-next",
+          "target": "seal-stamp"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "onWord": {
+            "en": "die",
+            "hi": "मरोगे"
+          },
+          "volume": 0.8,
+          "offset": 0.1
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "Brahma gives deathlessness, unasked. 7.10.29-30."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "lanka-court",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 12
+        }
+      ],
+      "characters": [
+        {
+          "id": "ravana",
+          "pose": "enthroned",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "proud"
+        },
+        {
+          "id": "vibhishana",
+          "pose": "pleading",
+          "x": 0.24,
+          "y": 0.88,
+          "scale": 0.85,
+          "flip": false,
+          "action": "still",
+          "expression": "worried"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Years later, Ravana kidnapped Sita, Rama's wife. Vibhishana begged him: \"Give her back, before Rama's arrows burn Lanka.\"",
+        "hi": "बरसों बाद, रावण ने सीता का हरण किया। विभीषण ने विनती की: \"उन्हें लौटा दीजिए, वरना राम के बाण लंका जला देंगे।\""
+      },
+      "onScreenText": {
+        "en": "Lanka",
+        "hi": "लंका",
+        "style": "plate"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Give",
+            "hi": "लौटा"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.35
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ravana's court; Vibhishana pleading at the foot of the throne. 6.9."
+    },
+    {
+      "id": "s06b",
+      "beat": 6,
+      "type": "character",
+      "background": "lanka-court",
+      "light": "fire",
+      "fx": [],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "pleading",
+          "x": 0.48,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "worried",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.48,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: \"give her back\". 6.9.16-22."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "lanka-court",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "sparks",
+          "n": 14
+        }
+      ],
+      "characters": [
+        {
+          "id": "ravana",
+          "pose": "furious",
+          "x": 0.52,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": true,
+          "action": "still",
+          "expression": "furious",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.52,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "Ravana raged: \"If anyone else said this, he'd be dead. Shame on you!\"",
+        "hi": "रावण गरजा: \"कोई और ये कहता, तो अभी मारा जाता। धिक्कार है तुम पर!\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "thunder-crack",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "Close: Ravana, furious, pointing. No kick (that is Tulsidas). 6.10.11."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "lanka-city",
+      "backgroundVariant": "night",
+      "light": "moon",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 30
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "flying",
+          "x": 0.45,
+          "y": 0.62,
+          "scale": 1.0,
+          "flip": false,
+          "action": "ascend",
+          "expression": "calm",
+          "shadow": false
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "crane-up",
+        "from": 0.05,
+        "to": -0.06
+      },
+      "narration": {
+        "en": "Vibhishana rose into the sky: \"Be well, brother. I'm going.\" And he crossed the sea, to Rama.",
+        "hi": "विभीषण आकाश में उठे: \"सुखी रहो, भैया। मैं जा रहा हूँ।\" और समुद्र पार कर राम के पास पहुँचे।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "crossed",
+            "hi": "समुद्र"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.45
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "He rises above Lanka's towers. 6.10.12-20."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "sea-shore",
+      "backgroundVariant": "night",
+      "light": "moon",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 30
+        },
+        {
+          "type": "glow",
+          "x": 0.75,
+          "y": 0.75,
+          "r": 0.2,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "flying",
+          "x": 0.4,
+          "y": 0.45,
+          "scale": 0.7,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "shadow": false
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-pan-right",
+        "from": 0.0,
+        "to": 0.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "dissolve",
+      "notes": "Over the sea toward the camp's fires. 6.11.1."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "sea-shore",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "standing",
+          "x": 0.2,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "vanara-crowd",
+          "x": 0.68,
+          "y": 0.84,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Rama's allies said: \"He's Ravana's brother. Don't trust him.\"",
+        "hi": "राम के साथियों ने कहा: \"ये रावण का भाई है। इस पर भरोसा मत करो।\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "battle-distant",
+          "at": 0,
+          "volume": 0.25
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "Rama's camp: the monkey army, wary; Vibhishana alone before them. 6.11.16-20."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "sea-shore",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "rama",
+          "pose": "standing",
+          "x": 0.66,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [
+        {
+          "id": "vanara-crowd",
+          "x": 0.34,
+          "y": 0.96,
+          "scale": 1.7,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "But Rama said: \"Whoever comes to me, even once, I protect. Even if it were Ravana himself.\"",
+        "hi": "पर राम बोले: \"जो एक बार भी मेरी शरण में आए, मैं उसकी रक्षा करता हूँ। चाहे ख़ुद रावण ही क्यों न हो।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Ravana",
+            "hi": "रावण"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Rama speaks to his allies (Sugriva), seen over the monkey chiefs' shoulders: not to Vibhishana's face. 6.12.20-21."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "sea-shore",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [],
+      "characters": [
+        {
+          "id": "rama",
+          "pose": "standing",
+          "x": 0.52,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.52,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "music": 1.0,
+      "transition": "cut",
+      "notes": "Close: \"even if it were Ravana himself\"."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "sea-shore",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "sparks",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "lakshmana",
+          "pose": "pouring-water",
+          "x": 0.66,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "vibhishana",
+          "pose": "kneeling",
+          "x": 0.32,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "moved"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "He made Vibhishana king of Lanka before the war was even fought. And in the war, Ravana was killed by a human, the one kind of being he'd called straw.",
+        "hi": "युद्ध से पहले ही राम ने विभीषण को लंका का राजा बना दिया। और रावण को मारा एक इंसान ने, जिन्हें वो तिनका समझता था।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "killed",
+            "hi": "मारा"
+          },
+          "do": "hard-cut-to",
+          "target": "s11b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Lakshmana anoints him king with sea water, at Rama's word. 6.13.7-9. A pause in the voice before the next sentence."
+    },
+    {
+      "id": "s11b",
+      "beat": 11,
+      "type": "prop-hero",
+      "background": "red-sky-plain",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 14
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "fallen-crown",
+          "x": 0.5,
+          "y": 0.72,
+          "scale": 1.1,
+          "action": "still"
+        },
+        {
+          "id": "glowing-arrow",
+          "x": 0.56,
+          "y": 0.6,
+          "scale": 0.6,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "music": 0.5,
+      "transition": "dissolve",
+      "notes": "Ravana's fallen crown and one arrow: no body, no blood. 6.97."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.8,
+          "y": 0.35,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "standing",
+          "x": 0.34,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": false,
+          "action": "still",
+          "expression": "moved"
+        },
+        {
+          "id": "rama",
+          "pose": "hand-on-shoulder",
+          "x": 0.66,
+          "y": 1.1,
+          "scale": 1.65,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "When Rama finally left the world, he told Vibhishana: \"Rule Lanka for as long as people live.\" That's why he's a Chiranjeevi.",
+        "hi": "धरती छोड़ते समय राम ने विभीषण से कहा: \"जब तक प्रजा है, लंका पर राज करो।\" इसीलिए विभीषण चिरंजीवी हैं।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Chiranjeevi",
+            "hi": "इसीलिए"
+          },
+          "do": "hard-cut-to",
+          "target": "s12b"
+        }
+      ],
+      "sfx": [],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "Rama, leaving, his hand on Vibhishana's shoulder. 7.98.21-23."
+    },
+    {
+      "id": "s12b",
+      "beat": 12,
+      "type": "character",
+      "background": "lanka-court",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.35,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vibhishana",
+          "pose": "enthroned",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Chiranjeevi",
+        "hi": "चिरंजीवी",
+        "style": "name-tag",
+        "sub": {
+          "en": "one who never died",
+          "hi": "जो कभी नहीं मरे"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "music": 1.0,
+      "transition": "dissolve",
+      "notes": "Vibhishana, crowned, on the throne of Lanka."
+    },
+    {
+      "id": "s13",
+      "beat": 13,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "backgroundVariant": "dusk",
+      "light": "silhouette",
+      "fx": [],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.5,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "Next: Parashurama, the sage with an axe.",
+        "hi": "अगली बार: परशुराम।"
+      },
+      "onScreenText": {
+        "en": "Parashurama",
+        "hi": "परशुराम",
+        "style": "name-tag",
+        "sub": {
+          "en": "next episode",
+          "hi": "अगली कड़ी"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "A sage with an axe, in silhouette at dusk. (S03E04.)"
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "ravana",
+        "status": "new",
+        "poses": {
+          "enthroned": "new",
+          "tapas": "new",
+          "asking": "new",
+          "furious": "new"
+        }
+      },
+      {
+        "id": "vibhishana",
+        "status": "new",
+        "poses": {
+          "praying": "new",
+          "pleading": "new",
+          "flying": "new",
+          "standing": "new",
+          "kneeling": "new",
+          "enthroned": "new"
+        }
+      },
+      {
+        "id": "brahma",
+        "status": "new",
+        "poses": {
+          "blessing": "new"
+        }
+      },
+      {
+        "id": "rama",
+        "status": "library",
+        "poses": {
+          "standing": "library",
+          "hand-on-shoulder": "library"
+        }
+      },
+      {
+        "id": "lakshmana",
+        "status": "new",
+        "poses": {
+          "pouring-water": "new"
+        }
+      },
+      {
+        "id": "parashurama",
+        "status": "library",
+        "poses": {
+          "standing-axe": "library"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "lanka-court",
+        "status": "new"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "himalaya-gorge",
+        "status": "library"
+      },
+      {
+        "id": "lanka-city",
+        "status": "new"
+      },
+      {
+        "id": "sea-shore",
+        "status": "library"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
+      },
+      {
+        "id": "yamuna-bank",
+        "status": "library"
+      },
+      {
+        "id": "mahendra-ashram",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "chiranjeevi-seal",
+        "status": "library"
+      },
+      {
+        "id": "grass-blade",
+        "status": "library"
+      },
+      {
+        "id": "vanara-crowd",
+        "status": "library"
+      },
+      {
+        "id": "fallen-crown",
+        "status": "library"
+      },
+      {
+        "id": "glowing-arrow",
+        "status": "library"
+      },
+      {
+        "id": "seal-stamp",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
