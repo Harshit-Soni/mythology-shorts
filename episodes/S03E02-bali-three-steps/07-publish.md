@@ -63,7 +63,7 @@ Episode 2 of **S03 Chiranjeevi: the ones who never died**. It ends on a tease fo
 ## YouTube Shorts: Hindi (`@thelostgyaan`)
 *Hindi posting copy is in Roman script (Hinglish). The video stays in Devanagari.*
 - **Title:** **Vaman Ne Raja Bali Se Kya Maanga Tha?** *(37)*
-  - Alt A: Teen Pag Zameen, Aur Raja Bali Ka Vachan *(39)*
+  - Alt A: Teen Pag Zameen, Aur Raja Bali Ka Vachan *(40)*
   - Alt B: Guru Ne Roka, Phir Bhi Bali Ne Vachan Nibhaya *(45)*
 - **Description:**
   > Ek balak ne ek raja se teen pag zameen maangi. Raja ne haan kaha, aur poora brahmaand kho diya. 🙏
