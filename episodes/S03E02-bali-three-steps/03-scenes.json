@@ -1013,12 +1013,12 @@
       ],
       "props": [],
       "camera": {
-        "move": "slow-zoom-out",
+        "move": "push-in-fast",
         "from": 1.0,
-        "to": 0.9,
+        "to": 1.7,
         "focus": [
           0.36,
-          0.5
+          0.72
         ]
       },
       "narration": {
@@ -1053,7 +1053,7 @@
       ],
       "music": 1.2,
       "transition": "cut",
-      "notes": "He begins to grow; the camera pulls back as he fills the frame. 8.20.21."
+      "notes": "He begins to grow: the camera pushes in until he fills the frame. 8.20.21."
     },
     {
       "id": "s08b",
@@ -1172,10 +1172,10 @@
         {
           "id": "bali",
           "pose": "standing",
-          "x": 0.5,
+          "x": 0.8,
           "y": 0.86,
           "scale": 0.34,
-          "flip": false,
+          "flip": true,
           "action": "still",
           "expression": "awed"
         }
@@ -1183,7 +1183,7 @@
       "props": [
         {
           "id": "trivikrama",
-          "x": 0.5,
+          "x": 0.4,
           "y": 0.5,
           "scale": 1.7,
           "action": "still"

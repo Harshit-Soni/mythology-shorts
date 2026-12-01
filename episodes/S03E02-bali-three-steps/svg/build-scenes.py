@@ -107,14 +107,14 @@ scenes = [sting,
  S('s07', 7, YG, variant='dusk', light='fire', narr=N(7), fx=[sparks(16)], chars=[SK('cursing', 0.46, 1.16, 1.8, action='raise-hand', expression='angry', speaking=True)], props=[P('shaap-stamp', 0.5, 0.2, 0.7, 'stamp-in')], text=stamp('CURSED', 'शाप'),
    cues=[{'onWord': W('cursed', 'शाप'), 'do': 'stamp-next', 'target': 'shaap-stamp'}], cam=zoom(1.0, 1.06, [0.5, 0.45], 'shake-then-zoom'), sfx=[snd('thunder-crack', at=0, vol=0.5), snd('stamp-thud', 'cursed', 'शाप', vol=0.8, off=0.1)], music=1.1, notes='8.20.14-15.'),
  # 8 the boy grows: two steps
- S('s08', 8, YG, light='divine', narr=N(8), fx=[glow(0.36, 0.6, 0.35, GOLD), rays(0.36, 0.5)], chars=[VM('standing', 0.36, 0.84, 0.9, expression='calm'), B('standing', 0.78, 0.84, 0.7, expression='awed')], cam=zoom(1.0, 0.9, [0.36, 0.5], 'slow-zoom-out'),
-   cues=[cut('one', 'एक', 's08b'), cut('second', 'दूसरे', 's08c')], sfx=[snd('shimmer-descend', at=0, vol=0.5)], music=1.2, notes='He begins to grow; the camera pulls back as he fills the frame. 8.20.21.'),
+ S('s08', 8, YG, light='divine', narr=N(8), fx=[glow(0.36, 0.6, 0.35, GOLD), rays(0.36, 0.5)], chars=[VM('standing', 0.36, 0.84, 0.9, expression='calm'), B('standing', 0.78, 0.84, 0.7, expression='awed')], cam=zoom(1.0, 1.7, [0.36, 0.72], 'push-in-fast'),
+   cues=[cut('one', 'एक', 's08b'), cut('second', 'दूसरे', 's08c')], sfx=[snd('shimmer-descend', at=0, vol=0.5)], music=1.2, notes='He begins to grow: the camera pushes in until he fills the frame. 8.20.21.'),
  S('s08b', 8, HS, variant='dawn', light='divine', fx=[rays(0.5, 0.3)], props=[P('trivikrama', 0.5, 0.55, 1.7, 'still')], cam=zoom(0.06, -0.06, move='crane-up'),
    sfx=[snd('drum-boom-deep', at=0, vol=0.6)], music=1.2, notes='The giant form, Trivikrama, made of light and stars; one foot on the earth. 8.21.31.'),
  S('s08c', 8, HS, variant='night', light='divine', fx=[stars(50)], props=[P('trivikrama-step', 0.5, 0.36, 1.6, 'glint')], cam=zoom(1.0, 1.08),
    sfx=[snd('drum-boom-deep', at=0, vol=0.6)], music=1.2, transition='dissolve', notes='The second step, over the heavens. 8.20.34.'),
  # 9 nothing left
- S('s09', 9, HS, variant='night', light='divine', narr=N(9), fx=[stars(40), glow(0.5, 0.3, 0.4, GOLD)], props=[P('trivikrama', 0.5, 0.5, 1.7, 'still')], chars=[B('standing', 0.5, 0.86, 0.34, flip=False, expression='awed')],
+ S('s09', 9, HS, variant='night', light='divine', narr=N(9), fx=[stars(40), glow(0.5, 0.3, 0.4, GOLD)], props=[P('trivikrama', 0.4, 0.5, 1.7, 'still')], chars=[B('standing', 0.8, 0.86, 0.34, expression='awed')],
    cam=zoom(1.0, 1.05, [0.5, 0.5]), music=0.5, notes='The giant form, gentle, looks down at tiny Bali. "Where do I put my third step?" 8.21.29.'),
  # 10 on my head
  S('s10', 10, YG, light='divine', narr=N(10), fx=[rays(0.5, 0.0, '#FFE6B0'), glow(0.5, 0.3, 0.3, GOLD)], chars=[B('kneeling-bowed', 0.56, 0.79, 1.5, expression='calm', speaking=True)], cam=zoom(1.0, 1.06, [0.5, 0.45]),
