@@ -13,5 +13,5 @@
 | S02E01 | The Warrior Cursed to Wander (Ashwatthama; teased in S01E08) | S02 | Planned: see series/S02-shraap-season-2/series.md (no folder yet) | | | | | |
 | S03E01 | The One Who Asked to Live as Long as a Story (Hanuman; Chiranjeevi opener) | S03 | 7 Ready to publish (after your phone check, HI listen and research check): EN 89.3 s, HI 103.4 s (HI long, kept), kit + thumbnails done · suggested HI Thu 17 Dec / EN Fri 18 Dec · new playlists: Chiranjeevi | | | | | |
 | S03E02 | The King Who Gave Away Three Steps (Bali; teased in S03E01) | S03 | 7 Ready to publish (after your phone check, HI listen and research check): EN 94.8 s, HI 93.7 s, kit + thumbnails done · suggested HI Sun 20 Dec / EN Mon 21 Dec | | | | | |
-| S03E03 | The Brother Who Chose the Other Side (Vibhishana; teased in S03E02) | S03 | 0 Idea | | | | | |
+| S03E03 | The Brother Who Chose the Other Side (Vibhishana; teased in S03E02) | S03 | 1 Research (needs verify): Valmiki CE 7.10 (the boons), 6.9–13 (the break, the refuge), 6.99–100, 7.98 | | | | | |
 | X001 | Barbarika: The Warrior Who Gave His Head | one-off | 6 Rendered, two versions (cut-out SVG + illustrated ink-wash, 18 shots), EN ≈60s, HI ≈61s · ElevenLabs v4 voice · music bed + 9 sfx · 7 kit drafted · research unverified | | | | | |
