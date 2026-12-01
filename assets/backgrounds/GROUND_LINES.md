@@ -27,3 +27,5 @@ Where characters' feet (`y`) go on each background, as a fraction of the 9:16 fr
 | `dvaraka` | terrace floor from ≈ 0.83; feet ≈ 0.86; the city and sea behind the balustrade (0.62–0.80); spires up to ≈ 0.27 (S01E08) |
 | `sunrise-peak` | rock shelf from ≈ 0.80 (left to x ≈ 0.70, then a cliff); feet ≈ 0.84; the sun at x 0.68, y 0.55 (S03E01) |
 | `sutala` | dais throne seat: x 0.5, seated base y 0.62, scale ≈ 0.9; floor from ≈ 0.78; feet ≈ 0.86; Vishnu's discus at x 0.5, y 0.22; lamps at x 0.15 / 0.85 (S03E02) |
+| `lanka-court` | dais throne seat: x 0.5, seated base y 0.60, scale ≈ 0.9–1.1; floor from ≈ 0.78; feet ≈ 0.86–0.88; spires through the arch 0.10–0.40; lamps at x 0.19 / 0.81 (S03E03) |
+| `lanka-city` | no ground for figures: the sea from ≈ 0.74; gold walls 0.52–0.74; spires up to ≈ 0.18. For rising and flying (S03E03) |

@@ -23,4 +23,7 @@ New looks with no approved precedent, made in code from the library rigs.
 - **Brahma A (gold, red).** Warm and traditional, and it stands apart from the white-robed sages (Shukracharya). B reads too close to them.
 
 ## Decisions
-*(to fill in after the owner picks)*
+**Owner's pick (2026-12-01): all A.**
+- **Ravana A:** nine smaller bare-headed heads in a fan behind the crowned main head. Built into every Ravana pose; the extra heads copy the main face (eyes closed in penance, shouting when furious).
+- **Vibhishana A:** dark slate skin, white and silver, a smaller crown; the tall crown once he is king (`enthroned`).
+- **Brahma A:** golden skin, red cloth, three of four faces crowned, a halo; a lotus under his feet added for the cast.

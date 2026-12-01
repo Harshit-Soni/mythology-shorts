@@ -1,0 +1,25 @@
+{
+  "id": "lakshmana",
+  "divine": false,
+  "name": {
+    "en": "Lakshmana",
+    "hi": "लक्ष्मण"
+  },
+  "role": "Rama's brother",
+  "look": "Rama's rig: fair skin, yellow silk, green sash, crown, quiver.",
+  "sourceNotes": "Valmiki CE 6.13.7-9: he anoints Vibhishana with sea water at Rama's word.",
+  "poses": [
+    "pouring-water"
+  ],
+  "appearsIn": [
+    "S03E03"
+  ],
+  "files": {
+    "pouring-water": "pouring-water.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "pouring-water": "right"
+  },
+  "notes": "Made in code by episodes/S03E03-vibhishana-chose-dharma/svg/make-cast.py. Mirror with flip."
+}

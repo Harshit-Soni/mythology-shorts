@@ -76,7 +76,7 @@ BR = lambda pose, x, y, sc, **kw: C('brahma', pose, x, y, sc, action=kw.pop('act
 
 scenes = [sting,
  # 1 hook
- S('s01', 1, LC, light='fire', narr=N(1), fx=[embers(12)], chars=[RV('enthroned', 0.5, 0.60, 0.9, flip=False, expression='proud')], cam=zoom(1.0, 1.06, [0.5, 0.42]),
+ S('s01', 1, LC, light='fire', narr=N(1), fx=[embers(12)], chars=[RV('enthroned', 0.5, 0.60, 1.1, flip=False, expression='proud')], cam=zoom(1.0, 1.06, [0.5, 0.42]),
    cues=[cut('youngest', 'छोटे', 's01b')], sfx=[snd('drum-boom-deep', at=0, vol=0.5)], notes='Ten-headed Ravana on his golden throne. Thumbnail candidate.'),
  S('s01b', 1, HS, light='divine', fx=[glow(0.5, 0.4, 0.35, GOLD), stars(20)], chars=[VB('praying', 0.48, 1.4, 2.6, expression='calm')], cam=zoom(1.0, 1.05, [0.48, 0.36]),
    sfx=[snd('temple-bells', at=0.1, vol=0.35)], transition='dissolve', notes='His youngest brother: calm, palms joined, in a soft light.'),
@@ -117,7 +117,7 @@ scenes = [sting,
    cues=[cut('Ravana', 'रावण', 's10b')], sfx=[snd('gong-soft', at=0, vol=0.4)], notes='Rama speaks to his allies (Sugriva), seen over the monkey chiefs\' shoulders: not to Vibhishana\'s face. 6.12.20-21.'),
  S('s10b', 10, SH, variant='dusk', light='divine', chars=[RM('standing', 0.52, 1.4, 2.6, expression='calm', speaking=True)], cam=zoom(1.0, 1.06, [0.52, 0.36]), music=1.0, notes='Close: "even if it were Ravana himself".'),
  # 11 crowned before the war; Ravana falls
- S('s11', 11, SH, light='dawn', narr=N(11), fx=[sparks(10)], chars=[C('lakshmana', 'pouring-water', 0.66, 0.86, 0.95, flip=True, action='still', expression='calm'), VB('kneeling', 0.32, 0.86, 0.9, expression='moved')],
+ S('s11', 11, SH, light='dawn', narr=N(11), fx=[sparks(10)], chars=[C('lakshmana', 'pouring-water', 0.68, 0.82, 0.95, flip=True, action='still', expression='calm'), VB('kneeling', 0.44, 0.82, 0.9, expression='moved')],
    cam=zoom(1.0, 1.05), cues=[cut('killed', 'मारा', 's11b')], sfx=[snd('temple-bells', at=0, vol=0.4)], notes='Lakshmana anoints him king with sea water, at Rama\'s word. 6.13.7-9. A pause in the voice before the next sentence.'),
  S('s11b', 11, RS, variant='night', light='night', type='prop-hero', fx=[embers(14)], props=[P('fallen-crown', 0.5, 0.72, 1.1, 'still'), P('glowing-arrow', 0.56, 0.6, 0.6, 'still')], cam=zoom(1.0, 1.06),
    sfx=[snd('drum-boom-deep', at=0, vol=0.6)], music=0.5, transition='dissolve', notes="Ravana's fallen crown and one arrow: no body, no blood. 6.97."),

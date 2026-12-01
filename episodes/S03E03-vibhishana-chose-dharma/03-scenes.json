@@ -118,7 +118,7 @@
           "pose": "enthroned",
           "x": 0.5,
           "y": 0.6,
-          "scale": 0.9,
+          "scale": 1.1,
           "flip": false,
           "action": "still",
           "expression": "proud"
@@ -1046,8 +1046,8 @@
         {
           "id": "lakshmana",
           "pose": "pouring-water",
-          "x": 0.66,
-          "y": 0.86,
+          "x": 0.68,
+          "y": 0.82,
           "scale": 0.95,
           "flip": true,
           "action": "still",
@@ -1056,8 +1056,8 @@
         {
           "id": "vibhishana",
           "pose": "kneeling",
-          "x": 0.32,
-          "y": 0.86,
+          "x": 0.44,
+          "y": 0.82,
           "scale": 0.9,
           "flip": false,
           "action": "still",
@@ -1326,31 +1326,31 @@
     "characters": [
       {
         "id": "ravana",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "enthroned": "new",
-          "tapas": "new",
-          "asking": "new",
-          "furious": "new"
+          "enthroned": "library",
+          "tapas": "library",
+          "asking": "library",
+          "furious": "library"
         }
       },
       {
         "id": "vibhishana",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "praying": "new",
-          "pleading": "new",
-          "flying": "new",
-          "standing": "new",
-          "kneeling": "new",
-          "enthroned": "new"
+          "praying": "library",
+          "pleading": "library",
+          "flying": "library",
+          "standing": "library",
+          "kneeling": "library",
+          "enthroned": "library"
         }
       },
       {
         "id": "brahma",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "blessing": "new"
+          "blessing": "library"
         }
       },
       {
@@ -1363,9 +1363,9 @@
       },
       {
         "id": "lakshmana",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "pouring-water": "new"
+          "pouring-water": "library"
         }
       },
       {
@@ -1383,7 +1383,7 @@
       },
       {
         "id": "lanka-court",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "heaven-sky",
@@ -1395,7 +1395,7 @@
       },
       {
         "id": "lanka-city",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "sea-shore",

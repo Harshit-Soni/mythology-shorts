@@ -1,0 +1,43 @@
+{
+  "id": "vibhishana",
+  "divine": false,
+  "name": {
+    "en": "Vibhishana",
+    "hi": "विभीषण"
+  },
+  "role": "Ravana's youngest brother, who chose dharma; king of Lanka; a Chiranjeevi",
+  "look": "Concept A: dark slate skin (his brother's family), white and silver, a smaller crown; the tall crown when enthroned.",
+  "sourceNotes": "Valmiki CE 7.9.27 (dharmatma), 7.10.27-30, 6.10.12 (rises into the sky, mace in hand). Calm and dignified, never sly.",
+  "poses": [
+    "praying",
+    "pleading",
+    "flying",
+    "standing",
+    "kneeling",
+    "enthroned"
+  ],
+  "appearsIn": [
+    "S03E03"
+  ],
+  "files": {
+    "enthroned": "enthroned.svg",
+    "flying": "flying.svg",
+    "kneeling": "kneeling.svg",
+    "kneeling__moved": "kneeling__moved.svg",
+    "pleading": "pleading.svg",
+    "pleading__worried": "pleading__worried.svg",
+    "praying": "praying.svg",
+    "standing": "standing.svg",
+    "standing__moved": "standing__moved.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "praying": "right",
+    "pleading": "right",
+    "flying": "right",
+    "standing": "right",
+    "kneeling": "right",
+    "enthroned": "right"
+  },
+  "notes": "Made in code by episodes/S03E03-vibhishana-chose-dharma/svg/make-cast.py. Mirror with flip."
+}

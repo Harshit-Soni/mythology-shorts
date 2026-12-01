@@ -1,0 +1,36 @@
+{
+  "id": "ravana",
+  "divine": false,
+  "name": {
+    "en": "Ravana",
+    "hi": "रावण"
+  },
+  "role": "The ten-headed rakshasa king of Lanka",
+  "look": "Concept A: dark slate-blue skin, maroon and gold, a tall crown and moustache on the main head; nine smaller bare heads in a fan behind it.",
+  "sourceNotes": "Valmiki CE 6.98.6 (dark, like collyrium); Dashagriva, ten-necked (7.9). Colours are a design choice. Proud and fearsome, never a cartoon.",
+  "poses": [
+    "enthroned",
+    "tapas",
+    "asking",
+    "furious"
+  ],
+  "appearsIn": [
+    "S03E03"
+  ],
+  "files": {
+    "asking": "asking.svg",
+    "asking__proud": "asking__proud.svg",
+    "enthroned": "enthroned.svg",
+    "enthroned__proud": "enthroned__proud.svg",
+    "furious": "furious.svg",
+    "tapas": "tapas.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "enthroned": "right",
+    "tapas": "right",
+    "asking": "right",
+    "furious": "right"
+  },
+  "notes": "Made in code by episodes/S03E03-vibhishana-chose-dharma/svg/make-cast.py. Mirror with flip."
+}

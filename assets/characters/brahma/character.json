@@ -1,0 +1,26 @@
+{
+  "id": "brahma",
+  "divine": true,
+  "name": {
+    "en": "Brahma",
+    "hi": "ब्रह्मा"
+  },
+  "role": "The creator, Pitamaha, giver of boons",
+  "look": "Concept A: golden skin, red cloth, white beard, four faces (three seen) with gold crowns, halo, on a lotus.",
+  "sourceNotes": "Four faces and the lotus are the traditional iconography; colours are a design choice.",
+  "poses": [
+    "blessing"
+  ],
+  "appearsIn": [
+    "S03E03"
+  ],
+  "files": {
+    "blessing": "blessing.svg",
+    "blessing__smile": "blessing__smile.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "blessing": "right"
+  },
+  "notes": "Made in code by episodes/S03E03-vibhishana-chose-dharma/svg/make-cast.py. Mirror with flip."
+}
