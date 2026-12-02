@@ -1,0 +1,26 @@
+{
+  "id": "vaishampayana",
+  "divine": false,
+  "name": {
+    "en": "Vaishampayana",
+    "hi": "वैशम्पायन"
+  },
+  "role": "Vyasa's pupil, who first recited the Mahabharata at Janamejaya's sacrifice",
+  "look": "The pandu rig as a young brahmin: topknot, sacred thread, white dhoti, a palm-leaf book.",
+  "sourceNotes": "MBh CE 1.54.21-24; 1.57.74-75.",
+  "poses": [
+    "reciting"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S03E07"
+  ],
+  "files": {
+    "reciting": "reciting.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "reciting": "right"
+  },
+  "notes": "Made in code by episodes/S03E07-vyasa-wrote-himself-in/svg/make-cast.py. Mirror with flip."
+}

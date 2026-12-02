@@ -1,0 +1,26 @@
+{
+  "id": "parashara",
+  "divine": false,
+  "name": {
+    "en": "Parashara",
+    "hi": "पराशर"
+  },
+  "role": "A great sage; Vyasa's father (and the narrator of the Vishnu Purana)",
+  "look": "The sage rig, grey hair and beard, saffron cloth.",
+  "sourceNotes": "MBh CE 1.57.56-69; Vishnu Purana 3.2.17 (\"my son Vyasa\").",
+  "poses": [
+    "standing-calm"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S03E07"
+  ],
+  "files": {
+    "standing-calm": "standing-calm.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "standing-calm": "right"
+  },
+  "notes": "Made in code by episodes/S03E07-vyasa-wrote-himself-in/svg/make-cast.py. Mirror with flip."
+}

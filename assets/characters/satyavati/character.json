@@ -1,0 +1,38 @@
+{
+  "id": "satyavati",
+  "divine": false,
+  "name": {
+    "en": "Satyavati",
+    "hi": "सत्यवती"
+  },
+  "role": "Vyasa's mother; a fisherman's daughter on the Yamuna, later Shantanu's queen and the Kuru queen mother",
+  "look": "Concept A: the women's rig, dusky skin, a river-blue sari with a gold border, a braid. Queen: a gold crown, grey in her hair, bangles.",
+  "sourceNotes": "MBh CE 1.57.54-71; 1.99.",
+  "poses": [
+    "holding-baby",
+    "farewell",
+    "queen-thinking",
+    "queen-welcome"
+  ],
+  "expressions": [
+    "eyes-closed"
+  ],
+  "appearsIn": [
+    "S03E07"
+  ],
+  "files": {
+    "farewell": "farewell.svg",
+    "holding-baby": "holding-baby.svg",
+    "queen-thinking": "queen-thinking.svg",
+    "queen-thinking__eyes-closed": "queen-thinking__eyes-closed.svg",
+    "queen-welcome": "queen-welcome.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "holding-baby": "right",
+    "farewell": "right",
+    "queen-thinking": "right",
+    "queen-welcome": "right"
+  },
+  "notes": "Made in code by episodes/S03E07-vyasa-wrote-himself-in/svg/make-cast.py. Mirror with flip."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vyasa",
+  "divine": false,
+  "name": {
+    "en": "Vyasa (Krishna Dvaipayana, Vedavyasa)",
+    "hi": "वेदव्यास"
+  },
+  "role": "The sage who divided the Veda and composed the Mahabharata; grandfather of the Kauravas and the Pandavas; a Chiranjeevi",
+  "look": "Concept B: the sage rig, dark skin, tawny matted hair and beard, white cloth. Young: the pandu rig with a tawny topknot, bark cloth and a sacred thread.",
+  "sourceNotes": "MBh CE 1.57.69-75 (birth on a Yamuna island; divided the Veda), 1.99.14 (dark: Krishna), 1.100.5 (tawny matted hair, brown beard), 1.54 (at Janamejaya's sacrifice); Vishnu Purana 3.2.17, 3.3.21.",
+  "poses": [
+    "writing",
+    "seated-calm",
+    "appearing",
+    "young-leaving"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S03E07"
+  ],
+  "files": {
+    "appearing": "appearing.svg",
+    "seated-calm": "seated-calm.svg",
+    "writing": "writing.svg",
+    "young-leaving": "young-leaving.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "writing": "right",
+    "seated-calm": "right",
+    "appearing": "right",
+    "young-leaving": "right"
+  },
+  "notes": "Made in code by episodes/S03E07-vyasa-wrote-himself-in/svg/make-cast.py. Mirror with flip."
+}
