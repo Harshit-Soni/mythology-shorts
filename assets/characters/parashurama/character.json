@@ -14,19 +14,28 @@
     "teaching",
     "accusing",
     "cursing",
-    "sleeping"
+    "sleeping",
+    "axe-raised",
+    "offering",
+    "empty-hands",
+    "meditating"
   ],
   "appearsIn": [
     "S01E04",
-    "S01E05"
+    "S01E05",
+    "S03E04"
   ],
   "files": {
-    "drawing-bow": "drawing-bow.svg",
-    "standing-axe": "standing-axe.svg",
-    "teaching": "teaching.svg",
     "accusing": "accusing.svg",
+    "axe-raised": "axe-raised.svg",
     "cursing": "cursing.svg",
-    "sleeping": "sleeping.svg"
+    "drawing-bow": "drawing-bow.svg",
+    "empty-hands": "empty-hands.svg",
+    "meditating": "meditating.svg",
+    "offering": "offering.svg",
+    "sleeping": "sleeping.svg",
+    "standing-axe": "standing-axe.svg",
+    "teaching": "teaching.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
@@ -35,7 +44,11 @@
     "teaching": "right",
     "accusing": "right",
     "cursing": "right",
-    "sleeping": "up (lying on his back, head at the left)"
+    "sleeping": "up (lying on his back, head at the left)",
+    "axe-raised": "right",
+    "offering": "right",
+    "empty-hands": "right",
+    "meditating": "right"
   },
-  "notes": "Made in code by episodes/S01E04-amba-vow-bhishma/svg/make-cast.py. All poses face right; mirror with flip."
+  "notes": "Made in code by episodes/S01E04-amba-vow-bhishma/svg/make-cast.py. All poses face right; mirror with flip. S03E04 poses (axe-raised, offering, empty-hands, meditating) by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py."
 }

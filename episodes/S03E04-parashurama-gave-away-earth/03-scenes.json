@@ -419,9 +419,9 @@
         },
         {
           "id": "calf-led-away",
-          "x": 0.72,
-          "y": 0.66,
-          "scale": 0.8,
+          "x": 0.64,
+          "y": 0.64,
+          "scale": 1.0,
           "action": "slide-right"
         }
       ],
@@ -952,7 +952,7 @@
           "expression": "calm"
         },
         {
-          "id": "kashyapa",
+          "id": "kashyapa-rishi",
           "pose": "receiving",
           "x": 0.7,
           "y": 0.84,
@@ -1072,7 +1072,7 @@
       "fx": [],
       "characters": [
         {
-          "id": "kashyapa",
+          "id": "kashyapa-rishi",
           "pose": "pointing-away",
           "x": 0.52,
           "y": 1.4,
@@ -1460,7 +1460,7 @@
           "pose": "meditating",
           "x": 0.5,
           "y": 0.83,
-          "scale": 1.1,
+          "scale": 1.4,
           "flip": false,
           "action": "still",
           "expression": "calm"
@@ -1520,7 +1520,7 @@
           "id": "parashurama",
           "pose": "meditating",
           "x": 0.5,
-          "y": 1.15,
+          "y": 0.93,
           "scale": 2.0,
           "flip": false,
           "action": "still",
@@ -1569,8 +1569,8 @@
         {
           "id": "markandeya-silhouette",
           "x": 0.5,
-          "y": 0.6,
-          "scale": 1.1,
+          "y": 0.52,
+          "scale": 1.4,
           "action": "still"
         }
       ],
@@ -1608,43 +1608,43 @@
     "characters": [
       {
         "id": "parashurama",
-        "status": "new",
+        "status": "library",
         "poses": {
           "standing-axe": "library",
-          "axe-raised": "new",
-          "offering": "new",
-          "empty-hands": "new",
-          "meditating": "new"
+          "axe-raised": "library",
+          "offering": "library",
+          "empty-hands": "library",
+          "meditating": "library"
         }
       },
       {
         "id": "jamadagni",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "seated-calm": "new"
+          "seated-calm": "library"
         }
       },
       {
         "id": "kartavirya",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "seizing": "new",
-          "arms-spread": "new"
+          "seizing": "library",
+          "arms-spread": "library"
         }
       },
       {
-        "id": "kashyapa",
-        "status": "new",
+        "id": "kashyapa-rishi",
+        "status": "library",
         "poses": {
-          "receiving": "new",
-          "pointing-away": "new"
+          "receiving": "library",
+          "pointing-away": "library"
         }
       },
       {
         "id": "drona",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "asking": "new"
+          "asking": "library"
         }
       },
       {
@@ -1700,19 +1700,19 @@
       },
       {
         "id": "calf-led-away",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "arms-falling",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "princes-silhouette",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "fallen-water-pot",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "pyre-flames",
@@ -1720,7 +1720,7 @@
       },
       {
         "id": "crowns-falling",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "fallen-crown",
@@ -1728,19 +1728,19 @@
       },
       {
         "id": "ancestors-spirits",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "earth-orb",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "axe-and-bow",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "markandeya-silhouette",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "seal-stamp",

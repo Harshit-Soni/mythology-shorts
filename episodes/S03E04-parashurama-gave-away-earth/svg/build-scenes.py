@@ -74,7 +74,7 @@ glow = lambda x, y, r, c: {'type': 'glow', 'x': x, 'y': y, 'r': r, 'color': c, '
 PR = lambda pose, x, y, sc, **kw: C('parashurama', pose, x, y, sc, action=kw.pop('action', 'still'), **kw)
 JM = lambda pose, x, y, sc, **kw: C('jamadagni', pose, x, y, sc, flip=kw.pop('flip', True), action=kw.pop('action', 'still'), **kw)
 KV = lambda pose, x, y, sc, **kw: C('kartavirya', pose, x, y, sc, flip=kw.pop('flip', True), action=kw.pop('action', 'still'), **kw)
-KS = lambda pose, x, y, sc, **kw: C('kashyapa', pose, x, y, sc, flip=kw.pop('flip', True), action=kw.pop('action', 'still'), **kw)
+KS = lambda pose, x, y, sc, **kw: C('kashyapa-rishi', pose, x, y, sc, flip=kw.pop('flip', True), action=kw.pop('action', 'still'), **kw)
 
 scenes = [sting,
  # 1 hook: the whole earth below him at dusk; then the same ridge at night, alone
@@ -92,7 +92,7 @@ scenes = [sting,
  S('s03', 3, HM, light='dusk', narr=N(3), fx=[dust(14)], chars=[KV('seizing', 0.72, 0.80, 1.0, expression='proud')], props=[P('homa-cow', 0.3, 0.66, 0.7, 'still')],
    text=tag('Kartavirya', 'कार्तवीर्य', 'the thousand-armed king', 'हज़ार भुजाओं वाला राजा'), cam=zoom(1.0, 1.04), cues=[cut('calf', 'बछड़ा', 's03b')],
    sfx=[snd('drum-hit', at=0, vol=0.4)], notes='The thousand-armed king in the hermitage; the cow on the left, facing him. Vana 3.116.19-21 (Shanti: his sons, 12.49.40).'),
- S('s03b', 3, HM, light='dusk', props=[P('homa-cow', 0.34, 0.62, 1.2, 'still'), P('calf-led-away', 0.72, 0.66, 0.8, 'slide-right')], cam=zoom(1.0, 1.05, [0.4, 0.5]),
+ S('s03b', 3, HM, light='dusk', props=[P('homa-cow', 0.34, 0.62, 1.2, 'still'), P('calf-led-away', 0.64, 0.64, 1.0, 'slide-right')], cam=zoom(1.0, 1.05, [0.4, 0.5]),
    sfx=[snd('wind-desolate', at=0, vol=0.3)], notes='The calf pulled away to the right on a rope; the cow cries after it. No people needed.'),
  # 4 the thousand arms
  S('s04', 4, RS, light='dusk', narr=N(4), fx=[dust(18)], chars=[PR('axe-raised', 0.3, 0.81, 1.0, expression='furious'), KV('arms-spread', 0.72, 0.81, 1.0, expression='angry')],
@@ -144,13 +144,13 @@ scenes = [sting,
  S('s11', 11, MA, variant='dawn', light='dawn', narr=N(11), fx=[rays(0.75, 0.3)], chars=[PR('standing-axe', 0.3, 0.84, 0.95, expression='calm'), C('yudhishthira', 'arriving', 0.7, 0.84, 0.95, flip=True, action='bow', expression='calm')],
    text=tag('Yudhishthira', 'युधिष्ठिर'), cam=zoom(1.0, 1.04), cues=[cut('Bhagavata', 'भागवत', 's11b'), cut('Chiranjeevi', 'चिरंजीवी', 's11c')],
    notes='Ages later, Yudhishthira bows to him on Mahendra. 3.117.16-18.'),
- S('s11b', 11, MA, variant='dusk', light='divine', fx=[glow(0.5, 0.55, 0.35, GOLD), dust(6)], chars=[PR('meditating', 0.5, 0.83, 1.1, expression='calm')],
+ S('s11b', 11, MA, variant='dusk', light='divine', fx=[glow(0.5, 0.55, 0.35, GOLD), dust(6)], chars=[PR('meditating', 0.5, 0.83, 1.4, expression='calm')],
    text=tag('Bhagavata Purana', 'भागवत पुराण', 'he lives there even today', 'वो आज भी वहीं हैं'), cam=zoom(1.0, 1.05, [0.5, 0.55]), transition='dissolve',
    notes='Seated in meditation, the axe laid down beside him, at peace. Bhagavata 9.16.26.'),
- S('s11c', 11, MA, variant='dusk', light='divine', fx=[glow(0.5, 0.55, 0.4, GOLD), stars(20)], chars=[PR('meditating', 0.5, 1.15, 2.0, expression='calm')],
+ S('s11c', 11, MA, variant='dusk', light='divine', fx=[glow(0.5, 0.55, 0.4, GOLD), stars(20)], chars=[PR('meditating', 0.5, 0.93, 2.0, expression='calm')],
    text=tag('Chiranjeevi', 'चिरंजीवी', 'one who never died', 'जो कभी नहीं मरे'), cam=zoom(1.0, 1.04, [0.5, 0.4]), music=1.0, notes='Closer, calm. The series tag.'),
  # 12 tease
- S('s12', 12, HM, variant='dusk', light='silhouette', narr=N(12), props=[P('markandeya-silhouette', 0.5, 0.6, 1.1, 'still')], text=tag('Markandeya', 'मार्कण्डेय', 'next episode', 'अगली कड़ी'),
+ S('s12', 12, HM, variant='dusk', light='silhouette', narr=N(12), props=[P('markandeya-silhouette', 0.5, 0.52, 1.4, 'still')], text=tag('Markandeya', 'मार्कण्डेय', 'next episode', 'अगली कड़ी'),
    cam=zoom(1.0, 1.06), sfx=[snd('drum-boom-deep', at=0, vol=0.6)], transition='cut-to-black', notes='A boy clinging to a Shiva linga, in silhouette at dusk. (S03E05; research before voicing.)'),
 ]
 

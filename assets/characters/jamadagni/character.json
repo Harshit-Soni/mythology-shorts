@@ -1,0 +1,25 @@
+{
+  "id": "jamadagni",
+  "divine": false,
+  "name": {
+    "en": "Jamadagni",
+    "hi": "जमदग्नि"
+  },
+  "role": "Parashurama's father, an ascetic of the Bhrigus",
+  "look": "Concept A: the sage rig, old, white hair and beard, saffron bark cloth.",
+  "sourceNotes": "MBh CE 3.116.1-4, 25-27; 12.49.27-29, 42-43. Shown only at prayer; his death is never shown.",
+  "poses": [
+    "seated-calm"
+  ],
+  "appearsIn": [
+    "S03E04"
+  ],
+  "files": {
+    "seated-calm": "seated-calm.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "seated-calm": "right"
+  },
+  "notes": "Made in code by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py. Mirror with flip."
+}

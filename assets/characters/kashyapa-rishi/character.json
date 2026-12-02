@@ -1,0 +1,28 @@
+{
+  "id": "kashyapa-rishi",
+  "divine": false,
+  "name": {
+    "en": "Kashyapa",
+    "hi": "कश्यप"
+  },
+  "role": "The sage who received the earth from Parashurama",
+  "look": "Concept B: the sage rig, silver-grey hair, white and gold cloth.",
+  "sourceNotes": "MBh CE 12.49.56-60; Valmiki CE 1.74.25, 1.75.13. Not the healer Kashyapa (`kashyapa`, S01E07).",
+  "poses": [
+    "receiving",
+    "pointing-away"
+  ],
+  "appearsIn": [
+    "S03E04"
+  ],
+  "files": {
+    "pointing-away": "pointing-away.svg",
+    "receiving": "receiving.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "receiving": "right",
+    "pointing-away": "right"
+  },
+  "notes": "Made in code by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py. Mirror with flip."
+}

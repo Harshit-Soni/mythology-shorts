@@ -1,0 +1,28 @@
+{
+  "id": "kartavirya",
+  "divine": false,
+  "name": {
+    "en": "Kartavirya Arjuna",
+    "hi": "कार्तवीर्य अर्जुन"
+  },
+  "role": "The thousand-armed king of the Haihayas",
+  "look": "Concept A: the pandu rig, warm brown skin, deep teal and gold, a tall crown and moustache; twelve more arms with open hands fanned behind him (reads as \"thousand-armed\" at phone size).",
+  "sourceNotes": "MBh CE 12.49.30-32 (sahasrabahu), 3.116.19-24. Colours are a design choice.",
+  "poses": [
+    "seizing",
+    "arms-spread"
+  ],
+  "appearsIn": [
+    "S03E04"
+  ],
+  "files": {
+    "arms-spread": "arms-spread.svg",
+    "seizing": "seizing.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "seizing": "right",
+    "arms-spread": "right"
+  },
+  "notes": "Made in code by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py. Mirror with flip."
+}

@@ -9,17 +9,21 @@
   "look": "The sage rig with white hair and beard, a slate-blue dhoti and a gold sash.",
   "sourceNotes": "Shanti §II.",
   "poses": [
-    "refusing"
+    "refusing",
+    "asking"
   ],
   "appearsIn": [
-    "S01E05"
+    "S01E05",
+    "S03E04"
   ],
   "files": {
+    "asking": "asking.svg",
     "refusing": "refusing.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
-    "refusing": "right"
+    "refusing": "right",
+    "asking": "right"
   },
-  "notes": "Made in code by episodes/S01E05-karna-two-curses/svg/make-cast.py. All poses face right; mirror with flip."
+  "notes": "Made in code by episodes/S01E05-karna-two-curses/svg/make-cast.py. All poses face right; mirror with flip. S03E04 poses (asking) by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py."
 }
