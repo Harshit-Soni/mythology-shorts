@@ -9,8 +9,8 @@
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "Temple tradition (Tamil Nadu) · Mahabharata, Vana Parva · Bhagavata Purana",
-    "hi": "तमिलनाडु की मंदिर-परंपरा · महाभारत, वन पर्व · भागवत पुराण"
+    "en": "Temple tradition (Tamil Nadu) · Mahabharata, Vana Parva",
+    "hi": "तमिलनाडु की मंदिर-परंपरा · महाभारत, वन पर्व"
   },
   "safeZone": {
     "bottom": 0.2,
@@ -1480,86 +1480,6 @@
       "light": "divine",
       "fx": [
         {
-          "type": "rays",
-          "x": 0.7,
-          "y": 0.3,
-          "color": "#FFE6B0"
-        },
-        {
-          "type": "glow",
-          "x": 0.4,
-          "y": 0.55,
-          "r": 0.3,
-          "color": "#E8B53A",
-          "pulse": true
-        }
-      ],
-      "characters": [
-        {
-          "id": "markandeya",
-          "pose": "sage-speaking",
-          "x": 0.32,
-          "y": 0.8,
-          "scale": 0.95,
-          "flip": false,
-          "action": "still",
-          "expression": "calm"
-        },
-        {
-          "id": "shiva",
-          "pose": "blessing",
-          "x": 0.7,
-          "y": 0.8,
-          "scale": 1.0,
-          "flip": true,
-          "action": "still",
-          "expression": "calm"
-        }
-      ],
-      "props": [],
-      "camera": {
-        "move": "slow-zoom-in",
-        "from": 1.0,
-        "to": 1.04
-      },
-      "narration": {
-        "en": "And in the Bhagavata Purana, Shiva blesses him: no old age, no death, until this age ends. That's why he's a Chiranjeevi.",
-        "hi": "और भागवत पुराण में शिव उन्हें वर देते हैं: न बुढ़ापा, न मृत्यु, इस युग के अंत तक। इसीलिए मार्कण्डेय चिरंजीवी हैं।"
-      },
-      "onScreenText": {
-        "en": "Bhagavata Purana",
-        "hi": "भागवत पुराण",
-        "style": "name-tag"
-      },
-      "cues": [
-        {
-          "onWord": {
-            "en": "That's",
-            "hi": "इसीलिए"
-          },
-          "do": "hard-cut-to",
-          "target": "s12b"
-        }
-      ],
-      "sfx": [
-        {
-          "id": "temple-bells",
-          "at": 0,
-          "volume": 0.4
-        }
-      ],
-      "transition": "cut",
-      "notes": "Shiva blesses the sage: no old age, no death, until this age ends. Bhagavata 12.10.36."
-    },
-    {
-      "id": "s12b",
-      "beat": 12,
-      "type": "character",
-      "background": "hermitage",
-      "backgroundVariant": "dusk",
-      "light": "divine",
-      "fx": [
-        {
           "type": "glow",
           "x": 0.46,
           "y": 0.5,
@@ -1595,8 +1515,8 @@
         ]
       },
       "narration": {
-        "en": "",
-        "hi": ""
+        "en": "That's why he's a Chiranjeevi.",
+        "hi": "इसीलिए मार्कण्डेय चिरंजीवी हैं।"
       },
       "onScreenText": {
         "en": "Chiranjeevi",
@@ -1608,10 +1528,16 @@
         }
       },
       "cues": [],
-      "sfx": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
       "music": 1.0,
       "transition": "dissolve",
-      "notes": "Close, at peace. The series tag."
+      "notes": "Close on the ancient sage, at peace. The series tag."
     },
     {
       "id": "s13",

@@ -3,7 +3,7 @@ The series sting plus shots for 13 beats. Shots inside a beat stay in one place 
 about every 3 s without the story jumping. Close-ups are the same rigs at scale 2+ with the feet below the frame (y > 1).
 Axis: Markandeya (boy and sage) is always on the left facing right; whoever he faces (the linga, Yama, Shiva,
 Yudhishthira, Krishna) is on the right, mirrored to face left. Beats 2-7 are the temple tradition (framed by a source tag on s02,
-closed in beat 8); beats 8-11 the Mahabharata; beat 12 the Bhagavata. Violence symbolic: Yama is thrown back in light, then restored.
+closed in beat 8); beats 8-12 the Mahabharata (v1.2: the Bhagavata line was removed). Violence symbolic: Yama is thrown back in light, then restored.
 Run:  python3 episodes/S03E05-markandeya-death-could-not-take/svg/build-scenes.py <repo root>
 """
 import json, os, re, sys
@@ -141,12 +141,10 @@ scenes = [sting,
    cam=zoom(1.0, 1.04), cues=[cut('boon', 'वर', 's11b')], notes='He points out Krishna, standing among them: "this Janardana, your kinsman". 3.187.50.'),
  S('s11b', 11, FH, light='dawn', chars=[MK('sage-speaking', 0.46, 1.35, 2.4, expression='calm', speaking=True)], cam=zoom(1.0, 1.05, [0.46, 0.36]),
    notes='Close: "By his boon, I have a long life, and I die only when I choose." 3.187.51.'),
- # 12 the Bhagavata: Shiva's boon
- S('s12', 12, HM, variant='dusk', light='divine', narr=N(12), fx=[rays(0.7, 0.3), glow(0.4, 0.55, 0.3, GOLD)], chars=[MK('sage-speaking', 0.32, 0.80, 0.95, expression='calm'), SV('blessing', 0.7, 0.80, 1.0, expression='calm')],
-   text=tag('Bhagavata Purana', 'भागवत पुराण'), cam=zoom(1.0, 1.04), cues=[cut("That's", 'इसीलिए', 's12b')], sfx=[snd('temple-bells', at=0, vol=0.4)],
-   notes='Shiva blesses the sage: no old age, no death, until this age ends. Bhagavata 12.10.36.'),
- S('s12b', 12, HM, variant='dusk', light='divine', fx=[glow(0.46, 0.5, 0.4, GOLD), stars(16)], chars=[MK('sage-speaking', 0.46, 1.35, 2.4, expression='calm')],
-   text=tag('Chiranjeevi', 'चिरंजीवी', 'one who never died', 'जो कभी नहीं मरे'), cam=zoom(1.0, 1.05, [0.46, 0.4]), music=1.0, transition='dissolve', notes='Close, at peace. The series tag.'),
+ # 12 that's why he's a Chiranjeevi (v1.2: the Bhagavata line was removed at the owner's request)
+ S('s12', 12, HM, variant='dusk', light='divine', narr=N(12), fx=[glow(0.46, 0.5, 0.4, GOLD), stars(16)], chars=[MK('sage-speaking', 0.46, 1.35, 2.4, expression='calm')],
+   text=tag('Chiranjeevi', 'चिरंजीवी', 'one who never died', 'जो कभी नहीं मरे'), cam=zoom(1.0, 1.05, [0.46, 0.4]), music=1.0, sfx=[snd('temple-bells', at=0, vol=0.3)],
+   transition='dissolve', notes='Close on the ancient sage, at peace. The series tag.'),
  # 13 tease
  S('s13', 13, 'red-sky-plain', variant='dusk', light='silhouette', narr=N(13), props=[P('kripa-silhouette', 0.5, 0.55, 1.3, 'still')], text=tag('Kripa', 'कृपाचार्य', 'next episode', 'अगली कड़ी'),
    cam=zoom(1.0, 1.06), sfx=[snd('drum-boom-deep', at=0, vol=0.6)], transition='cut-to-black', notes='A warrior-teacher with a bow, in silhouette. (S03E06; research first.)'),
@@ -166,7 +164,7 @@ TITLE = {'en': "The Boy Death Couldn't Take", 'hi': 'जिसे मृत्�
 doc = {
  'id': 'S03E05', 'title': TITLE,
  'format': 'short', 'width': 1080, 'height': 1920, 'fps': 30,
- 'sourceCredit': {'en': 'Temple tradition (Tamil Nadu) · Mahabharata, Vana Parva · Bhagavata Purana', 'hi': 'तमिलनाडु की मंदिर-परंपरा · महाभारत, वन पर्व · भागवत पुराण'},
+ 'sourceCredit': {'en': 'Temple tradition (Tamil Nadu) · Mahabharata, Vana Parva', 'hi': 'तमिलनाडु की मंदिर-परंपरा · महाभारत, वन पर्व'},
  'safeZone': {'bottom': 0.2, 'right': 0.12}, 'grade': {'grain': 0.12, 'vignette': 0.45, 'shadows': True}, 'sound': e03['sound'],
  'thumbnail': {'scene': 's01', 'at': 0.5, 'series': {'en': 'Chiranjeevi · Episode 5', 'hi': 'चिरंजीवी · भाग 5'},
    'title': TITLE, 'titleLines': {'en': ['Death Came.', 'Death Lost.'], 'hi': ['मौत लेने आई,', 'और हार गई']}},

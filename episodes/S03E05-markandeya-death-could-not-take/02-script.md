@@ -1,40 +1,39 @@
 # Script: S03E05, The Boy Death Couldn't Take
 
+**v1.2 (2026-12-02, after render):** owner's choice: **the Bhagavata line is removed.** Beat 12 is now only "That's why he's a Chiranjeevi." / "इसीलिए मार्कण्डेय चिरंजीवी हैं।", following Krishna's boon in beat 11. The sentence was cut out of the existing voice takes, not re-voiced. The Bhagavata's boon stays in the research and the replies.
+
 **v1.1 (2026-12-02):** owner review applied after checking each point.
 - **Beat 8:** "already an ancient sage" / "पहले से ही", so the jump from boy to sage reads clearly.
 - **Beat 10 visual:** the child is seated on a couch on the banyan's branch, as in MBh 3.186.82–83. It is not on a leaf.
 - **HI beat 4:** comma dropped.
 - **HI beat 7:** "सदा सोलह के ही रहे" (past tense, like the rest).
-- **Voice:** a short pause before "That's why he's a Chiranjeevi." / "इसीलिए".
+- **Voice:** a short pause before "That's why he's a Chiranjeevi." / "इसीलिए" (v1.2: now a pause after beat 11).
 - **HI ready cuts:** "न बुढ़ापा," added.
 
-**v1 (2026-12-02).** Option A, the owner's choice: **the famous Yama-and-linga story is told as the temple tradition it is**, named in beat 2 and closed off in beat 8. The story then moves to what the Mahabharata and the Bhagavata say.
+**v1 (2026-12-02).** Option A, the owner's choice: **the famous Yama-and-linga story is told as the temple tradition it is**, named in beat 2 and closed off in beat 8. The story then moves to what the Mahabharata says (v1 also had a Bhagavata line; removed in v1.2).
 
 **Spine:**
 1. Death came for a boy, and lost.
 2. *(Temple tradition)* His father's choice: a good son with sixteen years.
 3. The last day: the boy hugs the linga; Yama's noose catches both; Shiva strikes Death down; the boy stays sixteen.
 4. *(Mahabharata)* The same Markandeya, thousands of years old, tells Yudhishthira he watched the world end.
-5. The child on the banyan: he sees the world inside him; it was Krishna, whose boon gave him "death only when I choose".
-6. *(Bhagavata)* Shiva's boon: no old age, no death until this age of the world ends.
+5. The child on the banyan: he sees the world inside him; it was Krishna, whose boon gave him "death only when I choose". That's why he's a Chiranjeevi.
 
-**The hook's promise and its payoff:** beat 1 says *Death came for a boy of sixteen, and lost*. Beats 3–7 pay it off (the tradition). Beats 11–12 make it last (the texts).
+**The hook's promise and its payoff:** beat 1 says *Death came for a boy of sixteen, and lost*. Beats 3–7 pay it off (the tradition). Beats 11–12 make it last (the Mahabharata: Krishna's boon).
 
 **Opening:** the series sting, **चिरंजीवी V / CHIRANJEEVI V** (≈1 s).
 
-**Length:** EN 239 words ≈ 93 s, HI 244 words ≈ 101 s, both with the sting (EN at 2.6 words/s; HI at 2.45). About as long as E04 (90 / 98 s). It needs both halves, the tradition and the texts, so it's over the series' 75–85 s band; flagged.
+**Length (v1.2):** EN 222 words, HI 226 words; the real takes run EN ≈ 90 s, HI ≈ 94 s with the end card trimmed accordingly (v1.1: EN 239 / HI 244 words), both with the sting (EN at 2.6 words/s; HI at 2.45). About as long as E04 (90 / 98 s). It needs both halves, the tradition and the texts, so it's over the series' 75–85 s band; flagged.
 
 **Source used:**
 - Temple tradition (Thirukkadavoor; Tevaram): beats 2–7.
 - Mahabharata, critical edition: Vana 3.180, 3.186–187.
-- Bhagavata Purana 12.10.36.
 
 **The research rows are not yet verified by the owner.**
 
 **Source on screen:**
 - s02: "Temple tradition, Tamil Nadu" / "तमिलनाडु की मंदिर-परंपरा".
 - s08: "Mahabharata, Vana Parva" / "महाभारत, वन पर्व".
-- s12: "Bhagavata Purana" / "भागवत पुराण".
 
 **Left out (for one plain thread):**
 - The Mahamrityunjaya mantra (a later attribution).
@@ -59,15 +58,14 @@ All of these go in the replies.
 | 9 | He told Yudhishthira how he watched the world end: one endless ocean, and he alone, adrift. | The sage speaking to Yudhishthira; then a dark endless sea, a tiny figure afloat | 8, 9 |
 | 10 | Then he saw a banyan tree, and on it, a child. "You're tired," the child said. "Rest inside me." And inside the child, Markandeya saw the whole world. | A great banyan on the water; on a wide branch, a glowing dark-blue child seated on a couch spread with cloth (MBh 3.186.82–86: **not on a leaf**, which is the Bhagavata's image); then, inside him, a world of rivers and cities, cut on "inside" | 10, 11 |
 | 11 | That child, he said, was Krishna. "By his boon, I have a long life, and I die only when I choose." | Krishna's silhouette or a glowing child; the old sage speaking | 13 |
-| 12 | And in the Bhagavata Purana, Shiva blesses him: no old age, no death, until this age ends. That's why he's a Chiranjeevi. | Source tag; Shiva and Parvati blessing the sage; tag *Chiranjeevi* | 17 |
+| 12 | That's why he's a Chiranjeevi. | Close on the ancient sage, at peace; tag *Chiranjeevi* | 13 |
 | 13 (tease) | Next: Kripa. | A warrior-teacher's silhouette. Tag: *Kripa* | (S03E06) |
 
-**Word count:** 239 · **Read-aloud time:** ≈ 93 s with the sting
+**Word count:** 222 · **Read-aloud time:** ≈ 86 s with the sting
 
 **Ready cuts (EN):**
 - Beat 7: drop *"and at the gods' plea, Yama was revived"* (−8). Keep it if possible: it keeps the god of death from being shown simply destroyed.
 - Beat 9: drop *"one endless ocean,"* (−3).
-- Beat 12: drop *"no old age,"* (−3).
 
 ## हिंदी
 | Beat | Narration | On-screen |
@@ -83,15 +81,14 @@ All of these go in the replies.
 | 9 | उन्होंने युधिष्ठिर को बताया कि उन्होंने दुनिया का अंत देखा है: एक अंतहीन सागर, और उसमें अकेले वो। | Same as EN |
 | 10 | तभी उन्हें एक बरगद दिखा, और उस पर एक बालक। बालक बोला: "तुम थक गए हो। मेरे भीतर विश्राम करो।" और उस बालक के भीतर मार्कण्डेय ने पूरा संसार देखा। | Same as EN |
 | 11 | वो बालक, उन्होंने कहा, कृष्ण थे: "उन्हीं के वर से मुझे लंबी उम्र मिली, और मृत्यु तभी आएगी, जब मैं चाहूँ।" | Same as EN |
-| 12 | और भागवत पुराण में शिव उन्हें वर देते हैं: न बुढ़ापा, न मृत्यु, इस युग के अंत तक। इसीलिए मार्कण्डेय चिरंजीवी हैं। | Tag: *चिरंजीवी* |
+| 12 | इसीलिए मार्कण्डेय चिरंजीवी हैं। | Tag: *चिरंजीवी* |
 | 13 (tease) | अगली बार: कृपाचार्य। | Tag: *कृपाचार्य* |
 
-**Word count:** 244 · **Read-aloud time:** ≈ 101 s with the sting
+**Word count:** 226 · **Read-aloud time:** ≈ 93 s with the sting
 
 **Ready cuts (HI):**
 - Beat 7: drop *"और देवताओं की विनती पर यमराज फिर जीवित हुए"* (−8).
 - Beat 9: drop *"एक अंतहीन सागर,"* (−3).
-- Beat 12: drop *"न बुढ़ापा,"* (−2), matching the EN cut.
 
 ## The hook, and how it's paid off
 | Said in beat 1 | Paid off in |
@@ -99,7 +96,7 @@ All of these go in the replies.
 | Death came in person | 5: Yama comes himself and throws his noose |
 | for a boy of sixteen | 3: the good son with sixteen years; 4: the last day |
 | and lost | 7: Shiva strikes Death down; the boy stays sixteen |
-| (series: why he never died) | 11: Krishna's boon, "death only when I choose"; 12: Shiva's boon in the Bhagavata |
+| (series: why he never died) | 11: Krishna's boon, "death only when I choose"; 12: "That's why he's a Chiranjeevi" |
 
 ## First-time viewer check
 | Question a newcomer asks | Where it's answered |
@@ -109,7 +106,7 @@ All of these go in the replies.
 | Who is "Death"? | 5: Yama, the god of death |
 | Why did the noose catch Shiva? | 6: the boy was hugging the linga |
 | Did Shiva kill Death for good? | 7: Yama was brought back at the gods' plea |
-| Why is he a Chiranjeevi? | 7 (tradition), 11 (Mahabharata), 12 (Bhagavata) |
+| Why is he a Chiranjeevi? | 7 (tradition), 11 (Mahabharata), 12 |
 
 Each quote names its speaker: 10 the child, 11 Markandeya quoting himself.
 
@@ -128,10 +125,7 @@ Each quote names its speaker: 10 the child, 11 Markandeya quoting himself.
   - "You're tired; rest inside me": *jānāmi tvā pariśrāntaṁ… abhyantaraṁ śarīraṁ me praviśya… āssva* (3.186.88–89).
   - The world inside: 3.186.92–93.
 - **Beat 11:** *sa eṣa… janārdanaḥ… asyaiva varadānād… dīrgham āyuś ca svacchandamaraṇaṁ tathā* (3.187.50–51): "this is Janardana… by his boon… long life, and death at will". "I die only when I choose" is the plain form of *svacchandamaraṇa*.
-- **Beat 12:**
-  - Bhagavata 12.10.36: "until the very end of this creation cycle… freedom from old age and death". "Until this age of the world ends" is the plain form of *ā kalpānta*.
-  - Parvati is present (12.10.35): optional in the picture.
-  - "Chiranjeevi": the traditional verse names him as the eighth.
+- **Beat 12:** "Chiranjeevi": the traditional verse names him as the eighth. (v1's Bhagavata line, 12.10.36, was removed in v1.2; it stays in the replies.)
 - **Beat 13:** Kripa, S03E06 in the series plan. Kept to the name only until E06 is researched.
 
 ## Sensitivity

@@ -2,7 +2,7 @@
 
 Episode 5 of **S03 Chiranjeevi: the ones who never died**. It ends on a tease for E06: Kripa.
 
-**Length:** EN 1:37, HI 1:40 (with the end card).
+**Length:** EN 1:30, HI 1:34 (with the end card; v1.2, the Bhagavata line removed).
 
 **Before posting:**
 - Watch both on a phone, with the sound on and off.
@@ -18,7 +18,7 @@ Episode 5 of **S03 Chiranjeevi: the ones who never died**. It ends on a tease fo
   - The child sits **on a couch on a branch**, not on a leaf (3.186.82–83).
   - It is Krishna (3.187.50), whose boon gave him "long life and death at will" (3.187.51).
   - Yudhishthira also says it is "by Brahma's grace" (3.186.7).
-- **Bhagavata 12.10.36:** Shiva's boon of "freedom from old age and death" until the end of the creation cycle. Bhagavata 12.8.2–5 puts the infant on a banyan leaf.
+- **The video no longer cites the Bhagavata** (its line was removed at the owner's request, v1.2). Keep the Bhagavata out of the descriptions and captions; it appears only in the replies (Shiva's boon, 12.10.36; the infant on a leaf, 12.8.2–5).
 - **Yama is struck down and revived.** Never describe the scene as Shiva "killing Death" without the revival.
 - **Kalantaka** (Shiva as "ender of Death") is the tradition's name for this form.
 
@@ -46,7 +46,6 @@ Episode 5 of **S03 Chiranjeevi: the ones who never died**. It ends on a tease fo
   > **Sources**
   > • Shiva saves the boy from Yama: the temple tradition of Thirukkadavoor, Tamil Nadu (sung in the Tevaram hymns). It is not in the Mahabharata or the Bhagavata.
   > • The ancient sage, the end of the world, the child on the banyan, "death only when I choose": Mahabharata, Vana Parva 3.180–187 (critical edition)
-  > • Shiva's boon, "no old age, no death until this age ends": Bhagavata Purana 12.10.36: https://vedabase.io/en/library/sb/12/10/36/
   > • Mahabharata Sanskrit text (BORI): https://bombay.indology.info/mahabharata/statement.html
   >
   > #Markandeya #Chiranjeevi #Shiva #IndianMythology #TheLostGyaan
@@ -68,7 +67,6 @@ Episode 5 of **S03 Chiranjeevi: the ones who never died**. It ends on a tease fo
   > Srot (sources)
   > • Shiv ne baalak ko Yamraj se bachaya: Tirukkadavoor (Tamil Nadu) ki mandir-parampara, Tevaram bhajanon mein. Ye Mahabharat ya Bhagwat mein nahi hai.
   > • Prachin rishi, pralay, bargad par baalak, "mrityu tabhi aayegi jab main chaahoon": Mahabharat, Van Parv 3.180–187
-  > • Shiv ka var, "na budhapa, na mrityu, is yug ke ant tak": Bhagwat Puran 12.10.36: https://vedabase.io/en/library/sb/12/10/36/
   > • Mahabharat ka Sanskrit path (BORI): https://bombay.indology.info/mahabharata/statement.html
   >
   > #Markandey #Chiranjeevi #Shiv #IndianMythology #TheLostGyaan
@@ -94,7 +92,7 @@ Episode 5 of **S03 Chiranjeevi: the ones who never died**. It ends on a tease fo
   - Retold in Vettam Mani's *Puranic Encyclopaedia* ([wisdomlib](https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241756.html)).
   - **A Sanskrit Purana source was not found.**
 - **Mahabharata, critical edition (BORI):** Vana 3.180.5, 3.180.39–40; 3.186.2–12, 77–93, 113–129; 3.187.50–52 ([MBh03.txt](https://bombay.indology.info/mahabharata/text/UR/MBh03.txt)).
-- **Bhagavata Purana:** [12.8.2–5](https://vedabase.io/en/library/sb/12/8/2-5/), [12.8.7–11](https://vedabase.io/en/library/sb/12/8/7-11/), [12.10.36](https://vedabase.io/en/library/sb/12/10/36/).
+- **Bhagavata Purana** (for the replies only; not cited in the video): [12.8.2–5](https://vedabase.io/en/library/sb/12/8/2-5/), [12.8.7–11](https://vedabase.io/en/library/sb/12/8/7-11/), [12.10.36](https://vedabase.io/en/library/sb/12/10/36/).
 
 ## Comment replies to have ready
 - *"This is from the Shiva Purana / Markandeya Purana!"* → It's a famous story, but we couldn't find the Yama scene in the Mahabharata or the Bhagavata. We traced it to the Thirukkadavoor temple tradition in Tamil Nadu, sung in the Tevaram hymns. If you know a Purana chapter that tells it, please share it and we'll add it.

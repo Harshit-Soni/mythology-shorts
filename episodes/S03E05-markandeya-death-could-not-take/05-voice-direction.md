@@ -71,3 +71,10 @@
 |---|---|
 | EN | ✅ node `XNwNUkewrT3ZZcwXed0m`, generation `qEUNFKqS0CWNtVNDxZpX`, 1,598 credits · 93.1 s take, speech ends 94.5 s with the sting · Scribe node `HZ7DSUALzi3hEkQBziKg`, 239/239 words matched · offline Whisper (small.en): every word spoken, no tag read aloud; it heard "the temple's story" as "the temple story", so check by ear |
 | HI | ✅ node `gVgv5mx2219h3cYFoZRo`, generation `GhuqfR2Mx8yFxgfYoFCh`, 1,502 credits · 96.5 s take, speech ends 97.9 s · Scribe node `0DYdq0Qz3JTSJG4kfubu`, 244/244 words matched · **needs a human listen** (Scribe repeats the prompt back) |
+
+**v1.2 (2026-12-02):** at the owner's request, the Bhagavata sentence in beat 12 was **cut out of both takes**, so nothing was re-voiced and no credits were spent.
+- **EN:** removed from "And in the Bhagavata Purana…" to "…until this age ends."
+- **HI:** removed from "और भागवत पुराण…" to "…इस युग के अंत तक।"
+- **The cuts** sit inside measured silences, with 0.2 s added. The audio runs about 0.1 s ahead of Scribe's word times, so the first cut, made on Scribe's times, had kept the start of "And". The Whisper check on the new join hears "…when I choose. That's why he's a Chiranjeevi."
+- **Result:** speech ends at EN 87.6 s (222/222 words) and HI 91.4 s (226/226).
+- **Files:** the cut takes and shifted word times are in `audio/`, imported with voice:import.

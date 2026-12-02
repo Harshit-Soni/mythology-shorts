@@ -2,8 +2,8 @@
  "episode": "S03E05",
  "lang": "en",
  "source": "elevenlabs-flow + scribe",
- "matched": "239/239",
- "total": 94.51,
+ "matched": "222/222",
+ "total": 87.61,
  "words": [
   {
    "beat": 1,
@@ -1297,147 +1297,45 @@
   },
   {
    "beat": 12,
-   "text": "And",
-   "start": 83.541,
-   "end": 83.55
-  },
-  {
-   "beat": 12,
-   "text": "in",
-   "start": 83.63,
-   "end": 83.67
-  },
-  {
-   "beat": 12,
-   "text": "the",
-   "start": 83.71,
-   "end": 83.79
-  },
-  {
-   "beat": 12,
-   "text": "Bhagavata",
-   "start": 83.83,
-   "end": 84.35
-  },
-  {
-   "beat": 12,
-   "text": "Purana,",
-   "start": 84.39,
-   "end": 85.11
-  },
-  {
-   "beat": 12,
-   "text": "Shiva",
-   "start": 85.15,
-   "end": 85.47
-  },
-  {
-   "beat": 12,
-   "text": "blesses",
-   "start": 85.55,
-   "end": 85.95
-  },
-  {
-   "beat": 12,
-   "text": "him:",
-   "start": 86.19,
-   "end": 86.59
-  },
-  {
-   "beat": 12,
-   "text": "no",
-   "start": 86.67,
-   "end": 86.75
-  },
-  {
-   "beat": 12,
-   "text": "old",
-   "start": 86.83,
-   "end": 86.99
-  },
-  {
-   "beat": 12,
-   "text": "age,",
-   "start": 87.15,
-   "end": 87.71
-  },
-  {
-   "beat": 12,
-   "text": "no",
-   "start": 87.79,
-   "end": 87.95
-  },
-  {
-   "beat": 12,
-   "text": "death,",
-   "start": 88.03,
-   "end": 88.723
-  },
-  {
-   "beat": 12,
-   "text": "until",
-   "start": 88.857,
-   "end": 88.99
-  },
-  {
-   "beat": 12,
-   "text": "this",
-   "start": 89.07,
-   "end": 89.31
-  },
-  {
-   "beat": 12,
-   "text": "age",
-   "start": 89.39,
-   "end": 89.63
-  },
-  {
-   "beat": 12,
-   "text": "ends.",
-   "start": 89.71,
-   "end": 90.51
-  },
-  {
-   "beat": 12,
    "text": "That's",
-   "start": 90.59,
-   "end": 90.83
+   "start": 83.69,
+   "end": 83.93
   },
   {
    "beat": 12,
    "text": "why",
-   "start": 90.91,
-   "end": 91.07
+   "start": 84.01,
+   "end": 84.17
   },
   {
    "beat": 12,
    "text": "he's",
-   "start": 91.11,
-   "end": 91.23
+   "start": 84.21,
+   "end": 84.33
   },
   {
    "beat": 12,
    "text": "a",
-   "start": 91.31,
-   "end": 91.35
+   "start": 84.41,
+   "end": 84.45
   },
   {
    "beat": 12,
    "text": "Chiranjeevi.",
-   "start": 91.39,
-   "end": 92.59
+   "start": 84.49,
+   "end": 85.69
   },
   {
    "beat": 13,
    "text": "Next:",
-   "start": 92.67,
-   "end": 93.39
+   "start": 85.77,
+   "end": 86.49
   },
   {
    "beat": 13,
    "text": "Kripa.",
-   "start": 93.43,
-   "end": 94.11
+   "start": 86.53,
+   "end": 87.21
   }
  ]
 }

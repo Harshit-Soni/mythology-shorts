@@ -75,3 +75,8 @@ All three Shiva options share his iconography:
   - EN: "Death Came. / Death Lost." The first version, "Death Came for Him.", ran off the edge.
   - HI: "मौत लेने आई, / और हार गई".
   - Both show Yama looming over the boy at the linga.
+
+## v1.2 (2026-12-02): Bhagavata line removed
+- **Beat 12** is now only "That's why he's a Chiranjeevi." Its shots are one close-up of the ancient sage with the Chiranjeevi tag. The Shiva-blessing shot and the "Bhagavata Purana" tag are gone; `shiva/blessing` stays in the library.
+- **Source credit:** "Temple tradition (Tamil Nadu) · Mahabharata, Vana Parva". Previous spec in `review/03-scenes.pre-v1.2.json`.
+- **Re-rendered:** EN 89.8 s, HI 93.6 s with the end card; sync 222/222 and 226/226, 0 off-sync. Thumbnails unchanged.
