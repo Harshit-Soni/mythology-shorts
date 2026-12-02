@@ -73,6 +73,7 @@
 
 ## The choice before the script
 The famous hook (Death came for a boy and lost) rests on the **temple tradition**, not the epic.
+**Decided 2026-12-02 (owner): option A.**
 - **Option A (recommended): tell the famous story, framed honestly.**
   - Open with the tradition's hook, naming it in one line: "In the temple tradition of the South…" / "दक्षिण की मंदिर-परंपरा में…".
   - Close on the scripture: the Mahabharata's sage who has seen the world end and the child on the banyan; the Bhagavata's "conquered death" and Shiva's boon.
