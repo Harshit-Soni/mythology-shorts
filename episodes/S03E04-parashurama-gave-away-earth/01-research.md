@@ -72,7 +72,7 @@
   - **Option A (recommended):** leave it out. Say only that his father blessed him with long life, or rely on "he lives even today" (Bhagavata 9.16.26) and the next-age-sage verse.
   - **Option B:** one line ("his father's boon gave him long life"). Keep the mother out, and answer it in the replies with "and she was brought back to life" (3.116.17).
 
-  This is your call before the script.
+  **Decided 2026-12-02 (owner): option A.** Renuka is left out of the video; the boon and her revival go in the replies.
 - **The killings:** symbolic only. The axe flashes, crowns fall, and red water stands in for the five lakes at most. No bodies.
 - **Jamadagni's death:** an empty seat, a fallen water-pot, the cry "Rama! Rama!". No violence shown.
 - **Kshatriyas today:** some viewers identify as kshatriya. Tell it as the story's anger and its cost, ending in his giving everything up. Don't celebrate the killing.
