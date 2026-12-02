@@ -1,5 +1,12 @@
 # Script: S03E06, The Twins Found in the Reeds
 
+**v1.1 (2026-12-02):** owner review applied after checking each point.
+- **Beat 9 (EN):** "gave … to Kripa to teach" → "placed … in Kripa's care", so "teach/taught" isn't said three times. The pupil sense stays in the next sentence ("now he taught Arjuna's grandson"; 17.1.13 *śiṣyaṁ… dadau*).
+- **Beat 9 (HI):** "शिक्षा के लिए कृपाचार्य को सौंप दिया" → "कृपाचार्य के हाथों सौंप दिया", to break up the two "को". (The review said सिखाया came three times in Hindi: it comes once. The change is still better.)
+- **Beat 3 visual:** the sage walks away with no babies in shot; the reeds glow only after he's gone (1.120.12–13: he never knew).
+- **Voice:** a short pause before beat 11, "That's why he's a Chiranjeevi." / "इसीलिए…", so it lands as a closing stamp.
+- **Not changed:** the HI ready cut's "−7" is right (जब · पांडव · अंतिम · यात्रा · पर · निकले · तो = 7 words; the review counted 8).
+
 **v1 (2026-12-02).** Option A, the owner's choice: **the night raid is left out.** The script says only that Kripa was one of three left alive on his side. The raid (his objection *and* the gate) and Abhimanyu go in the replies, told whole.
 
 **Spine:**
@@ -15,7 +22,7 @@
 
 **Opening:** the series sting, **चिरंजीवी VI / CHIRANJEEVI VI** (≈1 s).
 
-**Length:** EN 220 words, HI 224 words (by the same count that gave E05 222 / 226 words = 90 / 94 s). Expect **EN ≈ 88 s, HI ≈ 93 s**, like E04/E05; over the series' 75–85 s band, flagged. (The first draft was 279 words; Drona's marriage and the "court" beat were cut, and every line tightened.)
+**Length:** EN 219 words, HI 222 words (v1.1) (by the same count that gave E05 222 / 226 words = 90 / 94 s). Expect **EN ≈ 88 s, HI ≈ 93 s**, like E04/E05; over the series' 75–85 s band, flagged. (The first draft was 279 words; Drona's marriage and the "court" beat were cut, and every line tightened.)
 
 **Sources used:** Mahabharata, critical edition: Adi 1.120, Shalya 9.1, Stri 11.10, Mahaprasthanika 17.1 (beats 2–9). Vishnu Purana 3.2.17 and Bhagavata 8.13.15–16 (beat 10).
 
@@ -32,18 +39,18 @@
 |---|---|---|---|
 | 1 (hook) | A baby left in the reeds grew up to be a man who never died. | A tall clump of reeds by a forest path, a cloth bundle in it; dissolve to an old warrior-teacher's silhouette against the dawn | 4, 21 |
 | 2 | In the Mahabharata, Kripa's father, the sage Sharadvan, was a mighty archer. Indra feared his tapas, and sent an apsara to break it. | Source tag; a sage-archer in a hermitage with bow and arrows, deep in tapas; Indra uneasy in heaven; an apsara sent down in light | 1, 2 |
-| 3 | Seeing her, his bow slipped from his hands, and he walked away. But in the reeds nearby, twins were born from him. | The bow falling (close); the sage walking away into the forest, not looking back; the reed clump glows, two babies in it | 3, 4 |
+| 3 | Seeing her, his bow slipped from his hands, and he walked away. But in the reeds nearby, twins were born from him. | The bow falling (close); the sage walking away into the forest, not looking back, **with no babies in shot**; only after he's gone, the reed clump glows and two babies appear in it (he never knew) | 3, 4 |
 | 4 | King Shantanu of the Kurus was out hunting. A soldier found the babies there, beside a bow and arrows. | A royal hunting party; a soldier parting the reeds; close on the twins beside a bow and arrows | 5 |
 | 5 | The king felt pity. "These are my children," he said, and took them home. He named them Kripa and Kripi, from kripa: pity. | Shantanu kneels, lifts the bundle, speaks (quote); the palace; name tags *Kripa* and *Kripi*; tag *kripa = pity* | 6, 7 |
 | 6 | Later, their father found them and taught the boy every weapon. Kripa became the first teacher of the Kuru princes, the Kauravas and the Pandavas. | Sharadvan teaching a young Kripa to draw a bow; then Kripa, grown, teaching a row of young princes at targets | 8, 9 |
 | 7 | Then came the war at Kurukshetra. Kripa fought for the Kauravas, against his own pupils. | The battlefield, banners; Kripa in a chariot drawing his bow; facing him, a Pandava chariot | 12, 13 |
 | 8 | When it ended, only three warriors of the whole Kaurava army were still alive. Kripa was one. | Dusk over an empty field of broken chariots and banners (no bodies shown); three silhouettes standing; light on one: Kripa | 13 |
-| 9 | Years later, as the Pandavas left on their last journey, Yudhishthira gave his heir, young Parikshit, to Kripa to teach. He had taught Arjuna; now he taught Arjuna's grandson. | Yudhishthira placing the boy's hand in Kripa's; then the white-haired Kripa teaching the boy the bow, as he once taught the princes | 20 |
+| 9 | Years later, as the Pandavas left on their last journey, Yudhishthira placed his heir, young Parikshit, in Kripa's care. He had taught Arjuna; now he taught Arjuna's grandson. | Yudhishthira placing the boy's hand in Kripa's; then the white-haired Kripa teaching the boy the bow, as he once taught the princes | 20 |
 | 10 | The Puranas say that in the next age of the world, Kripa will be one of the seven great sages. Until then, he lives on. | Source tag; seven sages in a circle of starlight, one of them Kripa; then the old Kripa alone in a forest hermitage | 21, 22 |
 | 11 | That's why he's a Chiranjeevi. | Close on the old Kripa, at peace; tag *Chiranjeevi* | 21, 22, 24 |
 | 12 (tease) | Next: Vyasa. | A sage-poet's silhouette. Tag: *Vyasa* | (S03E07) |
 
-**Word count:** 220 · **Read-aloud time:** ≈ 88 s with the sting
+**Word count:** 219 · **Read-aloud time:** ≈ 88 s with the sting
 
 **Ready cuts (EN):**
 - Beat 9: drop *"as the Pandavas left on their last journey,"* (−8).
@@ -60,12 +67,12 @@
 | 6 | बाद में पिता ने उन्हें ढूँढ़ लिया, और बेटे को हर अस्त्र सिखाया। कृप कुरु राजकुमारों, कौरवों और पांडवों, के पहले गुरु बने। | Same as EN |
 | 7 | फिर कुरुक्षेत्र का युद्ध हुआ। कृपाचार्य कौरवों की ओर से लड़े, अपने ही शिष्यों के ख़िलाफ़। | Same as EN |
 | 8 | युद्ध ख़त्म हुआ, तो पूरी कौरव सेना में बस तीन योद्धा ज़िंदा बचे। कृपाचार्य उनमें से एक थे। | Same as EN |
-| 9 | बरसों बाद, जब पांडव अंतिम यात्रा पर निकले, तो युधिष्ठिर ने अपने उत्तराधिकारी, छोटे परीक्षित को, शिक्षा के लिए कृपाचार्य को सौंप दिया। कभी उन्होंने अर्जुन को सिखाया था, अब अर्जुन के पोते को। | Same as EN |
+| 9 | बरसों बाद, जब पांडव अंतिम यात्रा पर निकले, तो युधिष्ठिर ने अपने उत्तराधिकारी, छोटे परीक्षित को, कृपाचार्य के हाथों सौंप दिया। कभी उन्होंने अर्जुन को सिखाया था, अब अर्जुन के पोते को। | Same as EN |
 | 10 | पुराण कहते हैं कि अगले युग में कृपाचार्य सप्तर्षियों में से एक होंगे। तब तक, वो जीवित हैं। | Same as EN |
 | 11 | इसीलिए कृपाचार्य चिरंजीवी हैं। | Tag: *चिरंजीवी* |
 | 12 (tease) | अगली बार: वेदव्यास। | Tag: *वेदव्यास* |
 
-**Word count:** 224 · **Read-aloud time:** ≈ 93 s with the sting
+**Word count:** 222 · **Read-aloud time:** ≈ 93 s with the sting
 
 **Ready cuts (HI):**
 - Beat 9: drop *"जब पांडव अंतिम यात्रा पर निकले, तो"* (−7).
