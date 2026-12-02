@@ -10,21 +10,25 @@
   "sourceNotes": "CE 3.177–178.",
   "poses": [
     "arriving",
-    "answering"
+    "answering",
+    "entrusting"
   ],
   "appearsIn": [
     "S01E06",
     "S03E04",
-    "S03E05"
+    "S03E05",
+    "S03E06"
   ],
   "files": {
     "answering": "answering.svg",
-    "arriving": "arriving.svg"
+    "arriving": "arriving.svg",
+    "entrusting": "entrusting.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
     "arriving": "right",
-    "answering": "right"
+    "answering": "right",
+    "entrusting": "right"
   },
   "notes": "Made in code by episodes/S01E06-nahusha-becomes-a-snake/svg/make-cast.py. Mirror with flip."
 }

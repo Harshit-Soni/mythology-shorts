@@ -1,0 +1,31 @@
+{
+  "id": "shantanu",
+  "divine": false,
+  "name": {
+    "en": "Shantanu",
+    "hi": "शान्तनु"
+  },
+  "role": "King of the Kurus (Bhishma's father), who raised the twins out of pity",
+  "look": "Concept A: the pandu rig, indigo and gold, a tall crown with a green gem, a moustache.",
+  "sourceNotes": "MBh CE 1.120.14-18.",
+  "poses": [
+    "hunting",
+    "kneeling-lifting",
+    "holding-twins"
+  ],
+  "appearsIn": [
+    "S03E06"
+  ],
+  "files": {
+    "holding-twins": "holding-twins.svg",
+    "hunting": "hunting.svg",
+    "kneeling-lifting": "kneeling-lifting.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "hunting": "right",
+    "kneeling-lifting": "right",
+    "holding-twins": "right"
+  },
+  "notes": "Made in code by episodes/S03E06-kripa-born-in-the-reeds/svg/make-cast.py. Mirror with flip."
+}

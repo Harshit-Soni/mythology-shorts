@@ -18,10 +18,13 @@
     "worm-raised",
     "finding",
     "to-neck",
-    "shocked"
+    "shocked",
+    "boy-standing",
+    "boy-bow"
   ],
   "appearsIn": [
-    "S01E07"
+    "S01E07",
+    "S03E06"
   ],
   "files": {
     "asking": "asking.svg",
@@ -33,7 +36,9 @@
     "shocked": "shocked.svg",
     "to-neck": "to-neck.svg",
     "waiting": "waiting.svg",
-    "worm-raised": "worm-raised.svg"
+    "worm-raised": "worm-raised.svg",
+    "boy-standing": "boy-standing.svg",
+    "boy-bow": "boy-bow.svg"
   },
   "facing": "right",
   "facingByPose": {
@@ -46,7 +51,9 @@
     "worm-raised": "right",
     "finding": "right",
     "to-neck": "right",
-    "shocked": "right"
+    "shocked": "right",
+    "boy-standing": "right",
+    "boy-bow": "right"
   },
-  "notes": "Made in code by episodes/S01E07-parikshit-seven-days/svg/make-cast.py. Mirror with flip."
+  "notes": "Made in code by episodes/S01E07-parikshit-seven-days/svg/make-cast.py. Mirror with flip. S03E06 added boy poses (boy-standing, boy-bow): no moustache, a larger head."
 }

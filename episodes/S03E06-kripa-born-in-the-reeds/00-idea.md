@@ -35,7 +35,7 @@
 - [ ] 1 Research (verified by me)
 - [ ] 2 Script (read aloud, EN + HI): v1.1 written
 - [x] 3 Storyboard
-- [ ] 4 Assets
+- [x] 4 Assets
 - [ ] 5 Voice
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)

@@ -356,9 +356,9 @@
       "props": [
         {
           "id": "apsara-silhouette",
-          "x": 0.8,
-          "y": 0.55,
-          "scale": 0.55,
+          "x": 0.78,
+          "y": 0.36,
+          "scale": 0.45,
           "action": "still"
         }
       ],
@@ -507,7 +507,6 @@
       "beat": 4,
       "type": "character",
       "background": "forest-hunt",
-      "light": "day",
       "fx": [
         {
           "type": "dust",
@@ -570,8 +569,6 @@
       "beat": 4,
       "type": "character",
       "background": "reed-marsh",
-      "backgroundVariant": "day",
-      "light": "day",
       "fx": [],
       "characters": [
         {
@@ -580,7 +577,7 @@
           "x": 0.74,
           "y": 0.86,
           "scale": 0.95,
-          "flip": true,
+          "flip": false,
           "action": "point",
           "expression": "strain"
         }
@@ -619,7 +616,6 @@
       "beat": 5,
       "type": "character",
       "background": "reed-marsh",
-      "backgroundVariant": "day",
       "light": "dawn",
       "fx": [
         {
@@ -685,7 +681,6 @@
       "beat": 5,
       "type": "character",
       "background": "hastinapura-palace",
-      "light": "day",
       "fx": [
         {
           "type": "glow",
@@ -741,7 +736,6 @@
       "beat": 6,
       "type": "character",
       "background": "hermitage",
-      "light": "day",
       "fx": [
         {
           "type": "dust",
@@ -805,7 +799,6 @@
       "beat": 6,
       "type": "character",
       "background": "hastinapura-palace",
-      "light": "day",
       "fx": [],
       "characters": [
         {
@@ -823,9 +816,9 @@
       "props": [
         {
           "id": "young-pandavas-group",
-          "x": 0.68,
-          "y": 0.82,
-          "scale": 1.1,
+          "x": 0.7,
+          "y": 0.8,
+          "scale": 1.7,
           "action": "still"
         }
       ],
@@ -857,7 +850,6 @@
       "beat": 7,
       "type": "character",
       "background": "red-sky-plain",
-      "backgroundVariant": "day",
       "light": "fire",
       "fx": [
         {
@@ -926,7 +918,6 @@
       "beat": 7,
       "type": "character",
       "background": "red-sky-plain",
-      "backgroundVariant": "day",
       "light": "fire",
       "fx": [
         {
@@ -1159,7 +1150,6 @@
       "beat": 9,
       "type": "character",
       "background": "hastinapura-palace",
-      "light": "day",
       "fx": [
         {
           "type": "dust",
@@ -1180,10 +1170,10 @@
         {
           "id": "arjuna",
           "pose": "drawing-bow",
-          "x": 0.68,
+          "x": 0.66,
           "y": 0.9,
           "scale": 0.9,
-          "flip": true,
+          "flip": false,
           "action": "breathe"
         }
       ],
@@ -1201,7 +1191,7 @@
       "cues": [],
       "sfx": [],
       "transition": "dissolve",
-      "notes": "Memory: the young teacher with the young Arjuna."
+      "notes": "Memory: the young teacher with the young Arjuna, who shoots away to the right (never at his teacher)."
     },
     {
       "id": "s09c",
@@ -1234,10 +1224,10 @@
         {
           "id": "parikshit",
           "pose": "boy-bow",
-          "x": 0.64,
+          "x": 0.62,
           "y": 0.9,
           "scale": 0.72,
-          "flip": true,
+          "flip": false,
           "action": "breathe"
         }
       ],
@@ -1402,7 +1392,7 @@
           "id": "kripa",
           "pose": "old-seated",
           "x": 0.46,
-          "y": 1.3,
+          "y": 1.0,
           "scale": 2.3,
           "flip": false,
           "action": "still",
@@ -1496,21 +1486,21 @@
     "characters": [
       {
         "id": "sharadvan",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "tapas-bow": "new",
-          "bow-falling": "new",
-          "walking-away": "new",
-          "teaching": "new"
+          "tapas-bow": "library",
+          "bow-falling": "library",
+          "walking-away": "library",
+          "teaching": "library"
         }
       },
       {
         "id": "shantanu",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "hunting": "new",
-          "kneeling-lifting": "new",
-          "holding-twins": "new"
+          "hunting": "library",
+          "kneeling-lifting": "library",
+          "holding-twins": "library"
         }
       },
       {
@@ -1522,14 +1512,14 @@
       },
       {
         "id": "kripa",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "boy-bow": "new",
-          "teaching": "new",
-          "drawing-bow": "new",
-          "old-receiving": "new",
-          "old-teaching": "new",
-          "old-seated": "new"
+          "boy-bow": "library",
+          "teaching": "library",
+          "drawing-bow": "library",
+          "old-receiving": "library",
+          "old-teaching": "library",
+          "old-seated": "library"
         }
       },
       {
@@ -1541,17 +1531,17 @@
       },
       {
         "id": "parikshit",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "boy-standing": "new",
-          "boy-bow": "new"
+          "boy-standing": "library",
+          "boy-bow": "library"
         }
       },
       {
         "id": "yudhishthira",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "entrusting": "new"
+          "entrusting": "library"
         }
       }
     ],
@@ -1562,7 +1552,7 @@
       },
       {
         "id": "reed-marsh",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "red-sky-plain",
@@ -1592,7 +1582,7 @@
       },
       {
         "id": "twins-in-reeds",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "kripa-silhouette",
@@ -1616,15 +1606,15 @@
       },
       {
         "id": "three-survivors",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "seven-sages",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "vyasa-silhouette",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "seal-stamp",

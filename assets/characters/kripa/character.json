@@ -1,0 +1,40 @@
+{
+  "id": "kripa",
+  "divine": false,
+  "name": {
+    "en": "Kripa (Kripacharya)",
+    "hi": "कृपाचार्य"
+  },
+  "role": "The Kuru princes' first teacher; one of three Kaurava survivors of Kurukshetra; a Chiranjeevi",
+  "look": "Concept A: the pandu rig as a brahmin warrior-teacher: no crown, a topknot, a sacred thread, a white dhoti and a saffron sash. A boy (larger head), the young teacher-warrior, and old (white hair and beard).",
+  "sourceNotes": "MBh CE 1.120 (birth, the names, teacher of the princes), 9.1.33-34 (one of three left), 17.1.13 (Parikshit's teacher); Vishnu Purana 3.2.17 (a future Saptarshi).",
+  "poses": [
+    "boy-bow",
+    "teaching",
+    "drawing-bow",
+    "old-receiving",
+    "old-teaching",
+    "old-seated"
+  ],
+  "appearsIn": [
+    "S03E06"
+  ],
+  "files": {
+    "boy-bow": "boy-bow.svg",
+    "drawing-bow": "drawing-bow.svg",
+    "old-receiving": "old-receiving.svg",
+    "old-seated": "old-seated.svg",
+    "old-teaching": "old-teaching.svg",
+    "teaching": "teaching.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "boy-bow": "right",
+    "teaching": "right",
+    "drawing-bow": "right",
+    "old-receiving": "right",
+    "old-teaching": "right",
+    "old-seated": "right"
+  },
+  "notes": "Made in code by episodes/S03E06-kripa-born-in-the-reeds/svg/make-cast.py. Mirror with flip."
+}

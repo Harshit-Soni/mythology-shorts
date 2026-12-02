@@ -1,0 +1,34 @@
+{
+  "id": "sharadvan",
+  "divine": false,
+  "name": {
+    "en": "Sharadvan (Gautama)",
+    "hi": "शरद्वान"
+  },
+  "role": "Kripa and Kripi's father, an archer-sage",
+  "look": "Concept A: the sage rig, black hair and beard, bark-brown cloth, a quiver of arrows at his back, a bow.",
+  "sourceNotes": "MBh CE 1.120.2-20 (\"born together with arrows\"; his tapas; the bow falls from his hands).",
+  "poses": [
+    "tapas-bow",
+    "bow-falling",
+    "walking-away",
+    "teaching"
+  ],
+  "appearsIn": [
+    "S03E06"
+  ],
+  "files": {
+    "bow-falling": "bow-falling.svg",
+    "tapas-bow": "tapas-bow.svg",
+    "teaching": "teaching.svg",
+    "walking-away": "walking-away.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "tapas-bow": "right",
+    "bow-falling": "right",
+    "walking-away": "right",
+    "teaching": "right"
+  },
+  "notes": "Made in code by episodes/S03E06-kripa-born-in-the-reeds/svg/make-cast.py. Mirror with flip."
+}
