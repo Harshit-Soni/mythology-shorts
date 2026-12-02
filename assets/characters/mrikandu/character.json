@@ -1,0 +1,25 @@
+{
+  "id": "mrikandu",
+  "divine": false,
+  "name": {
+    "en": "Mrikandu",
+    "hi": "मृकण्डु"
+  },
+  "role": "Markandeya's father, a sage",
+  "look": "The sage rig, grey hair, ochre.",
+  "sourceNotes": "Temple tradition; Bhagavata 12.8.",
+  "poses": [
+    "praying"
+  ],
+  "appearsIn": [
+    "S03E05"
+  ],
+  "files": {
+    "praying": "praying.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "praying": "right"
+  },
+  "notes": "Made in code by episodes/S03E05-markandeya-death-could-not-take/svg/make-cast.py. Mirror with flip."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "shiva",
+  "divine": true,
+  "name": {
+    "en": "Shiva",
+    "hi": "शिव"
+  },
+  "role": "Mahadeva; Kalantaka, the ender of Death, in the Markandeya legend",
+  "look": "Concept A: the exile rig, ash blue-grey skin, blue throat, matted topknot with the crescent moon and the Ganga, a closed third eye, ash lines, a serpent and rudraksha at the neck, a tiger skin, the trident, a halo.",
+  "sourceNotes": "Traditional iconography. Shown with dignity: no gore, the rescue in light.",
+  "poses": [
+    "emerging",
+    "blessing"
+  ],
+  "appearsIn": [
+    "S03E05"
+  ],
+  "files": {
+    "blessing": "blessing.svg",
+    "emerging": "emerging.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "emerging": "right",
+    "blessing": "right"
+  },
+  "notes": "Made in code by episodes/S03E05-markandeya-death-could-not-take/svg/make-cast.py. Mirror with flip."
+}

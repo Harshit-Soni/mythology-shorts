@@ -1,0 +1,31 @@
+{
+  "id": "yama",
+  "divine": true,
+  "name": {
+    "en": "Yama",
+    "hi": "यमराज"
+  },
+  "role": "The god of death",
+  "look": "Concept A: the pandu rig, deep green skin, red and gold, a tall crown, moustache; a gold noose and a mace. His buffalo is a prop.",
+  "sourceNotes": "Traditional iconography (green or dark skin, red garments, noose, staff, buffalo). Shown as a god doing his duty, never a monster; restored after the rescue.",
+  "poses": [
+    "casting-noose",
+    "thrown-back",
+    "rising"
+  ],
+  "appearsIn": [
+    "S03E05"
+  ],
+  "files": {
+    "casting-noose": "casting-noose.svg",
+    "rising": "rising.svg",
+    "thrown-back": "thrown-back.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "casting-noose": "right",
+    "thrown-back": "right",
+    "rising": "right"
+  },
+  "notes": "Made in code by episodes/S03E05-markandeya-death-could-not-take/svg/make-cast.py. Mirror with flip."
+}

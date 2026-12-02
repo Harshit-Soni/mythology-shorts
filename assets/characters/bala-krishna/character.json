@@ -1,0 +1,25 @@
+{
+  "id": "bala-krishna",
+  "divine": true,
+  "name": {
+    "en": "The child on the banyan (Krishna)",
+    "hi": "वटवृक्ष पर बालक (कृष्ण)"
+  },
+  "role": "Vishnu-Krishna as the child Markandeya sees at the end of the world",
+  "look": "The exile rig with a larger child head: flax-blue skin, yellow silk, a small crown with a peacock feather, the shrivatsa mark, seated on a red couch.",
+  "sourceNotes": "MBh CE 3.186.82-86 (seated on a couch on the branch, moon-faced, lotus-eyed, flax-blue, shrivatsa), 3.186.116 (yellow silk), 3.187.50.",
+  "poses": [
+    "seated-couch"
+  ],
+  "appearsIn": [
+    "S03E05"
+  ],
+  "files": {
+    "seated-couch": "seated-couch.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "seated-couch": "right"
+  },
+  "notes": "Made in code by episodes/S03E05-markandeya-death-could-not-take/svg/make-cast.py. Mirror with flip."
+}

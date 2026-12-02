@@ -116,9 +116,9 @@
         {
           "id": "markandeya",
           "pose": "boy-hugging",
-          "x": 0.44,
+          "x": 0.4,
           "y": 0.84,
-          "scale": 0.8,
+          "scale": 0.95,
           "flip": false,
           "action": "still",
           "expression": "afraid"
@@ -126,9 +126,9 @@
         {
           "id": "yama",
           "pose": "casting-noose",
-          "x": 0.78,
+          "x": 0.8,
           "y": 0.86,
-          "scale": 1.15,
+          "scale": 1.1,
           "flip": true,
           "action": "still",
           "expression": "stern"
@@ -137,9 +137,9 @@
       "props": [
         {
           "id": "shiva-linga",
-          "x": 0.58,
+          "x": 0.6,
           "y": 0.72,
-          "scale": 0.7,
+          "scale": 0.75,
           "action": "still"
         }
       ],
@@ -674,7 +674,7 @@
           "id": "yama-buffalo",
           "x": 0.74,
           "y": 0.74,
-          "scale": 0.9,
+          "scale": 1.25,
           "action": "still"
         }
       ],
@@ -728,9 +728,9 @@
         {
           "id": "markandeya",
           "pose": "boy-hugging",
-          "x": 0.46,
-          "y": 1.05,
-          "scale": 1.4,
+          "x": 0.38,
+          "y": 0.9,
+          "scale": 1.2,
           "flip": false,
           "action": "still",
           "expression": "afraid"
@@ -740,15 +740,15 @@
         {
           "id": "shiva-linga",
           "x": 0.62,
-          "y": 0.64,
-          "scale": 1.2,
+          "y": 0.62,
+          "scale": 1.0,
           "action": "still"
         },
         {
           "id": "noose-loop",
-          "x": 0.56,
-          "y": 0.6,
-          "scale": 1.2,
+          "x": 0.52,
+          "y": 0.56,
+          "scale": 1.35,
           "action": "still"
         }
       ],
@@ -809,7 +809,7 @@
         {
           "id": "yama",
           "pose": "thrown-back",
-          "x": 0.82,
+          "x": 0.8,
           "y": 0.86,
           "scale": 1.0,
           "flip": true,
@@ -1148,8 +1148,8 @@
           "id": "markandeya",
           "pose": "sage-adrift",
           "x": 0.46,
-          "y": 0.64,
-          "scale": 0.55,
+          "y": 0.8,
+          "scale": 0.6,
           "flip": false,
           "action": "still",
           "shadow": false
@@ -1174,6 +1174,7 @@
           "volume": 0.5
         }
       ],
+      "frontLayer": true,
       "music": 0.5,
       "transition": "cut",
       "notes": "One endless ocean; he alone, adrift. 3.186.77-80."
@@ -1199,8 +1200,8 @@
         {
           "id": "markandeya",
           "pose": "sage-adrift",
-          "x": 0.22,
-          "y": 0.66,
+          "x": 0.2,
+          "y": 0.8,
           "scale": 0.5,
           "flip": false,
           "action": "still",
@@ -1259,6 +1260,7 @@
           "volume": 0.4
         }
       ],
+      "frontLayer": true,
       "transition": "cut",
       "notes": "A great banyan on the water. 3.186.81."
     },
@@ -1663,37 +1665,37 @@
     "characters": [
       {
         "id": "markandeya",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "boy-hugging": "new",
-          "boy-standing": "new",
-          "boy-praying": "new",
-          "sage-speaking": "new",
-          "sage-adrift": "new"
+          "boy-hugging": "library",
+          "boy-standing": "library",
+          "boy-praying": "library",
+          "sage-speaking": "library",
+          "sage-adrift": "library"
         }
       },
       {
         "id": "yama",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "casting-noose": "new",
-          "thrown-back": "new",
-          "rising": "new"
+          "casting-noose": "library",
+          "thrown-back": "library",
+          "rising": "library"
         }
       },
       {
         "id": "mrikandu",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "praying": "new"
+          "praying": "library"
         }
       },
       {
         "id": "shiva",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "blessing": "new",
-          "emerging": "new"
+          "blessing": "library",
+          "emerging": "library"
         }
       },
       {
@@ -1705,9 +1707,9 @@
       },
       {
         "id": "bala-krishna",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "seated-couch": "new"
+          "seated-couch": "library"
         }
       },
       {
@@ -1725,11 +1727,11 @@
       },
       {
         "id": "shiva-shrine",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "gopuram",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "hermitage",
@@ -1745,7 +1747,7 @@
       },
       {
         "id": "pralaya-ocean",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "red-sky-plain",
@@ -1759,35 +1761,35 @@
       },
       {
         "id": "shiva-linga",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "choice-paths",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "yamaduta-shadows",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "yama-buffalo",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "noose-loop",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "banyan-on-water",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "world-within",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "kripa-silhouette",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "seal-stamp",

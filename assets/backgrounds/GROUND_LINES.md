@@ -29,3 +29,6 @@ Where characters' feet (`y`) go on each background, as a fraction of the 9:16 fr
 | `sutala` | dais throne seat: x 0.5, seated base y 0.62, scale ≈ 0.9; floor from ≈ 0.78; feet ≈ 0.86; Vishnu's discus at x 0.5, y 0.22; lamps at x 0.15 / 0.85 (S03E02) |
 | `lanka-court` | dais throne seat: x 0.5, seated base y 0.60, scale ≈ 0.9–1.1; floor from ≈ 0.78; feet ≈ 0.86–0.88; spires through the arch 0.10–0.40; lamps at x 0.19 / 0.81 (S03E03) |
 | `lanka-city` | no ground for figures: the sea from ≈ 0.74; gold walls 0.52–0.74; spires up to ≈ 0.18. For rising and flying (S03E03) |
+| `shiva-shrine` | stone floor from ≈ 0.78; feet ≈ 0.84; the warm-lit inner doorway x 0.30–0.70 (the linga prop stands in front of it, x ≈ 0.5–0.64); lamps at x 0.19 / 0.81 (S03E05) |
+| `gopuram` | courtyard from ≈ 0.80; feet ≈ 0.86; the tower centred at x 0.5, up to ≈ 0.12; flagstaff at x 0.8 (S03E05) |
+| `pralaya-ocean` | no ground: one endless sea from ≈ 0.60; figures afloat at ≈ 0.62–0.68 (S03E05) |

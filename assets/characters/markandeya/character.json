@@ -1,0 +1,37 @@
+{
+  "id": "markandeya",
+  "divine": false,
+  "name": {
+    "en": "Markandeya",
+    "hi": "मार्कण्डेय"
+  },
+  "role": "The sage who outlived the end of the world; a Chiranjeevi",
+  "look": "As a boy: the exile rig in bark cloth, a topknot. As the ancient sage: the sage rig, snow-white hair and beard, pale bark cloth.",
+  "sourceNotes": "Boy and linga: Tamil temple tradition (Thirukkadavoor). Sage: MBh CE 3.180.39-40, 3.186-187; Bhagavata 12.8-10.",
+  "poses": [
+    "boy-standing",
+    "boy-praying",
+    "boy-hugging",
+    "sage-speaking",
+    "sage-adrift"
+  ],
+  "appearsIn": [
+    "S03E05"
+  ],
+  "files": {
+    "boy-hugging": "boy-hugging.svg",
+    "boy-praying": "boy-praying.svg",
+    "boy-standing": "boy-standing.svg",
+    "sage-adrift": "sage-adrift.svg",
+    "sage-speaking": "sage-speaking.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "boy-standing": "right",
+    "boy-praying": "right",
+    "boy-hugging": "right",
+    "sage-speaking": "right",
+    "sage-adrift": "right"
+  },
+  "notes": "Made in code by episodes/S03E05-markandeya-death-could-not-take/svg/make-cast.py. Mirror with flip."
+}
