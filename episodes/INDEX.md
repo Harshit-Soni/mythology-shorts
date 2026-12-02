@@ -16,5 +16,5 @@
 | S03E03 | The Brother Who Chose the Other Side (Vibhishana; teased in S03E02) | S03 | 7 Ready to publish (after your phone check, HI listen and research check): EN 95.0 s, HI 93.4 s, kit + thumbnails done · suggested HI Wed 23 Dec / EN Thu 24 Dec | | | | | |
 | S03E04 | The Sage Who Gave Away the Earth (Parashurama; teased in S03E03) | S03 | 7 Ready to publish (after your phone check, HI listen and research check): EN 93.1 s, HI 100.1 s, kit + thumbnails done · suggested HI Sun 27 Dec / EN Mon 28 Dec · looks to confirm | | | | | |
 | S03E05 | The Boy Death Couldn't Take (Markandeya; teased in S03E04) | S03 | 7 Ready to publish (after your phone check, HI listen and research check): v1.2 without the Bhagavata line, EN 89.8 s, HI 93.6 s, kit + thumbnails done · suggested HI Wed 30 Dec / EN Thu 31 Dec · looks to confirm | | | | | |
-| S03E06 | The Twins Found in the Reeds (Kripa; teased in S03E05) | S03 | 0 Idea | | | | | |
+| S03E06 | The Twins Found in the Reeds (Kripa; teased in S03E05) | S03 | 1 Research (needs verify): all in the Mahabharata CE + Vishnu Purana 3.2.17 · night raid: owner to choose A/B | | | | | |
 | X001 | Barbarika: The Warrior Who Gave His Head | one-off | 6 Rendered, two versions (cut-out SVG + illustrated ink-wash, 18 shots), EN ≈60s, HI ≈61s · ElevenLabs v4 voice · music bed + 9 sfx · 7 kit drafted · research unverified | | | | | |
