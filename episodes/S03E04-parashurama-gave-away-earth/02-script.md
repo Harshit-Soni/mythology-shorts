@@ -1,5 +1,12 @@
 # Script: S03E04, The Sage Who Gave Away the Earth
 
+**v1.1 (2026-12-02):** owner review applied after checking each point.
+- **Beat 9:** "to keep his word" → "keeping his promise to Kashyapa" (HI "कश्यप को दिया वचन"), matching Valmiki 1.75.14.
+- **HI beat 2:** "यानी" dropped.
+- **HI beat 5:** comma dropped.
+- **HI tease:** shortened to "अगली बार: मार्कण्डेय।", as in E03.
+- **Voice:** a short [pause] after "He kept nothing." / "कुछ नहीं रखा।".
+
 **v1 (2026-12-02).** Option A, the owner's choice: **Renuka is left out.** "Never died" rests on two things: he never spends a night on the earth he gave away, and the Bhagavata says he "lives even today" on Mahendra. The long-life boon (3.116.18) goes in the replies.
 
 **Spine:**
@@ -21,7 +28,7 @@
 **Opening:** the series sting, **चिरंजीवी IV / CHIRANJEEVI IV** (≈1 s).
 
 **Length:**
-- EN 231 words ≈ 90 s; HI 244 words ≈ 100 s. Both include the sting (EN at 2.6 words/s; HI at S03E03's 2.45).
+- EN 232 words ≈ 90 s; HI 237 words ≈ 98 s. Both include the sting (EN at 2.6 words/s; HI at S03E03's 2.45).
 - Both are over the series' 75–85 s band, about as long as E03 (95 s). Cutting beat 10 (Drona) brings them to ≈ 82 s / ≈ 90 s.
 - **Owner, 2026-12-02: keep beat 10 (Drona).** The length is accepted, as with E03.
 
@@ -58,12 +65,12 @@ All of these go in the replies.
 | 6 | So Parashurama vowed to wipe out every warrior king. Twenty-one times, he did it, until his own ancestors appeared and said: "Forgive. Stop." | Crowns falling, a counter **21**; red lakes in the distance; ghostly ancestors raise their hands | 9, 10, 11 |
 | 7 | Then, at a great sacrifice, he gave the whole earth away, as the priest's fee, to the sage Kashyapa. | Sacrifice fire; Parashurama offering a globe of earth to Kashyapa | 12 |
 | 8 | Kashyapa accepted it, and said: "You must never live in my land." | Close on Kashyapa, one hand raised, pointing away | 13, 14 |
-| 9 | So, to keep his word, he never spends a night on the earth he gave away. His home is Mahendra mountain. | Parashurama walking up into the peaks; the moon rises over the plains below. Source tag: Valmiki | 14, 15 |
+| 9 | So, keeping his promise to Kashyapa, he never spends a night on the earth he gave away. His home is Mahendra mountain. | Parashurama walking up into the peaks; the moon rises over the plains below. Source tag: Valmiki | 14, 15 |
 | 10 | He kept nothing. When Drona came asking for wealth, he said: "All I have left is my body, and my weapons." | Drona, palms joined; Parashurama's empty hands, then the axe | 16 |
 | 11 | Ages later, Yudhishthira met him there. And the Bhagavata Purana says he lives there even today, his weapons laid down, his mind at peace. That's why he's a Chiranjeevi. | Yudhishthira bowing on Mahendra; then Parashurama seated in meditation, the axe resting beside him. Tag: *Chiranjeevi* | 18, 20 |
 | 12 (tease) | Next: Markandeya, the boy who was meant to die at sixteen. | A boy's silhouette holding a Shiva linga. Tag: *Markandeya* | (S03E05) |
 
-**Word count:** 231 · **Read-aloud time:** ≈ 90 s with the sting
+**Word count:** 232 · **Read-aloud time:** ≈ 90 s with the sting
 
 **Ready cuts (EN):**
 - Beat 10 whole (−21): the strongest cut. Beat 9 → 11 still flows.
@@ -74,23 +81,23 @@ All of these go in the replies.
 | Beat | Narration | On-screen |
 |---|---|---|
 | 1 (hook) | उन्होंने पूरी धरती जीत ली। फिर उसे दान कर दिया, और तब से उस पर एक रात भी नहीं बिताई। | Same as EN |
-| 2 | परशुराम, यानी फरसे वाले राम, ऋषि जमदग्नि के बेटे थे, पर उनमें आग एक योद्धा की थी। | Same as EN |
+| 2 | परशुराम, फरसे वाले राम, ऋषि जमदग्नि के बेटे थे, पर उनमें आग एक योद्धा की थी। | Same as EN |
 | 3 | एक दिन हज़ार भुजाओं वाला राजा कार्तवीर्य उनके आश्रम आया, और उनकी गाय का बछड़ा छीन ले गया। गाय पुकारती रह गई। | Same as EN |
 | 4 | परशुराम ने उसका पीछा किया, और उसकी हज़ार भुजाएँ काट डालीं। | Same as EN |
-| 5 | बदला लेने के लिए, राजा के बेटे तब आए जब परशुराम आश्रम में नहीं थे। उन्होंने उनके बूढ़े पिता को मार डाला, जो लड़ भी नहीं रहे थे। वो पुकारते रहे: "राम! राम!" | Same as EN |
+| 5 | बदला लेने के लिए राजा के बेटे तब आए जब परशुराम आश्रम में नहीं थे। उन्होंने उनके बूढ़े पिता को मार डाला, जो लड़ भी नहीं रहे थे। वो पुकारते रहे: "राम! राम!" | Same as EN |
 | 6 | तब परशुराम ने प्रण लिया: हर क्षत्रिय राजा को मिटा दूँगा। इक्कीस बार उन्होंने यही किया। आख़िर उनके अपने पूर्वज प्रकट हुए, और बोले: "क्षमा करो। रुक जाओ।" | Counter **21** |
 | 7 | फिर एक महायज्ञ में, उन्होंने दक्षिणा के रूप में पूरी धरती ऋषि कश्यप को दान कर दी। | Same as EN |
 | 8 | कश्यप ने धरती स्वीकार की, और कहा: "अब मेरी भूमि पर तुम कभी नहीं रहोगे।" | Same as EN |
-| 9 | इसलिए, अपना वचन निभाते हुए, वो दान की हुई धरती पर एक रात भी नहीं ठहरते। उनका घर है महेंद्र पर्वत। | Source tag: वाल्मीकि रामायण |
+| 9 | इसलिए, कश्यप को दिया वचन निभाते हुए, वो दान की हुई धरती पर एक रात भी नहीं ठहरते। उनका घर है महेंद्र पर्वत। | Source tag: वाल्मीकि रामायण |
 | 10 | उन्होंने अपने लिए कुछ नहीं रखा। जब द्रोण धन माँगने आए, तो बोले: "अब मेरे पास बस ये शरीर बचा है, और मेरे अस्त्र।" | Same as EN |
 | 11 | युगों बाद, युधिष्ठिर उनसे वहीं मिले। और भागवत पुराण कहता है, वो आज भी वहीं हैं, शस्त्र रखकर, शांत मन से। इसीलिए परशुराम चिरंजीवी हैं। | Tag: *चिरंजीवी* |
-| 12 (tease) | अगली बार: मार्कण्डेय, वो बालक जिसे सोलह साल में मरना था। | Tag: *मार्कण्डेय* |
+| 12 (tease) | अगली बार: मार्कण्डेय। | Tag: *मार्कण्डेय* |
 
-**Word count:** 244 · **Read-aloud time:** ≈ 100 s with the sting
+**Word count:** 237 · **Read-aloud time:** ≈ 98 s with the sting
 
 **Ready cuts (HI):**
 - Beat 10 whole (−24).
-- Beat 2: drop *"यानी फरसे वाले राम,"* (−4).
+- Beat 2: drop *"फरसे वाले राम,"* (−3).
 - Beat 5: drop *"जो लड़ भी नहीं रहे थे"* (−5).
 
 ## The hook, and how it's paid off
@@ -142,7 +149,7 @@ Each quote names its speaker: 5 his father, 6 the ancestors, 8 Kashyapa, 10 Para
   - Valmiki 1.75.13 says the same.
   - "Accepted it": *pratigṛhya mahīm imām* (12.49.60).
 - **Beat 9:**
-  - "To keep his word": *guruvacaḥ kurvan*, "keeping my guru's word". Valmiki 1.75.14 calls it a *pratijñā* (promise) made to Kashyapa.
+  - "Keeping his promise to Kashyapa": *guruvacaḥ kurvan*, "keeping my guru's word". Valmiki 1.75.14 calls it a *pratijñā* (promise) made to Kashyapa. This wording covers both Shanti's command and Valmiki's promise.
   - Home on Mahendra: 3.117.14; Valmiki 1.74.8, 1.74.26, 1.75.15.
 - **Beat 10:**
   - 1.121.16–22. Drona came because he heard Parashurama was giving away all his wealth to Brahmins.
