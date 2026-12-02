@@ -1,85 +1,1803 @@
 {
   "id": "S03E05",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Boy Death Couldn't Take",
+    "hi": "जिसे मृत्यु न ले सकी"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Temple tradition (Tamil Nadu) · Mahabharata, Vana Parva · Bhagavata Purana",
+    "hi": "तमिलनाडु की मंदिर-परंपरा · महाभारत, वन पर्व · भागवत पुराण"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
     "scene": "s01",
     "at": 0.5,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Chiranjeevi · Episode 5",
+      "hi": "चिरंजीवी · भाग 5"
     },
     "title": {
       "en": "The Boy Death Couldn't Take",
       "hi": "जिसे मृत्यु न ले सकी"
+    },
+    "titleLines": {
+      "en": [
+        "Death Came for Him.",
+        "Death Lost."
+      ],
+      "hi": [
+        "मौत लेने आई,",
+        "और हार गई"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "chiranjeevi-seal",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CHIRANJEEVI V",
+        "hi": "चिरंजीवी V",
+        "style": "stamp-gold"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.6
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.8
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Series sting for S03 Chiranjeevi, reused every episode: the border closes, an undying lamp lands, numbered V."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
-      "characters": [
+      "background": "shiva-shrine",
+      "light": "night",
+      "fx": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
-          "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
-          "flip": false,
-          "action": "idle"
+          "type": "embers",
+          "n": 8
         }
       ],
-      "props": [],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "boy-hugging",
+          "x": 0.44,
+          "y": 0.84,
+          "scale": 0.8,
+          "flip": false,
+          "action": "still",
+          "expression": "afraid"
+        },
+        {
+          "id": "yama",
+          "pose": "casting-noose",
+          "x": 0.78,
+          "y": 0.86,
+          "scale": 1.15,
+          "flip": true,
+          "action": "still",
+          "expression": "stern"
+        }
+      ],
+      "props": [
+        {
+          "id": "shiva-linga",
+          "x": 0.58,
+          "y": 0.72,
+          "scale": 0.7,
+          "action": "still"
+        }
+      ],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.06,
+        "focus": [
+          0.55,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Death came in person for a boy of sixteen, and lost.",
+        "hi": "मौत ख़ुद सोलह साल के एक लड़के को लेने आई, और हार गई।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "lost",
+            "hi": "हार"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "Hook: the god of death looms over a boy clinging to a Shiva linga. Thumbnail candidate."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "prop-hero",
+      "background": "shiva-shrine",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.55,
+          "color": "#CFE3FF"
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.6,
+          "r": 0.45,
+          "color": "#CFE3FF",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "shiva-linga",
+          "x": 0.5,
+          "y": 0.66,
+          "scale": 1.1,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.6
+        ]
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "flash-white",
+      "notes": "Light bursts from the linga."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "gopuram",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "That's how the temple tradition of Tamil Nadu tells it. The sage Mrikandu prayed to Shiva for a son.",
+        "hi": "तमिलनाडु की मंदिर-परंपरा में ये कथा ऐसे कही जाती है। ऋषि मृकण्डु ने पुत्र के लिए शिव की तपस्या की।"
+      },
+      "onScreenText": {
+        "en": "Temple tradition",
+        "hi": "मंदिर-परंपरा",
+        "style": "name-tag",
+        "sub": {
+          "en": "Thirukkadavoor, Tamil Nadu",
+          "hi": "तिरुक्कडवूर, तमिलनाडु"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Mrikandu",
+            "hi": "मृकण्डु"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "The frame: a Dravidian temple tower at dusk, with a source tag. (Shulman; Tevaram.)"
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "mrikandu",
+          "pose": "praying",
+          "x": 0.4,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Mrikandu",
+        "hi": "मृकण्डु",
+        "style": "name-tag",
+        "sub": {
+          "en": "a sage",
+          "hi": "एक ऋषि"
+        }
+      },
+      "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "The sage Mrikandu, palms joined, praying for a son."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.72,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mrikandu",
+          "pose": "praying",
+          "x": 0.28,
+          "y": 0.9,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "shiva",
+          "pose": "blessing",
+          "x": 0.72,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Shiva gave him a choice: a long-lived son without virtue, or a good son with only sixteen years. He chose the good son.",
+        "hi": "शिव ने विकल्प दिया: लंबी उम्र का गुणहीन बेटा, या सोलह साल का एक अच्छा बेटा। मृकण्डु ने अच्छा बेटा चुना।"
+      },
+      "onScreenText": {
+        "en": "Shiva",
+        "hi": "शिव",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "chose",
+            "hi": "चुना"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Shiva appears and offers the choice."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "prop-hero",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.62,
+          "y": 0.4,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "choice-paths",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Two paths of light: a long dim one, and a short bright one he chooses."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "boy-standing",
+          "x": 0.42,
+          "y": 0.8,
+          "scale": 0.8,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "The boy, Markandeya, grew up devoted to Shiva. As his sixteenth year ended, he learned the truth, and sat before a Shiva linga to pray.",
+        "hi": "बेटे मार्कण्डेय बड़े शिवभक्त निकले। सोलहवाँ साल पूरा होने को आया, तो उन्हें सच पता चला, और वो शिवलिंग के आगे प्रार्थना में बैठ गए।"
+      },
+      "onScreenText": {
+        "en": "Markandeya",
+        "hi": "मार्कण्डेय",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "truth",
+            "hi": "सच"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The boy, in bark cloth, devoted to Shiva."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "character",
+      "background": "shiva-shrine",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "boy-praying",
+          "x": 0.38,
+          "y": 0.84,
+          "scale": 0.85,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "shiva-linga",
+          "x": 0.64,
+          "y": 0.7,
+          "scale": 0.8,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "He sits before the linga to pray on his last day."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "shiva-shrine",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.4,
+          "y": 0.62,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "boy-praying",
+          "x": 0.36,
+          "y": 0.84,
+          "scale": 0.85,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "shiva-linga",
+          "x": 0.64,
+          "y": 0.7,
+          "scale": 0.8,
+          "action": "still"
+        },
+        {
+          "id": "yamaduta-shadows",
+          "x": 0.8,
+          "y": 0.6,
+          "scale": 0.9,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Death's messengers couldn't come near him. So Yama, the god of death, came himself, and threw his noose.",
+        "hi": "यमदूत उनके पास तक नहीं जा पाए। तब यमराज ख़ुद आए, और अपना पाश फेंका।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Yama",
+            "hi": "यमराज"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "heartbeat",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "Death's messengers, dark shapes, held back at the edge of his glow."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "shiva-shrine",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "yama",
+          "pose": "casting-noose",
+          "x": 0.62,
+          "y": 0.86,
+          "scale": 1.15,
+          "flip": true,
+          "action": "still",
+          "expression": "stern"
+        }
+      ],
+      "props": [
+        {
+          "id": "yama-buffalo",
+          "x": 0.74,
+          "y": 0.74,
+          "scale": 0.9,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Yama",
+        "hi": "यमराज",
+        "style": "name-tag",
+        "sub": {
+          "en": "the god of death",
+          "hi": "मृत्यु के देवता"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut",
+      "notes": "Yama himself, with his buffalo, throwing the noose. A god doing his duty, not a monster."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "shiva-shrine",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "sparks",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "boy-hugging",
+          "x": 0.46,
+          "y": 1.05,
+          "scale": 1.4,
+          "flip": false,
+          "action": "still",
+          "expression": "afraid"
+        }
+      ],
+      "props": [
+        {
+          "id": "shiva-linga",
+          "x": 0.62,
+          "y": 0.64,
+          "scale": 1.2,
+          "action": "still"
+        },
+        {
+          "id": "noose-loop",
+          "x": 0.56,
+          "y": 0.6,
+          "scale": 1.2,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.55,
+          0.55
+        ]
+      },
+      "narration": {
+        "en": "Markandeya threw his arms around the linga, and the noose caught them both.",
+        "hi": "मार्कण्डेय ने शिवलिंग को बाँहों में भर लिया, और पाश ने दोनों को जकड़ लिया।"
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "thunder-crack",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Close: the boy hugging the linga; the noose loops around both."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "shiva-shrine",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.55,
+          "y": 0.5,
+          "color": "#CFE3FF"
+        },
+        {
+          "type": "sparks",
+          "n": 16
+        }
+      ],
+      "characters": [
+        {
+          "id": "shiva",
+          "pose": "emerging",
+          "x": 0.52,
+          "y": 0.8,
+          "scale": 1.2,
+          "flip": true,
+          "action": "still",
+          "expression": "fierce"
+        },
+        {
+          "id": "yama",
+          "pose": "thrown-back",
+          "x": 0.82,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "shocked"
+        }
+      ],
+      "props": [
+        {
+          "id": "shiva-linga",
+          "x": 0.5,
+          "y": 0.74,
+          "scale": 0.8,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "Shiva burst out of the linga and struck Death down. The boy would stay sixteen forever, and at the gods' plea, Yama was revived.",
+        "hi": "शिव लिंग से प्रकट हुए, और मृत्यु को पछाड़ दिया। बालक सदा सोलह के ही रहे, और देवताओं की विनती पर यमराज फिर जीवित हुए।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "sixteen",
+            "hi": "सोलह"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        },
+        {
+          "onWord": {
+            "en": "Yama",
+            "hi": "यमराज"
+          },
+          "do": "hard-cut-to",
+          "target": "s07c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "thunder-crack",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "music": 1.3,
+      "transition": "cut",
+      "notes": "Shiva rises from the linga in light, trident raised; Yama is thrown back. No blood. (Kalantaka.)"
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "character",
+      "background": "shiva-shrine",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.46,
+          "y": 0.55,
+          "r": 0.35,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "boy-standing",
+          "x": 0.46,
+          "y": 1.25,
+          "scale": 2.2,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.46,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The boy, glowing: sixteen forever."
+    },
+    {
+      "id": "s07c",
+      "beat": 7,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "yama",
+          "pose": "rising",
+          "x": 0.6,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "dissolve",
+      "notes": "At the gods' plea, Yama rises again, restored."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.34,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "yudhishthira",
+          "pose": "answering",
+          "x": 0.72,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "That's the temple's story. In the Mahabharata, Markandeya is already an ancient sage, thousands of years old.",
+        "hi": "ये मंदिर की कथा है। महाभारत में मार्कण्डेय पहले से ही हज़ारों बरस पुराने ऋषि हैं।"
+      },
+      "onScreenText": {
+        "en": "Mahabharata",
+        "hi": "महाभारत",
+        "style": "name-tag",
+        "sub": {
+          "en": "Vana Parva",
+          "hi": "वन पर्व"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "ancient",
+            "hi": "हज़ारों"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "dissolve",
+      "notes": "The Pandavas' forest camp: the ancient sage arrives. MBh CE 3.180.39-40."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "dawn",
+      "fx": [],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.46,
+          "y": 1.35,
+          "scale": 2.4,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.46,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Markandeya",
+        "hi": "मार्कण्डेय",
+        "style": "name-tag",
+        "sub": {
+          "en": "thousands of years old",
+          "hi": "हज़ारों बरस पुराने"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: the same Markandeya, ancient, white-bearded."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.34,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        },
+        {
+          "id": "yudhishthira",
+          "pose": "answering",
+          "x": 0.72,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "He told Yudhishthira how he watched the world end: one endless ocean, and he alone, adrift.",
+        "hi": "उन्होंने युधिष्ठिर को बताया कि उन्होंने दुनिया का अंत देखा है: एक अंतहीन सागर, और उसमें अकेले वो।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "ocean",
+            "hi": "सागर"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "He tells Yudhishthira. 3.186.1-12."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "pralaya-ocean",
+      "backgroundVariant": "night",
+      "light": "moon",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-adrift",
+          "x": 0.46,
+          "y": 0.64,
+          "scale": 0.55,
+          "flip": false,
+          "action": "still",
+          "shadow": false
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 0.95
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.5,
+      "transition": "cut",
+      "notes": "One endless ocean; he alone, adrift. 3.186.77-80."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "pralaya-ocean",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.62,
+          "y": 0.42,
+          "r": 0.25,
+          "color": "#9CC8FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-adrift",
+          "x": 0.22,
+          "y": 0.66,
+          "scale": 0.5,
+          "flip": false,
+          "action": "still",
+          "shadow": false
+        }
+      ],
+      "props": [
+        {
+          "id": "banyan-on-water",
+          "x": 0.6,
+          "y": 0.48,
+          "scale": 1.6,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "Then he saw a banyan tree, and on it, a child. \"You're tired,\" the child said. \"Rest inside me.\" And inside the child, Markandeya saw the whole world.",
+        "hi": "तभी उन्हें एक बरगद दिखा, और उस पर एक बालक। बालक बोला: \"तुम थक गए हो। मेरे भीतर विश्राम करो।\" और उस बालक के भीतर मार्कण्डेय ने पूरा संसार देखा।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "child",
+            "hi": "बालक"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        },
+        {
+          "onWord": {
+            "en": "inside",
+            "hi": "भीतर"
+          },
+          "do": "hard-cut-to",
+          "target": "s10c",
+          "nth": {
+            "en": 2,
+            "hi": 2
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "A great banyan on the water. 3.186.81."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "pralaya-ocean",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.35,
+          "color": "#9CC8FF",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.4,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "bala-krishna",
+          "pose": "seated-couch",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.6,
+          "flip": false,
+          "action": "still",
+          "expression": "smile",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: the child seated on a couch on the branch, flax-blue, lotus-eyed: \"You're tired. Rest inside me.\" 3.186.82-89 (not on a leaf)."
+    },
+    {
+      "id": "s10c",
+      "beat": 10,
+      "type": "prop-hero",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 20
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "world-within",
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.4,
+          "action": "circle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 1.2,
+      "transition": "cut",
+      "notes": "Inside the child: the whole earth, rivers and cities. 3.186.92-93."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "dawn",
+      "fx": [],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.3,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        },
+        {
+          "id": "krishna",
+          "pose": "standing",
+          "x": 0.72,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "smile"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "That child, he said, was Krishna. \"By his boon, I have a long life, and I die only when I choose.\"",
+        "hi": "वो बालक, उन्होंने कहा, कृष्ण थे: \"उन्हीं के वर से मुझे लंबी उम्र मिली, और मृत्यु तभी आएगी, जब मैं चाहूँ।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "boon",
+            "hi": "वर"
+          },
+          "do": "hard-cut-to",
+          "target": "s11b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "He points out Krishna, standing among them: \"this Janardana, your kinsman\". 3.187.50."
+    },
+    {
+      "id": "s11b",
+      "beat": 11,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "dawn",
+      "fx": [],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.46,
+          "y": 1.35,
+          "scale": 2.4,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.46,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: \"By his boon, I have a long life, and I die only when I choose.\" 3.187.51."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.7,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.4,
+          "y": 0.55,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.32,
+          "y": 0.8,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "shiva",
+          "pose": "blessing",
+          "x": 0.7,
+          "y": 0.8,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "And in the Bhagavata Purana, Shiva blesses him: no old age, no death, until this age ends. That's why he's a Chiranjeevi.",
+        "hi": "और भागवत पुराण में शिव उन्हें वर देते हैं: न बुढ़ापा, न मृत्यु, इस युग के अंत तक। इसीलिए मार्कण्डेय चिरंजीवी हैं।"
+      },
+      "onScreenText": {
+        "en": "Bhagavata Purana",
+        "hi": "भागवत पुराण",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "That's",
+            "hi": "इसीलिए"
+          },
+          "do": "hard-cut-to",
+          "target": "s12b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Shiva blesses the sage: no old age, no death, until this age ends. Bhagavata 12.10.36."
+    },
+    {
+      "id": "s12b",
+      "beat": 12,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.46,
+          "y": 0.5,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 16
+        }
+      ],
+      "characters": [
+        {
+          "id": "markandeya",
+          "pose": "sage-speaking",
+          "x": 0.46,
+          "y": 1.35,
+          "scale": 2.4,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.46,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Chiranjeevi",
+        "hi": "चिरंजीवी",
+        "style": "name-tag",
+        "sub": {
+          "en": "one who never died",
+          "hi": "जो कभी नहीं मरे"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "music": 1.0,
+      "transition": "dissolve",
+      "notes": "Close, at peace. The series tag."
+    },
+    {
+      "id": "s13",
+      "beat": 13,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "silhouette",
+      "fx": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "kripa-silhouette",
+          "x": 0.5,
+          "y": 0.55,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "Next: Kripa.",
+        "hi": "अगली बार: कृपाचार्य।"
+      },
+      "onScreenText": {
+        "en": "Kripa",
+        "hi": "कृपाचार्य",
+        "style": "name-tag",
+        "sub": {
+          "en": "next episode",
+          "hi": "अगली कड़ी"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "A warrior-teacher with a bow, in silhouette. (S03E06; research first.)"
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "markandeya",
+        "status": "new",
+        "poses": {
+          "boy-hugging": "new",
+          "boy-standing": "new",
+          "boy-praying": "new",
+          "sage-speaking": "new",
+          "sage-adrift": "new"
+        }
+      },
+      {
+        "id": "yama",
+        "status": "new",
+        "poses": {
+          "casting-noose": "new",
+          "thrown-back": "new",
+          "rising": "new"
+        }
+      },
+      {
+        "id": "mrikandu",
+        "status": "new",
+        "poses": {
+          "praying": "new"
+        }
+      },
+      {
+        "id": "shiva",
+        "status": "new",
+        "poses": {
+          "blessing": "new",
+          "emerging": "new"
+        }
+      },
+      {
+        "id": "yudhishthira",
+        "status": "library",
+        "poses": {
+          "answering": "library"
+        }
+      },
+      {
+        "id": "bala-krishna",
+        "status": "new",
+        "poses": {
+          "seated-couch": "new"
+        }
+      },
+      {
+        "id": "krishna",
+        "status": "library",
+        "poses": {
+          "standing": "library"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "shiva-shrine",
+        "status": "new"
+      },
+      {
+        "id": "gopuram",
+        "status": "new"
+      },
+      {
+        "id": "hermitage",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "forest-hunt",
+        "status": "library"
+      },
+      {
+        "id": "pralaya-ocean",
+        "status": "new"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "chiranjeevi-seal",
+        "status": "library"
+      },
+      {
+        "id": "shiva-linga",
+        "status": "new"
+      },
+      {
+        "id": "choice-paths",
+        "status": "new"
+      },
+      {
+        "id": "yamaduta-shadows",
+        "status": "new"
+      },
+      {
+        "id": "yama-buffalo",
+        "status": "new"
+      },
+      {
+        "id": "noose-loop",
+        "status": "new"
+      },
+      {
+        "id": "banyan-on-water",
+        "status": "new"
+      },
+      {
+        "id": "world-within",
+        "status": "new"
+      },
+      {
+        "id": "kripa-silhouette",
+        "status": "new"
+      },
+      {
+        "id": "seal-stamp",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
