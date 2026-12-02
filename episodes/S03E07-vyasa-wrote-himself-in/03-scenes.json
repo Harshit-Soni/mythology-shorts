@@ -1,85 +1,1613 @@
 {
-  "id": "{{ID}}",
+  "id": "S03E07",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Poet Who Wrote Himself Into the Epic",
+    "hi": "जिसने अपनी ही कथा लिखी"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Mahabharata (Adi Parva) · Vishnu Purana 3.2-3.3",
+    "hi": "महाभारत (आदि पर्व) · विष्णु पुराण 3.2-3.3"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
     "scene": "s01",
     "at": 0.5,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Chiranjeevi · Episode 7",
+      "hi": "चिरंजीवी · भाग 7"
     },
     "title": {
-      "en": "{{TITLE}}",
-      "hi": "{{TITLE_HI}}"
+      "en": "The Poet Who Wrote Himself Into the Epic",
+      "hi": "जिसने अपनी ही कथा लिखी"
+    },
+    "titleLines": {
+      "en": [
+        "He Wrote the War.",
+        "Both Sides Were His."
+      ],
+      "hi": [
+        "महाभारत लिखी,",
+        "दोनों पक्ष उनके पोते"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "chiranjeevi-seal",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CHIRANJEEVI VII",
+        "hi": "चिरंजीवी VII",
+        "style": "stamp-gold"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.6
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.8
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Series sting for S03 Chiranjeevi, reused every episode: the border closes, an undying lamp lands, numbered VII."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
-      "characters": [
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
-          "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
-          "flip": false,
-          "action": "idle"
+          "type": "glow",
+          "x": 0.36,
+          "y": 0.7,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 10
         }
       ],
-      "props": [],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "writing",
+          "x": 0.36,
+          "y": 0.86,
+          "scale": 1.15,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "two-armies",
+          "x": 0.6,
+          "y": 0.62,
+          "scale": 1.0,
+          "action": "still"
+        }
+      ],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.07,
+        "focus": [
+          0.4,
+          0.6
+        ]
+      },
+      "narration": {
+        "en": "The man who wrote the Mahabharata was the grandfather of both sides of its war.",
+        "hi": "जिन्होंने महाभारत लिखी, वही उसके युद्ध के दोनों पक्षों के दादा थे।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "grandfather",
+            "hi": "दोनों"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.9,
+      "transition": "cut",
+      "notes": "Hook: the dark sage with tawny matted hair writing on palm leaves; behind him, far off, two armies face each other. Thumbnail candidate."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "red-sky-plain",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 14
+        },
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "two-armies",
+          "x": 0.5,
+          "y": 0.64,
+          "scale": 1.5,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.06
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Both sides of the war, face to face: Kauravas in maroon, Pandavas in blue."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashara",
+          "pose": "standing-calm",
+          "x": 0.22,
+          "y": 0.84,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "satyavati",
+          "pose": "holding-baby",
+          "x": 0.64,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "gentle"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "In the Mahabharata, Satyavati, a fisherman's daughter, had a son by the sage Parashara, on an island in the Yamuna. He was dark, so they called him Krishna Dvaipayana: the dark one, born on an island.",
+        "hi": "महाभारत में, मछुआरे की बेटी सत्यवती को, ऋषि पराशर से, यमुना के एक द्वीप पर पुत्र हुआ। रंग साँवला था, इसलिए नाम पड़ा कृष्ण द्वैपायन: द्वीप पर जन्मा साँवला बालक।"
+      },
+      "onScreenText": {
+        "en": "Mahabharata",
+        "hi": "महाभारत",
+        "style": "name-tag",
+        "sub": {
+          "en": "Adi Parva",
+          "hi": "आदि पर्व"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "dark",
+            "hi": "रंग"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "A river island at dawn: the young Satyavati holding her baby, the sage Parashara standing apart. Nothing staged. 1.57.69."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.55,
+          "y": 0.55,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "satyavati",
+          "pose": "holding-baby",
+          "x": 0.58,
+          "y": 1.05,
+          "scale": 1.7,
+          "flip": true,
+          "action": "still",
+          "expression": "gentle"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.55,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Krishna Dvaipayana",
+        "hi": "कृष्ण द्वैपायन",
+        "style": "name-tag",
+        "sub": {
+          "en": "the dark one, born on an island",
+          "hi": "द्वीप पर जन्मा साँवला बालक"
+        }
+      },
+      "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "Close on the dark baby in her arms; the name and its meaning. 1.57.71; 1.99.14."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "young-leaving",
+          "x": 0.55,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "walk-left"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "He left at once to do tapas, and told his mother: \"Think of me when you need me, and I will come.\"",
+        "hi": "वो उसी समय तप करने चले गए, और माँ से कहा: \"जब भी ज़रूरत हो, मुझे याद करना, मैं आ जाऊँगा।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Think",
+            "hi": "जब"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Grown at once (1.54.3): the young Vyasa in bark cloth sets off for the forest."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.3,
+          "y": 0.55,
+          "r": 0.2,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "young-leaving",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "gentle",
+          "speaking": true
+        },
+        {
+          "id": "satyavati",
+          "pose": "farewell",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "sad"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.45,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "He turns back to his mother, hand raised: \"Think of me when you need me, and I will come.\" 1.57.70. Cut on the first word of the quote."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 24
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.35,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.45,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "veda-split",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.4,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "He divided the one Veda into four. That's why he's called Vyasa: the divider.",
+        "hi": "उन्होंने एक वेद को चार भागों में बाँटा। इसीलिए वो कहलाए व्यास: बाँटने वाले।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Vyasa",
+            "hi": "व्यास"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "One great glowing palm-leaf book splits into four. 1.54.5; 1.57.73."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.3,
+          "y": 0.62,
+          "r": 0.22,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "seated-calm",
+          "x": 0.3,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Vyasa",
+        "hi": "व्यास",
+        "style": "name-tag",
+        "sub": {
+          "en": "the divider",
+          "hi": "बाँटने वाले"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The sage in his hermitage under the tree; the name and its meaning."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "satyavati",
+          "pose": "queen-thinking",
+          "x": 0.6,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "sad"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Years later, Satyavati was a Kuru queen, and the royal line had no heir. She thought of her firstborn, and in a moment, he was there.",
+        "hi": "बरसों बाद, सत्यवती कुरुवंश की रानी थीं, और राजवंश का कोई वारिस नहीं था। उन्होंने अपने पहले बेटे को याद किया, और पल भर में, वो सामने थे।"
+      },
+      "onScreenText": {
+        "en": "Satyavati",
+        "hi": "सत्यवती",
+        "style": "name-tag",
+        "sub": {
+          "en": "queen mother of the Kurus",
+          "hi": "कुरुवंश की राजमाता"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "thought",
+            "hi": "याद"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        },
+        {
+          "onWord": {
+            "en": "moment",
+            "hi": "पल"
+          },
+          "do": "hard-cut-to",
+          "target": "s05c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "Hastinapura at dusk: Satyavati, older and crowned, alone and worried: the royal line has no heir. 1.99.1-17."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.55,
+          "y": 0.45,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "satyavati",
+          "pose": "queen-thinking",
+          "x": 0.55,
+          "y": 1.1,
+          "scale": 1.7,
+          "flip": true,
+          "action": "still",
+          "expression": "eyes-closed"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.55,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: she closes her eyes and thinks of her firstborn. 1.99.21."
+    },
+    {
+      "id": "s05c",
+      "beat": 5,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.3,
+          "y": 0.5,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.3,
+          "y": 0.55,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "appearing",
+          "x": 0.3,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": false,
+          "action": "step-forward",
+          "expression": "calm"
+        },
+        {
+          "id": "satyavati",
+          "pose": "queen-welcome",
+          "x": 0.7,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "gentle"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "A burst of light, and Vyasa stands before her, a grown sage; she opens her arms. 1.99.22-23."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.65,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "three-cradles",
+          "x": 0.5,
+          "y": 0.8,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.75
+        ]
+      },
+      "narration": {
+        "en": "At her request, he fathered the heirs: Dhritarashtra, Pandu, and Vidura.",
+        "hi": "माँ के कहने पर, उन्होंने वंश को वारिस दिए: धृतराष्ट्र, पाण्डु और विदुर।"
+      },
+      "onScreenText": {
+        "en": "Dhritarashtra · Pandu · Vidura",
+        "hi": "धृतराष्ट्र · पाण्डु · विदुर",
+        "style": "name-tag"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.25
+        }
+      ],
+      "transition": "cut",
+      "notes": "Three cradles in a row in the palace, three names. Nothing else shown. 1.100."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "red-sky-plain",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 10
+        },
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "two-armies",
+          "x": 0.5,
+          "y": 0.64,
+          "scale": 1.5,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "Dhritarashtra's sons were the Kauravas. Pandu's sons were the Pandavas. Both sides of the great war were his grandsons.",
+        "hi": "धृतराष्ट्र के बेटे कौरव कहलाए, और पाण्डु के पांडव। यानी महायुद्ध के दोनों पक्ष, व्यास के ही पोते थे।"
+      },
+      "onScreenText": {
+        "en": "Kauravas · Pandavas",
+        "hi": "कौरव · पांडव",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Both",
+            "hi": "यानी"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "battle-distant",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "Dhritarashtra's sons on the left, Pandu's on the right."
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "character",
+      "background": "parchment-card",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.25,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "vyasa-family-tree",
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.5,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.3
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "overlay": "folk-art-border",
+      "transition": "cut",
+      "notes": "A folk-art family vine: Vyasa at the top, his three sons, and the two branches below: the Kauravas and the Pandavas. 1.54.2."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.3,
+          "y": 0.62,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "writing",
+          "x": 0.3,
+          "y": 0.8,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.35,
+          0.6
+        ]
+      },
+      "narration": {
+        "en": "And Vyasa composed their whole story: the Mahabharata, in three years.",
+        "hi": "फिर व्यास ने उनकी पूरी कथा रची: महाभारत, तीन साल में।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Mahabharata",
+            "hi": "महाभारत"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Vyasa at dawn in his hermitage, palm leaves piling up around him. 1.56.32."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "red-sky-plain",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 16
+        },
+        {
+          "type": "dust",
+          "n": 12
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "battle-silhouettes",
+          "x": 0.5,
+          "y": 0.66,
+          "scale": 1.4,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "battle-distant",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "dissolve",
+      "notes": "The story he wrote: chariots, elephants and banners, in silhouette."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 10
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.72,
+          "r": 0.2,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vaishampayana",
+          "pose": "reciting",
+          "x": 0.26,
+          "y": 0.9,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        },
+        {
+          "id": "king",
+          "pose": "folded-hands",
+          "x": 0.76,
+          "y": 0.9,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "fire-altar",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 0.7,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Generations later, his pupil first recited it, at a great sacrifice held by Parikshit's son. And Vyasa was there, in person.",
+        "hi": "पीढ़ियों बाद, परीक्षित के बेटे के यज्ञ में, उनके शिष्य ने पहली बार ये कथा सुनाई। और व्यास ख़ुद वहाँ बैठे थे।"
+      },
+      "onScreenText": {
+        "en": "Janamejaya",
+        "hi": "जनमेजय",
+        "style": "name-tag",
+        "sub": {
+          "en": "Parikshit's son",
+          "hi": "परीक्षित के पुत्र"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Vyasa",
+            "hi": "व्यास"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "A fire altar at Janamejaya's sacrifice; Vyasa's pupil Vaishampayana recites from palm leaves; the king listens, hands folded. 1.54."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.36,
+          "y": 0.6,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "seated-calm",
+          "x": 0.36,
+          "y": 1.0,
+          "scale": 1.7,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.4,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The camera finds the old Vyasa, seated in the place of honour, listening to his own story. 1.54.11-16."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 30
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.4,
+          "color": "#9CC8FF",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "seven-sages-vyasa",
+          "x": 0.5,
+          "y": 0.46,
+          "scale": 1.4,
+          "action": "circle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "The Puranas say that in the next age of the world, he'll be one of the seven great sages. Until then, he lives on.",
+        "hi": "पुराण कहते हैं कि अगले युग में वो सप्तर्षियों में से एक होंगे। तब तक, वो जीवित हैं।"
+      },
+      "onScreenText": {
+        "en": "Vishnu Purana",
+        "hi": "विष्णु पुराण",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Until",
+            "hi": "तब"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "The seven sages of the next age in a ring of starlight; Vyasa lit in gold. VP 3.2.17."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.3,
+          "y": 0.62,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "seated-calm",
+          "x": 0.3,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Vyasa alone in his forest hermitage at dusk."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.4,
+          "y": 0.5,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 16
+        }
+      ],
+      "characters": [
+        {
+          "id": "vyasa",
+          "pose": "seated-calm",
+          "x": 0.4,
+          "y": 1.0,
+          "scale": 2.3,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.42,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "That's why he's a Chiranjeevi.",
+        "hi": "इसीलिए वेदव्यास चिरंजीवी हैं।"
+      },
+      "onScreenText": {
+        "en": "Chiranjeevi",
+        "hi": "चिरंजीवी",
+        "style": "name-tag",
+        "sub": {
+          "en": "one who never died",
+          "hi": "जो कभी नहीं मरे"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "music": 1.0,
+      "transition": "dissolve",
+      "notes": "Close on Vyasa, at peace. The series tag. (A short pause before this line in the voice.)"
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "silhouette",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 20
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "vyasa-silhouette",
+          "x": 0.5,
+          "y": 0.56,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "And the next Vyasa? The Vishnu Purana names him: Ashwatthama. His story is next, on Shraap.",
+        "hi": "और अगले व्यास कौन होंगे? विष्णु पुराण कहता है: अश्वत्थामा। उनकी कथा अगली बार, शाप में।"
+      },
+      "onScreenText": {
+        "en": "Vishnu Purana 3.3",
+        "hi": "विष्णु पुराण 3.3",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Ashwatthama",
+            "hi": "अश्वत्थामा"
+          },
+          "do": "hard-cut-to",
+          "target": "s12b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.7,
+      "transition": "cut",
+      "notes": "\"And the next Vyasa?\" The sage-poet in silhouette under the stars."
+    },
+    {
+      "id": "s12b",
+      "beat": 12,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "ashwatthama-silhouette",
+          "x": 0.48,
+          "y": 0.54,
+          "scale": 1.6,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Ashwatthama",
+        "hi": "अश्वत्थामा",
+        "style": "name-tag",
+        "sub": {
+          "en": "next, on Shraap",
+          "hi": "अगली बार, शाप में"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "The lone warrior with the wound on his brow, under a cold sky (the S01E08 prop and framing). VP 3.3.21. Shraap S2 opens with him."
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "vyasa",
+        "status": "new",
+        "poses": {
+          "writing": "new",
+          "young-leaving": "new",
+          "seated-calm": "new",
+          "appearing": "new"
+        }
+      },
+      {
+        "id": "parashara",
+        "status": "new",
+        "poses": {
+          "standing-calm": "new"
+        }
+      },
+      {
+        "id": "satyavati",
+        "status": "new",
+        "poses": {
+          "holding-baby": "new",
+          "farewell": "new",
+          "queen-thinking": "new",
+          "queen-welcome": "new"
+        }
+      },
+      {
+        "id": "vaishampayana",
+        "status": "new",
+        "poses": {
+          "reciting": "new"
+        }
+      },
+      {
+        "id": "king",
+        "status": "library",
+        "poses": {
+          "folded-hands": "library"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
+      },
+      {
+        "id": "yamuna-bank",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "hermitage",
+        "status": "library"
+      },
+      {
+        "id": "hastinapura-palace",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "chiranjeevi-seal",
+        "status": "library"
+      },
+      {
+        "id": "two-armies",
+        "status": "library"
+      },
+      {
+        "id": "veda-split",
+        "status": "new"
+      },
+      {
+        "id": "three-cradles",
+        "status": "new"
+      },
+      {
+        "id": "vyasa-family-tree",
+        "status": "new"
+      },
+      {
+        "id": "battle-silhouettes",
+        "status": "library"
+      },
+      {
+        "id": "fire-altar",
+        "status": "new"
+      },
+      {
+        "id": "seven-sages-vyasa",
+        "status": "new"
+      },
+      {
+        "id": "vyasa-silhouette",
+        "status": "library"
+      },
+      {
+        "id": "ashwatthama-silhouette",
+        "status": "library"
+      },
+      {
+        "id": "seal-stamp",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
