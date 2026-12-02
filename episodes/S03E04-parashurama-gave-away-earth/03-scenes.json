@@ -502,8 +502,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "cut",
-            "hi": "काट"
+            "en": "thousand",
+            "hi": "हज़ार"
           },
           "do": "hard-cut-to",
           "target": "s04b"
@@ -966,8 +966,8 @@
         {
           "id": "earth-orb",
           "x": 0.5,
-          "y": 0.52,
-          "scale": 0.45,
+          "y": 0.46,
+          "scale": 0.5,
           "action": "glint"
         }
       ],
@@ -1148,8 +1148,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "Mahendra",
-            "hi": "महेंद्र"
+            "en": "home",
+            "hi": "घर"
           },
           "do": "hard-cut-to",
           "target": "s09b"
@@ -1221,7 +1221,7 @@
         {
           "id": "parashurama",
           "pose": "empty-hands",
-          "x": 0.3,
+          "x": 0.25,
           "y": 0.84,
           "scale": 0.95,
           "flip": false,
@@ -1231,7 +1231,7 @@
         {
           "id": "drona",
           "pose": "asking",
-          "x": 0.7,
+          "x": 0.76,
           "y": 0.84,
           "scale": 0.95,
           "flip": true,
@@ -1257,8 +1257,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "body",
-            "hi": "शरीर"
+            "en": "All",
+            "hi": "अब"
           },
           "do": "hard-cut-to",
           "target": "s10b"
@@ -1422,8 +1422,8 @@
         },
         {
           "onWord": {
-            "en": "Chiranjeevi",
-            "hi": "चिरंजीवी"
+            "en": "That's",
+            "hi": "इसीलिए"
           },
           "do": "hard-cut-to",
           "target": "s11c"

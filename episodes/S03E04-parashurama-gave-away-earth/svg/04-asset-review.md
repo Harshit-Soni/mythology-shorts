@@ -47,3 +47,22 @@ Claude picked these looks; **the owner hasn't confirmed them yet.** To swap a lo
 - **The ancestors** are pale glowing figures made from library sage poses (Parashurama's teaching pose and Drona's raised palm). As glowing figures they read as forefathers, not as anyone in particular.
 - **s09:** the small climbing figure sits just under the caption line on the Himalaya path. The crane-up move keeps him visible; check this in the render.
 - **The Markandeya silhouette** shows a boy beside a linga, not clinging to it. Revisit it after E05's research.
+
+## Render check (2026-12-02)
+- **Sync:** EN 223/223 and HI 237/237 words, 0 off-sync, max drift 0. The videos are 93.1 s (EN) and 100.1 s (HI) with the end card; speech ends at 90.8 / 97.8 s.
+- **Motion sheets** were sampled at 5 / 35 / 70 / 95 % of every shot. Fixed after the first render (previous spec in `review/03-scenes.pre-render-fix.json`):
+  - **s07:** the earth orb was hidden behind both men's arms. It's now raised above their hands (y 0.46, scale 0.5).
+  - **s10:** Drona's hands and Parashurama's tangled like a handshake. They now stand further apart (x 0.25 / 0.76).
+  - **Inserts that flashed by**, each with its new cue word:
+
+    | Shot | Was | Now cut on (EN / HI) |
+    |---|---|---|
+    | s04b (HI) | 1.1 s | "thousand" / "हज़ार" |
+    | s10b (EN) | 0.6 s | "All" / "अब", so the close-up holds the whole quote |
+    | s11c tag | 1.2 s | "That's" / "इसीलिए" |
+    | s09b label | 1.3 s | "home" / "घर" |
+
+    The shortest insert left is s10c, the axe and bow, at about 1 s on the last word of the beat.
+- **Thumbnails:**
+  - EN: "He Gave Away the Whole Earth", on Parashurama with the axe at sunset.
+  - HI: "पूरी धरती दान कर दी".

@@ -1,0 +1,1757 @@
+{
+  "id": "S03E04",
+  "title": {
+    "en": "The Sage Who Gave Away the Earth",
+    "hi": "जिसने पूरी धरती दान कर दी"
+  },
+  "format": "short",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "sourceCredit": {
+    "en": "Mahabharata, Vana & Shanti Parva · Valmiki Ramayana",
+    "hi": "महाभारत, वन और शांति पर्व · वाल्मीकि रामायण"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
+  },
+  "grade": {
+    "grain": 0.12,
+    "vignette": 0.45,
+    "shadows": true
+  },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
+  "thumbnail": {
+    "scene": "s01",
+    "at": 0.5,
+    "series": {
+      "en": "Chiranjeevi · Episode 4",
+      "hi": "चिरंजीवी · भाग 4"
+    },
+    "title": {
+      "en": "The Sage Who Gave Away the Earth",
+      "hi": "जिसने पूरी धरती दान कर दी"
+    },
+    "titleLines": {
+      "en": [
+        "He Gave Away",
+        "the Whole Earth"
+      ],
+      "hi": [
+        "पूरी धरती",
+        "दान कर दी"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "chiranjeevi-seal",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CHIRANJEEVI IV",
+        "hi": "चिरंजीवी IV",
+        "style": "stamp-gold"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.6
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.8
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Series sting for S03 Chiranjeevi, reused every episode: the border closes, an undying lamp lands, numbered IV."
+    },
+    {
+      "id": "s01",
+      "beat": 1,
+      "type": "character",
+      "background": "sunrise-peak",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.34,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "stern"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.4,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "He won the whole earth. Then he gave it away, and he hasn't spent a single night on it since.",
+        "hi": "उन्होंने पूरी धरती जीत ली। फिर उसे दान कर दिया, और तब से उस पर एक रात भी नहीं बिताई।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "night",
+            "hi": "रात"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "A sage with an axe on the rock shelf, the plains of the whole earth below in the sunset. Thumbnail candidate."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "sunrise-peak",
+      "backgroundVariant": "night",
+      "light": "silhouette",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 36
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.34,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.06,
+        "to": 1.0
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "dissolve",
+      "notes": "Night: he turns his back on the earth below. Valmiki 1.75.14."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.3,
+          "y": 0.8,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "jamadagni",
+          "pose": "seated-calm",
+          "x": 0.7,
+          "y": 0.79,
+          "scale": 0.85,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Parashurama, \"Rama with the axe\", was the son of the sage Jamadagni, but he had a warrior's fire.",
+        "hi": "परशुराम, फरसे वाले राम, ऋषि जमदग्नि के बेटे थे, पर उनमें आग एक योद्धा की थी।"
+      },
+      "onScreenText": {
+        "en": "Parashurama",
+        "hi": "परशुराम",
+        "style": "name-tag",
+        "sub": {
+          "en": "Rama with the axe",
+          "hi": "फरसे वाले राम"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "warrior",
+            "hi": "योद्धा"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "Jamadagni's hermitage; the son with his axe beside his old father. 3.116.1-4."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "hermitage",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 16
+        },
+        {
+          "type": "glow",
+          "x": 0.48,
+          "y": 0.4,
+          "r": 0.3,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.46,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "stern"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.48,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: a warrior's fire (embers). 3.115.25-27."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        }
+      ],
+      "characters": [
+        {
+          "id": "kartavirya",
+          "pose": "seizing",
+          "x": 0.72,
+          "y": 0.8,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "proud"
+        }
+      ],
+      "props": [
+        {
+          "id": "homa-cow",
+          "x": 0.3,
+          "y": 0.66,
+          "scale": 0.7,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "One day, the thousand-armed king Kartavirya came to their hermitage, and took the calf of their cow, while she cried out.",
+        "hi": "एक दिन हज़ार भुजाओं वाला राजा कार्तवीर्य उनके आश्रम आया, और उनकी गाय का बछड़ा छीन ले गया। गाय पुकारती रह गई।"
+      },
+      "onScreenText": {
+        "en": "Kartavirya",
+        "hi": "कार्तवीर्य",
+        "style": "name-tag",
+        "sub": {
+          "en": "the thousand-armed king",
+          "hi": "हज़ार भुजाओं वाला राजा"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "calf",
+            "hi": "बछड़ा"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "The thousand-armed king in the hermitage; the cow on the left, facing him. Vana 3.116.19-21 (Shanti: his sons, 12.49.40)."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dusk",
+      "fx": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "homa-cow",
+          "x": 0.34,
+          "y": 0.62,
+          "scale": 1.2,
+          "action": "still"
+        },
+        {
+          "id": "calf-led-away",
+          "x": 0.64,
+          "y": 0.64,
+          "scale": 1.0,
+          "action": "slide-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.4,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "The calf pulled away to the right on a rope; the cow cries after it. No people needed."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "red-sky-plain",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 18
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "axe-raised",
+          "x": 0.3,
+          "y": 0.81,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "furious"
+        },
+        {
+          "id": "kartavirya",
+          "pose": "arms-spread",
+          "x": 0.72,
+          "y": 0.81,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "angry"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Parashurama went after him, and cut off all thousand of his arms.",
+        "hi": "परशुराम ने उसका पीछा किया, और उसकी हज़ार भुजाएँ काट डालीं।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "cut",
+            "hi": "काट"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "He goes after the king. Wide, a fighter on each side."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "prop-hero",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "silhouette",
+      "fx": [
+        {
+          "type": "sparks",
+          "n": 20
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "arms-falling",
+          "x": 0.55,
+          "y": 0.45,
+          "scale": 1.3,
+          "action": "plunge"
+        }
+      ],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.08
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "thunder-crack",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.2,
+      "transition": "cut",
+      "notes": "Symbolic: a fan of gold-bangled arm shapes breaks apart and falls, black against the red sky. No blood. 3.116.24; 12.49.41."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "jamadagni",
+          "pose": "seated-calm",
+          "x": 0.5,
+          "y": 0.79,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "princes-silhouette",
+          "x": 0.8,
+          "y": 0.62,
+          "scale": 0.9,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "In revenge, the king's sons came while Parashurama was away, and killed his old father, who wouldn't even fight. He died calling, \"Rama! Rama!\"",
+        "hi": "बदला लेने के लिए राजा के बेटे तब आए जब परशुराम आश्रम में नहीं थे। उन्होंने उनके बूढ़े पिता को मार डाला, जो लड़ भी नहीं रहे थे। वो पुकारते रहे: \"राम! राम!\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "killed",
+            "hi": "मार"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        },
+        {
+          "onWord": {
+            "en": "calling",
+            "hi": "पुकारते"
+          },
+          "do": "hard-cut-to",
+          "target": "s05c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "heartbeat",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.5,
+      "transition": "cut",
+      "notes": "The old sage at prayer; armed silhouettes at the hut. 3.116.25-27. No violence shown."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "fallen-water-pot",
+          "x": 0.5,
+          "y": 0.74,
+          "scale": 0.8,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.7
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.3,
+      "transition": "cut",
+      "notes": "The empty seat and a fallen water-pot."
+    },
+    {
+      "id": "s05c",
+      "beat": 5,
+      "type": "character",
+      "background": "forest-hunt",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.6,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "worried"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "music": 0.3,
+      "transition": "cut",
+      "notes": "Far off in the forest with his firewood, he turns back toward the cry. (3.116.28: he comes back with firewood in his hands.)"
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "night",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 20
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "axe-raised",
+          "x": 0.36,
+          "y": 0.8,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "furious"
+        }
+      ],
+      "props": [
+        {
+          "id": "pyre-flames",
+          "x": 0.72,
+          "y": 0.7,
+          "scale": 0.9,
+          "action": "flicker-distant"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "So Parashurama vowed to wipe out every warrior king. Twenty-one times, he did it, until his own ancestors appeared and said: \"Forgive. Stop.\"",
+        "hi": "तब परशुराम ने प्रण लिया: हर क्षत्रिय राजा को मिटा दूँगा। इक्कीस बार उन्होंने यही किया। आख़िर उनके अपने पूर्वज प्रकट हुए, और बोले: \"क्षमा करो। रुक जाओ।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Twenty-one",
+            "hi": "इक्कीस"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        },
+        {
+          "onWord": {
+            "en": "ancestors",
+            "hi": "पूर्वज"
+          },
+          "do": "hard-cut-to",
+          "target": "s06c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "thunder-crack",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "By his father's pyre he raises the axe: the vow. 3.117.5-6."
+    },
+    {
+      "id": "s06b",
+      "beat": 6,
+      "type": "prop-hero",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 14
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "crowns-falling",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "plunge"
+        },
+        {
+          "id": "fallen-crown",
+          "x": 0.3,
+          "y": 0.74,
+          "scale": 0.5,
+          "action": "still"
+        },
+        {
+          "id": "fallen-crown",
+          "x": 0.7,
+          "y": 0.76,
+          "scale": 0.45,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "21 TIMES",
+        "hi": "इक्कीस बार",
+        "style": "plate"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Crowns raining down on the red plain, a counter plate. Red lakes only as far-off water. 3.117.9; 1.2.4."
+    },
+    {
+      "id": "s06c",
+      "beat": 6,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.6,
+          "y": 0.35,
+          "r": 0.35,
+          "color": "#CFE3FF",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.6,
+          "y": 0.2,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "axe-raised",
+          "x": 0.3,
+          "y": 1.1,
+          "scale": 1.4,
+          "flip": false,
+          "action": "still",
+          "expression": "furious"
+        }
+      ],
+      "props": [
+        {
+          "id": "ancestors-spirits",
+          "x": 0.66,
+          "y": 0.4,
+          "scale": 1.1,
+          "action": "descend"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "His ancestors (Richika and the forefathers) appear, hands raised: \"Forgive. Stop.\" 1.2.6; 3.117.10."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 12
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "offering",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "kashyapa-rishi",
+          "pose": "receiving",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [
+        {
+          "id": "earth-orb",
+          "x": 0.5,
+          "y": 0.52,
+          "scale": 0.45,
+          "action": "glint"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Then, at a great sacrifice, he gave the whole earth away, as the priest's fee, to the sage Kashyapa.",
+        "hi": "फिर एक महायज्ञ में, उन्होंने दक्षिणा के रूप में पूरी धरती ऋषि कश्यप को दान कर दी।"
+      },
+      "onScreenText": {
+        "en": "Kashyapa",
+        "hi": "कश्यप",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "whole",
+            "hi": "पूरी"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "The great sacrifice (fire altar at x 0.5): he holds out the earth to Kashyapa. 12.49.56; Valmiki 1.74.25."
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "prop-hero",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "earth-orb",
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.3,
+          "action": "circle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "The whole earth, mountains and seas, given away."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "kashyapa-rishi",
+          "pose": "pointing-away",
+          "x": 0.52,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": true,
+          "action": "still",
+          "expression": "stern",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.52,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "Kashyapa accepted it, and said: \"You must never live in my land.\"",
+        "hi": "कश्यप ने धरती स्वीकार की, और कहा: \"अब मेरी भूमि पर तुम कभी नहीं रहोगे।\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Close on Kashyapa, one hand pointing away: \"You must never live in my land.\" 12.49.58; Valmiki 1.75.13."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "himalaya-peaks",
+      "backgroundVariant": "night",
+      "light": "moon",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 36
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.44,
+          "y": 0.8,
+          "scale": 0.45,
+          "flip": false,
+          "action": "still",
+          "shadow": false
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "crane-up",
+        "from": 0.06,
+        "to": -0.04
+      },
+      "narration": {
+        "en": "So, keeping his promise to Kashyapa, he never spends a night on the earth he gave away. His home is Mahendra mountain.",
+        "hi": "इसलिए, कश्यप को दिया वचन निभाते हुए, वो दान की हुई धरती पर एक रात भी नहीं ठहरते। उनका घर है महेंद्र पर्वत।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Mahendra",
+            "hi": "महेंद्र"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "Night falls on the plains; he climbs into the peaks. Valmiki 1.75.14."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Mahendra mountain",
+        "hi": "महेंद्र पर्वत",
+        "style": "plate"
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "dissolve",
+      "notes": "His home: the ashram on Mahendra. 3.117.14."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "empty-hands",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "drona",
+          "pose": "asking",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "He kept nothing. When Drona came asking for wealth, he said: \"All I have left is my body, and my weapons.\"",
+        "hi": "उन्होंने अपने लिए कुछ नहीं रखा। जब द्रोण धन माँगने आए, तो बोले: \"अब मेरे पास बस ये शरीर बचा है, और मेरे अस्त्र।\""
+      },
+      "onScreenText": {
+        "en": "Drona",
+        "hi": "द्रोण",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "body",
+            "hi": "शरीर"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        },
+        {
+          "onWord": {
+            "en": "weapons",
+            "hi": "अस्त्र"
+          },
+          "do": "hard-cut-to",
+          "target": "s10c"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Drona, palms joined, asks for wealth; a pause in the voice after \"He kept nothing.\" 1.121.16-20."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "empty-hands",
+          "x": 0.48,
+          "y": 1.4,
+          "scale": 2.6,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.48,
+          0.36
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: his empty hands."
+    },
+    {
+      "id": "s10c",
+      "beat": 10,
+      "type": "prop-hero",
+      "background": "mahendra-ashram",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "sparks",
+          "n": 10
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "axe-and-bow",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.2,
+          "action": "glint"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "bowstring-creak",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Only his weapons left: the axe and the bow. 1.121.20-22."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.75,
+          "y": 0.3,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "standing-axe",
+          "x": 0.3,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "yudhishthira",
+          "pose": "arriving",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "bow",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Ages later, Yudhishthira met him there. And the Bhagavata Purana says he lives there even today, his weapons laid down, his mind at peace. That's why he's a Chiranjeevi.",
+        "hi": "युगों बाद, युधिष्ठिर उनसे वहीं मिले। और भागवत पुराण कहता है, वो आज भी वहीं हैं, शस्त्र रखकर, शांत मन से। इसीलिए परशुराम चिरंजीवी हैं।"
+      },
+      "onScreenText": {
+        "en": "Yudhishthira",
+        "hi": "युधिष्ठिर",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Bhagavata",
+            "hi": "भागवत"
+          },
+          "do": "hard-cut-to",
+          "target": "s11b"
+        },
+        {
+          "onWord": {
+            "en": "Chiranjeevi",
+            "hi": "चिरंजीवी"
+          },
+          "do": "hard-cut-to",
+          "target": "s11c"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Ages later, Yudhishthira bows to him on Mahendra. 3.117.16-18."
+    },
+    {
+      "id": "s11b",
+      "beat": 11,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.35,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "meditating",
+          "x": 0.5,
+          "y": 0.83,
+          "scale": 1.4,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Bhagavata Purana",
+        "hi": "भागवत पुराण",
+        "style": "name-tag",
+        "sub": {
+          "en": "he lives there even today",
+          "hi": "वो आज भी वहीं हैं"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "dissolve",
+      "notes": "Seated in meditation, the axe laid down beside him, at peace. Bhagavata 9.16.26."
+    },
+    {
+      "id": "s11c",
+      "beat": 11,
+      "type": "character",
+      "background": "mahendra-ashram",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 20
+        }
+      ],
+      "characters": [
+        {
+          "id": "parashurama",
+          "pose": "meditating",
+          "x": 0.5,
+          "y": 0.93,
+          "scale": 2.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Chiranjeevi",
+        "hi": "चिरंजीवी",
+        "style": "name-tag",
+        "sub": {
+          "en": "one who never died",
+          "hi": "जो कभी नहीं मरे"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "music": 1.0,
+      "transition": "cut",
+      "notes": "Closer, calm. The series tag."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "silhouette",
+      "fx": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "markandeya-silhouette",
+          "x": 0.5,
+          "y": 0.52,
+          "scale": 1.4,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "Next: Markandeya.",
+        "hi": "अगली बार: मार्कण्डेय।"
+      },
+      "onScreenText": {
+        "en": "Markandeya",
+        "hi": "मार्कण्डेय",
+        "style": "name-tag",
+        "sub": {
+          "en": "next episode",
+          "hi": "अगली कड़ी"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "A boy clinging to a Shiva linga, in silhouette at dusk. (S03E05; research before voicing.)"
+    }
+  ],
+  "assets": {
+    "characters": [
+      {
+        "id": "parashurama",
+        "status": "library",
+        "poses": {
+          "standing-axe": "library",
+          "axe-raised": "library",
+          "offering": "library",
+          "empty-hands": "library",
+          "meditating": "library"
+        }
+      },
+      {
+        "id": "jamadagni",
+        "status": "library",
+        "poses": {
+          "seated-calm": "library"
+        }
+      },
+      {
+        "id": "kartavirya",
+        "status": "library",
+        "poses": {
+          "seizing": "library",
+          "arms-spread": "library"
+        }
+      },
+      {
+        "id": "kashyapa-rishi",
+        "status": "library",
+        "poses": {
+          "receiving": "library",
+          "pointing-away": "library"
+        }
+      },
+      {
+        "id": "drona",
+        "status": "library",
+        "poses": {
+          "asking": "library"
+        }
+      },
+      {
+        "id": "yudhishthira",
+        "status": "library",
+        "poses": {
+          "arriving": "library"
+        }
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "sunrise-peak",
+        "status": "library"
+      },
+      {
+        "id": "hermitage",
+        "status": "library"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
+      },
+      {
+        "id": "forest-hunt",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "mahendra-ashram",
+        "status": "library"
+      },
+      {
+        "id": "himalaya-peaks",
+        "status": "library"
+      }
+    ],
+    "props": [
+      {
+        "id": "chiranjeevi-seal",
+        "status": "library"
+      },
+      {
+        "id": "homa-cow",
+        "status": "library"
+      },
+      {
+        "id": "calf-led-away",
+        "status": "library"
+      },
+      {
+        "id": "arms-falling",
+        "status": "library"
+      },
+      {
+        "id": "princes-silhouette",
+        "status": "library"
+      },
+      {
+        "id": "fallen-water-pot",
+        "status": "library"
+      },
+      {
+        "id": "pyre-flames",
+        "status": "library"
+      },
+      {
+        "id": "crowns-falling",
+        "status": "library"
+      },
+      {
+        "id": "fallen-crown",
+        "status": "library"
+      },
+      {
+        "id": "ancestors-spirits",
+        "status": "library"
+      },
+      {
+        "id": "earth-orb",
+        "status": "library"
+      },
+      {
+        "id": "axe-and-bow",
+        "status": "library"
+      },
+      {
+        "id": "markandeya-silhouette",
+        "status": "library"
+      },
+      {
+        "id": "seal-stamp",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
+      }
+    ]
+  }
+}

@@ -36,7 +36,7 @@
 - [ ] 1 Research (verified by me)
 - [ ] 2 Script (read aloud, EN + HI)
 - [x] 3 Storyboard
-- [ ] 4 Assets
+- [x] 4 Assets
 - [x] 5 Voice (EN 90.9 s, HI 97.9 s)
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
