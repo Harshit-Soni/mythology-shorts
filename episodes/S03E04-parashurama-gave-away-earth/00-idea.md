@@ -37,7 +37,7 @@
 - [ ] 2 Script (read aloud, EN + HI)
 - [x] 3 Storyboard
 - [ ] 4 Assets
-- [ ] 5 Voice
+- [x] 5 Voice (EN 90.9 s, HI 97.9 s)
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)

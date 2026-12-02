@@ -5,6 +5,7 @@
 - **HI beat 2:** "यानी" dropped.
 - **HI beat 5:** comma dropped.
 - **HI tease:** shortened to "अगली बार: मार्कण्डेय।", as in E03.
+- **EN tease (before voicing):** shortened to "Next: Markandeya.", since "meant to die at sixteen" isn't sourced yet (it's the popular Puranic form).
 - **Voice:** a short [pause] after "He kept nothing." / "कुछ नहीं रखा।".
 
 **v1 (2026-12-02).** Option A, the owner's choice: **Renuka is left out.** "Never died" rests on two things: he never spends a night on the earth he gave away, and the Bhagavata says he "lives even today" on Mahendra. The long-life boon (3.116.18) goes in the replies.
@@ -28,7 +29,7 @@
 **Opening:** the series sting, **चिरंजीवी IV / CHIRANJEEVI IV** (≈1 s).
 
 **Length:**
-- EN 232 words ≈ 90 s; HI 237 words ≈ 98 s. Both include the sting (EN at 2.6 words/s; HI at S03E03's 2.45).
+- EN 223 words ≈ 87 s; HI 237 words ≈ 98 s. Both include the sting (EN at 2.6 words/s; HI at S03E03's 2.45).
 - Both are over the series' 75–85 s band, about as long as E03 (95 s). Cutting beat 10 (Drona) brings them to ≈ 82 s / ≈ 90 s.
 - **Owner, 2026-12-02: keep beat 10 (Drona).** The length is accepted, as with E03.
 
@@ -68,9 +69,9 @@ All of these go in the replies.
 | 9 | So, keeping his promise to Kashyapa, he never spends a night on the earth he gave away. His home is Mahendra mountain. | Parashurama walking up into the peaks; the moon rises over the plains below. Source tag: Valmiki | 14, 15 |
 | 10 | He kept nothing. When Drona came asking for wealth, he said: "All I have left is my body, and my weapons." | Drona, palms joined; Parashurama's empty hands, then the axe | 16 |
 | 11 | Ages later, Yudhishthira met him there. And the Bhagavata Purana says he lives there even today, his weapons laid down, his mind at peace. That's why he's a Chiranjeevi. | Yudhishthira bowing on Mahendra; then Parashurama seated in meditation, the axe resting beside him. Tag: *Chiranjeevi* | 18, 20 |
-| 12 (tease) | Next: Markandeya, the boy who was meant to die at sixteen. | A boy's silhouette holding a Shiva linga. Tag: *Markandeya* | (S03E05) |
+| 12 (tease) | Next: Markandeya. | A boy's silhouette holding a Shiva linga. Tag: *Markandeya* | (S03E05) |
 
-**Word count:** 232 · **Read-aloud time:** ≈ 90 s with the sting
+**Word count:** 223 · **Read-aloud time:** ≈ 87 s with the sting
 
 **Ready cuts (EN):**
 - Beat 10 whole (−21): the strongest cut. Beat 9 → 11 still flows.
