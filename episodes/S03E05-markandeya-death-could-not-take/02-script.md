@@ -1,5 +1,13 @@
 # Script: S03E05, The Boy Death Couldn't Take
 
+**v1.1 (2026-12-02):** owner review applied after checking each point.
+- **Beat 8:** "already an ancient sage" / "पहले से ही", so the jump from boy to sage reads clearly.
+- **Beat 10 visual:** the child is seated on a couch on the banyan's branch, as in MBh 3.186.82–83. It is not on a leaf.
+- **HI beat 4:** comma dropped.
+- **HI beat 7:** "सदा सोलह के ही रहे" (past tense, like the rest).
+- **Voice:** a short pause before "That's why he's a Chiranjeevi." / "इसीलिए".
+- **HI ready cuts:** "न बुढ़ापा," added.
+
 **v1 (2026-12-02).** Option A, the owner's choice: **the famous Yama-and-linga story is told as the temple tradition it is**, named in beat 2 and closed off in beat 8. The story then moves to what the Mahabharata and the Bhagavata say.
 
 **Spine:**
@@ -14,7 +22,7 @@
 
 **Opening:** the series sting, **चिरंजीवी V / CHIRANJEEVI V** (≈1 s).
 
-**Length:** EN 237 words ≈ 92 s, HI 241 words ≈ 99 s, both with the sting (EN at 2.6 words/s; HI at 2.45). About as long as E04 (90 / 98 s). It needs both halves, the tradition and the texts, so it's over the series' 75–85 s band; flagged.
+**Length:** EN 239 words ≈ 93 s, HI 244 words ≈ 101 s, both with the sting (EN at 2.6 words/s; HI at 2.45). About as long as E04 (90 / 98 s). It needs both halves, the tradition and the texts, so it's over the series' 75–85 s band; flagged.
 
 **Source used:**
 - Temple tradition (Thirukkadavoor; Tevaram): beats 2–7.
@@ -47,14 +55,14 @@ All of these go in the replies.
 | 5 | Death's messengers couldn't come near him. So Yama, the god of death, came himself, and threw his noose. | Shadowy messengers held back by a glow; Yama on his buffalo, the noose flying | 4 |
 | 6 | Markandeya threw his arms around the linga, and the noose caught them both. | Close: the boy hugging the linga, the noose looping around both | 4 |
 | 7 | Shiva burst out of the linga and struck Death down. The boy would stay sixteen forever, and at the gods' plea, Yama was revived. | A blaze of light from the linga, Shiva rising, Yama thrown back (no blood); then the boy glowing; then Yama rising again | 5, 6 |
-| 8 | That's the temple's story. In the Mahabharata, Markandeya is a sage thousands of years old. | Source tag; an ancient sage with a long white beard arriving at the Pandavas' forest camp | 7 |
+| 8 | That's the temple's story. In the Mahabharata, Markandeya is already an ancient sage, thousands of years old. | Source tag; an ancient sage with a long white beard arriving at the Pandavas' forest camp | 7 |
 | 9 | He told Yudhishthira how he watched the world end: one endless ocean, and he alone, adrift. | The sage speaking to Yudhishthira; then a dark endless sea, a tiny figure afloat | 8, 9 |
-| 10 | Then he saw a banyan tree, and on it, a child. "You're tired," the child said. "Rest inside me." And inside the child, Markandeya saw the whole world. | A great banyan on the water; a glowing dark-blue child on a leaf; then a world of rivers and cities | 10, 11 |
+| 10 | Then he saw a banyan tree, and on it, a child. "You're tired," the child said. "Rest inside me." And inside the child, Markandeya saw the whole world. | A great banyan on the water; on a wide branch, a glowing dark-blue child seated on a couch spread with cloth (MBh 3.186.82–86: **not on a leaf**, which is the Bhagavata's image); then, inside him, a world of rivers and cities, cut on "inside" | 10, 11 |
 | 11 | That child, he said, was Krishna. "By his boon, I have a long life, and I die only when I choose." | Krishna's silhouette or a glowing child; the old sage speaking | 13 |
 | 12 | And in the Bhagavata Purana, Shiva blesses him: no old age, no death, until this age ends. That's why he's a Chiranjeevi. | Source tag; Shiva and Parvati blessing the sage; tag *Chiranjeevi* | 17 |
 | 13 (tease) | Next: Kripa. | A warrior-teacher's silhouette. Tag: *Kripa* | (S03E06) |
 
-**Word count:** 237 · **Read-aloud time:** ≈ 92 s with the sting
+**Word count:** 239 · **Read-aloud time:** ≈ 93 s with the sting
 
 **Ready cuts (EN):**
 - Beat 7: drop *"and at the gods' plea, Yama was revived"* (−8). Keep it if possible: it keeps the god of death from being shown simply destroyed.
@@ -67,22 +75,23 @@ All of these go in the replies.
 | 1 (hook) | मौत ख़ुद सोलह साल के एक लड़के को लेने आई, और हार गई। | Same as EN |
 | 2 | तमिलनाडु की मंदिर-परंपरा में ये कथा ऐसे कही जाती है। ऋषि मृकण्डु ने पुत्र के लिए शिव की तपस्या की। | Same as EN |
 | 3 | शिव ने विकल्प दिया: लंबी उम्र का गुणहीन बेटा, या सोलह साल का एक अच्छा बेटा। मृकण्डु ने अच्छा बेटा चुना। | Same as EN |
-| 4 | बेटे, मार्कण्डेय, बड़े शिवभक्त निकले। सोलहवाँ साल पूरा होने को आया, तो उन्हें सच पता चला, और वो शिवलिंग के आगे प्रार्थना में बैठ गए। | Same as EN |
+| 4 | बेटे मार्कण्डेय बड़े शिवभक्त निकले। सोलहवाँ साल पूरा होने को आया, तो उन्हें सच पता चला, और वो शिवलिंग के आगे प्रार्थना में बैठ गए। | Same as EN |
 | 5 | यमदूत उनके पास तक नहीं जा पाए। तब यमराज ख़ुद आए, और अपना पाश फेंका। | Same as EN |
 | 6 | मार्कण्डेय ने शिवलिंग को बाँहों में भर लिया, और पाश ने दोनों को जकड़ लिया। | Same as EN |
-| 7 | शिव लिंग से प्रकट हुए, और मृत्यु को पछाड़ दिया। बालक सदा सोलह के ही रहेंगे, और देवताओं की विनती पर यमराज फिर जीवित हुए। | Same as EN |
-| 8 | ये मंदिर की कथा है। महाभारत में मार्कण्डेय हज़ारों बरस पुराने ऋषि हैं। | Same as EN |
+| 7 | शिव लिंग से प्रकट हुए, और मृत्यु को पछाड़ दिया। बालक सदा सोलह के ही रहे, और देवताओं की विनती पर यमराज फिर जीवित हुए। | Same as EN |
+| 8 | ये मंदिर की कथा है। महाभारत में मार्कण्डेय पहले से ही हज़ारों बरस पुराने ऋषि हैं। | Same as EN |
 | 9 | उन्होंने युधिष्ठिर को बताया कि उन्होंने दुनिया का अंत देखा है: एक अंतहीन सागर, और उसमें अकेले वो। | Same as EN |
 | 10 | तभी उन्हें एक बरगद दिखा, और उस पर एक बालक। बालक बोला: "तुम थक गए हो। मेरे भीतर विश्राम करो।" और उस बालक के भीतर मार्कण्डेय ने पूरा संसार देखा। | Same as EN |
 | 11 | वो बालक, उन्होंने कहा, कृष्ण थे: "उन्हीं के वर से मुझे लंबी उम्र मिली, और मृत्यु तभी आएगी, जब मैं चाहूँ।" | Same as EN |
 | 12 | और भागवत पुराण में शिव उन्हें वर देते हैं: न बुढ़ापा, न मृत्यु, इस युग के अंत तक। इसीलिए मार्कण्डेय चिरंजीवी हैं। | Tag: *चिरंजीवी* |
 | 13 (tease) | अगली बार: कृपाचार्य। | Tag: *कृपाचार्य* |
 
-**Word count:** 241 · **Read-aloud time:** ≈ 99 s with the sting
+**Word count:** 244 · **Read-aloud time:** ≈ 101 s with the sting
 
 **Ready cuts (HI):**
 - Beat 7: drop *"और देवताओं की विनती पर यमराज फिर जीवित हुए"* (−8).
 - Beat 9: drop *"एक अंतहीन सागर,"* (−3).
+- Beat 12: drop *"न बुढ़ापा,"* (−2), matching the EN cut.
 
 ## The hook, and how it's paid off
 | Said in beat 1 | Paid off in |
@@ -129,5 +138,5 @@ Each quote names its speaker: 10 the child, 11 Markandeya quoting himself.
 - **Shiva:** shown with dignity, rising in light from the linga. No gore.
 - **Yama:** a god doing his duty, not a monster. He's thrown back symbolically, and **beat 7 shows him restored**.
 - **The linga:** shown as worshipped, simply and respectfully. It's the focus of the boy's devotion, never a prop to grab at for laughs.
-- **Krishna** as the child: a glowing, dark-blue infant on a banyan leaf, dignified.
+- **Krishna** as the child: a glowing, dark-blue ("the colour of flax flowers", 3.186.86) child seated on a couch on the banyan's branch, dignified.
 - **Hindi:** Markandeya gets the respectful forms (उन्हें, निकले, बैठ गए) from beat 4, even as a boy. The tease uses कृपाचार्य, the name Hindi audiences know.
