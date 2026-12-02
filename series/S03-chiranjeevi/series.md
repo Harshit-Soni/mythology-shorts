@@ -25,7 +25,7 @@ S01E08 promises "Next season on Shraap: Ashwatthama". So he is **not** an episod
 | E03 | **Vibhishana** | Ravana's brother who joined Rama; crowned king of Lanka, told to rule long | Valmiki Ramayana, Yuddha and Uttara Kanda | Rama, Hanuman from E01 | 7 Ready to publish (`episodes/S03E03-vibhishana-chose-dharma/`) |
 | E04 | **Parashurama** | The warrior-sage who lives on, doing penance on Mahendra mountain | Mahabharata (Shanti, Udyoga); Puranas | `parashurama`, `mahendra-ashram` | 7 Ready to publish (`episodes/S03E04-parashurama-gave-away-earth/`) |
 | E05 | **Markandeya** | The boy fated to die at sixteen, saved from death by Shiva | Markandeya Purana; Mahabharata (Vana, Markandeya's tales) | sage rigs | 7 Ready to publish (`episodes/S03E05-markandeya-death-could-not-take/`) |
-| E06 | **Kripa** | A survivor of the war; given a place among the future seven sages | Mahabharata; Vishnu Purana 3.2 (to check) | sage / warrior rigs | 1 Research (`episodes/S03E06-kripa-born-in-the-reeds/`) |
+| E06 | **Kripa** | A survivor of the war; given a place among the future seven sages | Mahabharata (Adi 1.120 to Mahaprasthanika 17.1); Vishnu Purana 3.2.17 | sage / warrior rigs | 1 Research (`episodes/S03E06-kripa-born-in-the-reeds/`) |
 | E07 | **Vyasa** | The sage who composed the epic and lives on | Mahabharata; Puranas | sage rigs | Planned, finale; ends pointing to Ashwatthama |
 
 ## Recurring elements
