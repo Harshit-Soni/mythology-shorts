@@ -58,6 +58,7 @@ def white_hair(r):
     """Old Kripa: the topknot and hair turned white, with F.old's long white beard."""
     recolor(group(r, 'head'), {'#2C2326': '#EEE8DE', '#574648': '#C9C2B8'})
     F.old(r)
+    group(r, 'mouth-closed').attrib.pop('style', None)   # F.old hides it (Bhishma speaks); old Kripa rests with his mouth closed
 
 
 def sacred_thread(r, c='#F3EEDF'):

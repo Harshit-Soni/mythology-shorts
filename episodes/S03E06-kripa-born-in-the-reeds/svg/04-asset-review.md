@@ -41,3 +41,11 @@ All Kripa looks: the pandu rig without a crown, a topknot, a sacred thread, a bo
   - **s11:** the close-up's face was below the frame; moved up.
   - **"day" light and variant:** not supported by the renderer; removed (those shots use plain daylight).
 - **Sensitivity:** the apsara is a distant, dignified silhouette; the conception is not shown; the battlefield has no bodies.
+
+## Render check (2026-12-02)
+- **Sync:** 0 words off in both languages (EN 219/219, HI 222/222); video and audio lengths match. EN 86.3 s, HI 92.9 s.
+- **Short inserts fixed:** cues moved so no shot is under ~1.3 s: s02b on "Indra" / "इन्द्र"; s03b on "walked" / "और", s03c on "But" / "पर"; s07b (HI) on "अपने"; s09c on "now" / "अब". A new close shot **s09a** (on "Parikshit" / "परीक्षित") splits the long beat 9 shot.
+- **Old Kripa's mouth:** the white-beard helper (`F.old`, made for Bhishma) hid the closed mouth, so old Kripa always showed an open mouth. `white_hair()` now restores it; all three old poses re-filed.
+- **s05:** the kneeling Shantanu is scaled up so the captions no longer cross his face.
+- **Thumbnail:** s01 (the bundle in the reeds) was dark and hidden under the title, and the EN line "Found in the Reeds." overflowed. Now **s05b** (Shantanu holding the twins), EN "The Reed Baby / Never Died.", HI "सरकंडों में मिला, / कभी नहीं मरा".
+- **Hindi:** Devanagari captions render correctly; needs the owner's listen.

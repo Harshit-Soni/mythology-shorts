@@ -32,7 +32,7 @@
     "sfxVolume": 0.8
   },
   "thumbnail": {
-    "scene": "s01",
+    "scene": "s05b",
     "at": 0.5,
     "series": {
       "en": "Chiranjeevi · Episode 6",
@@ -44,7 +44,7 @@
     },
     "titleLines": {
       "en": [
-        "Found in the Reeds.",
+        "The Reed Baby",
         "Never Died."
       ],
       "hi": [
@@ -257,8 +257,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "apsara",
-            "hi": "अप्सरा"
+            "en": "Indra",
+            "hi": "इन्द्र"
           },
           "do": "hard-cut-to",
           "target": "s02b"
@@ -380,15 +380,15 @@
         {
           "onWord": {
             "en": "walked",
-            "hi": "चले"
+            "hi": "और"
           },
           "do": "hard-cut-to",
           "target": "s03b"
         },
         {
           "onWord": {
-            "en": "twins",
-            "hi": "जुड़वाँ"
+            "en": "But",
+            "hi": "पर"
           },
           "do": "hard-cut-to",
           "target": "s03c"
@@ -632,8 +632,8 @@
           "id": "shantanu",
           "pose": "kneeling-lifting",
           "x": 0.56,
-          "y": 0.86,
-          "scale": 1.05,
+          "y": 0.9,
+          "scale": 1.4,
           "flip": true,
           "action": "still",
           "expression": "gentle",
@@ -896,7 +896,7 @@
         {
           "onWord": {
             "en": "against",
-            "hi": "ख़िलाफ़"
+            "hi": "अपने"
           },
           "do": "hard-cut-to",
           "target": "s07b"
@@ -1120,16 +1120,24 @@
       "cues": [
         {
           "onWord": {
-            "en": "Arjuna",
-            "hi": "अर्जुन"
+            "en": "Parikshit",
+            "hi": "परीक्षित"
+          },
+          "do": "hard-cut-to",
+          "target": "s09a"
+        },
+        {
+          "onWord": {
+            "en": "had",
+            "hi": "कभी"
           },
           "do": "hard-cut-to",
           "target": "s09b"
         },
         {
           "onWord": {
-            "en": "grandson",
-            "hi": "पोते"
+            "en": "now",
+            "hi": "अब"
           },
           "do": "hard-cut-to",
           "target": "s09c"
@@ -1144,6 +1152,64 @@
       ],
       "transition": "cut",
       "notes": "Yudhishthira, in bark cloth for the last journey, hands the boy Parikshit to the white-haired Kripa. 17.1.13."
+    },
+    {
+      "id": "s09a",
+      "beat": 9,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.4,
+          "y": 0.55,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "old-receiving",
+          "x": 0.3,
+          "y": 1.1,
+          "scale": 1.6,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "parikshit",
+          "pose": "boy-standing",
+          "x": 0.66,
+          "y": 1.1,
+          "scale": 1.15,
+          "flip": true,
+          "action": "breathe"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.45,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Closer: the old teacher holds out his hand to the boy Parikshit."
     },
     {
       "id": "s09b",
