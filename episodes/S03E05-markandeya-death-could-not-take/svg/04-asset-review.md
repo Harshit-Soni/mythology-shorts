@@ -58,3 +58,20 @@ All three Shiva options share his iconography:
 - **The child Krishna** is the adult rig with a larger head, seated: he reads as young, but not as an infant.
 - **The Kripa silhouette** is Drona's library pose with a bow. Revisit it once E06 is researched.
 - **Yama's buffalo** faces away from Markandeya, because props can't flip.
+
+## Render check (2026-12-02)
+- **Sync:** EN 239/239 and HI 244/244 words, 0 off-sync, max drift 0. The videos are 96.7 s (EN) and 100.1 s (HI) with the end card; speech ends at 94.4 / 97.8 s.
+- **Motion sheets** were sampled at 5 / 35 / 70 / 95 % of every shot: no layout faults. The shrine, the noose, Shiva rising, the sage half in the sea and the child on the couch all read as planned.
+- **Inserts that flashed by**, each with its new cue word (previous spec in `review/03-scenes.pre-render-fix.json`):
+
+  | Shot | Was | Now cut on (EN / HI) |
+  |---|---|---|
+  | s01b, the light burst | 0.9 s | "and" / "और" |
+  | s03b, the two paths (HI) | 0.8 s | "He" / "मृकण्डु" |
+  | s07c, Yama restored | 1.5 s | "plea" / "विनती" |
+
+  The shortest shot left is s01b, at 1.3 s.
+- **Thumbnails:**
+  - EN: "Death Came. / Death Lost." The first version, "Death Came for Him.", ran off the edge.
+  - HI: "मौत लेने आई, / और हार गई".
+  - Both show Yama looming over the boy at the linga.

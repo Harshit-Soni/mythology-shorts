@@ -44,7 +44,7 @@
     },
     "titleLines": {
       "en": [
-        "Death Came for Him.",
+        "Death Came.",
         "Death Lost."
       ],
       "hi": [
@@ -160,8 +160,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "lost",
-            "hi": "हार"
+            "en": "and",
+            "hi": "और"
           },
           "do": "hard-cut-to",
           "target": "s01b"
@@ -395,8 +395,8 @@
       "cues": [
         {
           "onWord": {
-            "en": "chose",
-            "hi": "चुना"
+            "en": "He",
+            "hi": "मृकण्डु"
           },
           "do": "hard-cut-to",
           "target": "s03b"
@@ -847,8 +847,8 @@
         },
         {
           "onWord": {
-            "en": "Yama",
-            "hi": "यमराज"
+            "en": "plea",
+            "hi": "विनती"
           },
           "do": "hard-cut-to",
           "target": "s07c"
