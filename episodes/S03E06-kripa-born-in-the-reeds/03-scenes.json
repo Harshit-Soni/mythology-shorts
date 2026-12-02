@@ -1,85 +1,1640 @@
 {
-  "id": "{{ID}}",
+  "id": "S03E06",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Twins Found in the Reeds",
+    "hi": "सरकंडों में मिले जुड़वाँ"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Mahabharata (Adi, Shalya, Mahaprasthanika) · Vishnu Purana 3.2",
+    "hi": "महाभारत (आदि, शल्य, महाप्रस्थानिक) · विष्णु पुराण 3.2"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
     "scene": "s01",
     "at": 0.5,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Chiranjeevi · Episode 6",
+      "hi": "चिरंजीवी · भाग 6"
     },
     "title": {
-      "en": "{{TITLE}}",
-      "hi": "{{TITLE_HI}}"
+      "en": "The Twins Found in the Reeds",
+      "hi": "सरकंडों में मिले जुड़वाँ"
+    },
+    "titleLines": {
+      "en": [
+        "Found in the Reeds.",
+        "Never Died."
+      ],
+      "hi": [
+        "सरकंडों में मिला,",
+        "कभी नहीं मरा"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "chiranjeevi-seal",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.2,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CHIRANJEEVI VI",
+        "hi": "चिरंजीवी VI",
+        "style": "stamp-gold"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.6
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.8
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Series sting for S03 Chiranjeevi, reused every episode: the border closes, an undying lamp lands, numbered VI."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
-      "characters": [
+      "background": "reed-marsh",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
+          "type": "glow",
           "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
-          "flip": false,
-          "action": "idle"
+          "y": 0.74,
+          "r": 0.22,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 8
         }
       ],
-      "props": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "twins-in-reeds",
+          "x": 0.5,
+          "y": 0.8,
+          "scale": 1.0,
+          "action": "still"
+        }
+      ],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.7
+        ]
+      },
+      "narration": {
+        "en": "A baby left in the reeds grew up to be a man who never died.",
+        "hi": "सरकंडों में छोड़ा गया एक बच्चा, बड़ा होकर ऐसा इंसान बना, जो कभी नहीं मरा।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "grew",
+            "hi": "बड़ा"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "frontLayer": true,
+      "music": 0.9,
+      "transition": "cut",
+      "notes": "Hook: a cloth bundle in a clump of reeds by a forest stream, a soft glow. Thumbnail candidate (with s01b)."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dawn",
+      "light": "silhouette",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "kripa-silhouette",
+          "x": 0.5,
+          "y": 0.56,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "dissolve",
+      "notes": "The same child, grown old: the warrior-teacher with his bow, against the dawn."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "sharadvan",
+          "pose": "tapas-bow",
+          "x": 0.4,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "In the Mahabharata, Kripa's father, the sage Sharadvan, was a mighty archer. Indra feared his tapas, and sent an apsara to break it.",
+        "hi": "महाभारत में, कृपाचार्य के पिता, ऋषि शरद्वान, महान धनुर्धर थे। इन्द्र उनकी तपस्या से डर गए, और उसे भंग करने एक अप्सरा भेजी।"
+      },
+      "onScreenText": {
+        "en": "Mahabharata",
+        "hi": "महाभारत",
+        "style": "name-tag",
+        "sub": {
+          "en": "Adi Parva",
+          "hi": "आदि पर्व"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "apsara",
+            "hi": "अप्सरा"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Sharadvan, a sage with bow and arrows at his side, deep in tapas. Source tag. MBh CE 1.120.2-4."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "heaven-sky",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.3,
+          "color": "#F4C6CF",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 12
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "apsara-silhouette",
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1.1,
+          "action": "descend"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Indra's apsara sent down in light: a dignified silhouette, never sensual. 1.120.5-6."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "hermitage",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.8,
+          "y": 0.5,
+          "r": 0.2,
+          "color": "#F4C6CF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "sharadvan",
+          "pose": "bow-falling",
+          "x": 0.36,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "shocked"
+        }
+      ],
+      "props": [
+        {
+          "id": "apsara-silhouette",
+          "x": 0.8,
+          "y": 0.55,
+          "scale": 0.55,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.4,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Seeing her, his bow slipped from his hands, and he walked away. But in the reeds nearby, twins were born from him.",
+        "hi": "उसे देखते ही ऋषि के हाथ से धनुष छूट गया, और वो वहाँ से चले गए। पर पास के सरकंडों में, उन्हीं के अंश से जुड़वाँ बच्चे जन्मे।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "walked",
+            "hi": "चले"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        },
+        {
+          "onWord": {
+            "en": "twins",
+            "hi": "जुड़वाँ"
+          },
+          "do": "hard-cut-to",
+          "target": "s03c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "bowstring-creak",
+          "at": 0.3,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "His bow slips from his hands; the apsara small and distant in her light. 1.120.8-9."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "sharadvan",
+          "pose": "walking-away",
+          "x": 0.55,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": true,
+          "action": "walk-left"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "He walks away into the forest, not looking back. No babies in shot: he never knew. 1.120.12."
+    },
+    {
+      "id": "s03c",
+      "beat": 3,
+      "type": "character",
+      "background": "reed-marsh",
+      "backgroundVariant": "dawn",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.74,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.7,
+          "color": "#FFE6B0"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "twins-in-reeds",
+          "x": 0.5,
+          "y": 0.8,
+          "scale": 1.2,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.72
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "frontLayer": true,
+      "transition": "cut",
+      "notes": "Only after he has gone: the reed clump glows, and two babies lie in it. 1.120.12-13."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "forest-hunt",
+      "light": "day",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "shantanu",
+          "pose": "hunting",
+          "x": 0.62,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "King Shantanu of the Kurus was out hunting. A soldier found the babies there, beside a bow and arrows.",
+        "hi": "कुरु राजा शान्तनु शिकार पर थे। एक सैनिक को वहाँ वो बच्चे मिले, पास में धनुष-बाण पड़े थे।"
+      },
+      "onScreenText": {
+        "en": "Shantanu",
+        "hi": "शान्तनु",
+        "style": "name-tag",
+        "sub": {
+          "en": "king of the Kurus",
+          "hi": "कुरु राजा"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "soldier",
+            "hi": "सैनिक"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "King Shantanu out hunting, bow in hand. 1.120.14."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "character",
+      "background": "reed-marsh",
+      "backgroundVariant": "day",
+      "light": "day",
+      "fx": [],
+      "characters": [
+        {
+          "id": "guard",
+          "pose": "pointing",
+          "x": 0.74,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": true,
+          "action": "point",
+          "expression": "strain"
+        }
+      ],
+      "props": [
+        {
+          "id": "twins-in-reeds",
+          "x": 0.4,
+          "y": 0.8,
+          "scale": 1.0,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.7
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "frontLayer": true,
+      "transition": "cut",
+      "notes": "A soldier parts the reeds and points: the twins, beside a bow and arrows. 1.120.14-15."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "reed-marsh",
+      "backgroundVariant": "day",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.62,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "shantanu",
+          "pose": "kneeling-lifting",
+          "x": 0.56,
+          "y": 0.86,
+          "scale": 1.05,
+          "flip": true,
+          "action": "still",
+          "expression": "gentle",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.55,
+          0.6
+        ]
+      },
+      "narration": {
+        "en": "The king felt pity. \"These are my children,\" he said, and took them home. He named them Kripa and Kripi, from kripa: pity.",
+        "hi": "राजा को दया आई। \"ये मेरे बच्चे हैं,\" कहकर वो उन्हें घर ले आए। कृपा से पाला था, इसलिए नाम रखे: कृप और कृपी।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "named",
+            "hi": "नाम"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.2
+        }
+      ],
+      "frontLayer": true,
+      "transition": "cut",
+      "notes": "Shantanu kneels and lifts the twins: \"These are my children.\" 1.120.16."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "light": "day",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "shantanu",
+          "pose": "holding-twins",
+          "x": 0.5,
+          "y": 0.9,
+          "scale": 1.05,
+          "flip": false,
+          "action": "still",
+          "expression": "gentle"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Kripa · Kripi",
+        "hi": "कृप · कृपी",
+        "style": "name-tag",
+        "sub": {
+          "en": "kripa = pity",
+          "hi": "कृपा = दया"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Home at Hastinapura, the twins in his arms; the names and their meaning. 1.120.17-18."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "hermitage",
+      "light": "day",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "sharadvan",
+          "pose": "teaching",
+          "x": 0.3,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "kripa",
+          "pose": "boy-bow",
+          "x": 0.66,
+          "y": 0.8,
+          "scale": 0.75,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Later, their father found them and taught the boy every weapon. Kripa became the first teacher of the Kuru princes, the Kauravas and the Pandavas.",
+        "hi": "बाद में पिता ने उन्हें ढूँढ़ लिया, और बेटे को हर अस्त्र सिखाया। कृप कुरु राजकुमारों, कौरवों और पांडवों, के पहले गुरु बने।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Kripa",
+            "hi": "कृप"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "bowstring-creak",
+          "at": 0.5,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Sharadvan teaches the boy to draw a bow. 1.120.19-20."
+    },
+    {
+      "id": "s06b",
+      "beat": 6,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "light": "day",
+      "fx": [],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "teaching",
+          "x": 0.3,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [
+        {
+          "id": "young-pandavas-group",
+          "x": 0.68,
+          "y": 0.82,
+          "scale": 1.1,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Kripacharya",
+        "hi": "कृपाचार्य",
+        "style": "name-tag",
+        "sub": {
+          "en": "the princes' first teacher",
+          "hi": "राजकुमारों के पहले गुरु"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Kripa, grown, teaching a row of young princes in the palace courtyard. 1.120.21."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "day",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 12
+        },
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "drawing-bow",
+          "x": 0.34,
+          "y": 0.82,
+          "scale": 1.0,
+          "flip": false,
+          "action": "draw-bow",
+          "expression": "stern"
+        }
+      ],
+      "props": [
+        {
+          "id": "two-armies",
+          "x": 0.5,
+          "y": 0.66,
+          "scale": 1.4,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "Then came the war at Kurukshetra. Kripa fought for the Kauravas, against his own pupils.",
+        "hi": "फिर कुरुक्षेत्र का युद्ध हुआ। कृपाचार्य कौरवों की ओर से लड़े, अपने ही शिष्यों के ख़िलाफ़।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "against",
+            "hi": "ख़िलाफ़"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "battle-distant",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.2,
+      "transition": "cut",
+      "notes": "Kurukshetra: Kripa among the Kaurava ranks, drawing his bow. No blood."
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "day",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "drawing-bow",
+          "x": 0.66,
+          "y": 0.82,
+          "scale": 1.05,
+          "flip": true,
+          "action": "still",
+          "expression": "earnest"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "bowstring-creak",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Facing him: Arjuna, his own pupil."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "war-remains",
+          "x": 0.5,
+          "y": 0.82,
+          "scale": 1.5,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 0.96
+      },
+      "narration": {
+        "en": "When it ended, only three warriors of the whole Kaurava army were still alive. Kripa was one.",
+        "hi": "युद्ध ख़त्म हुआ, तो पूरी कौरव सेना में बस तीन योद्धा ज़िंदा बचे। कृपाचार्य उनमें से एक थे।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "three",
+            "hi": "तीन"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.5,
+      "transition": "cut",
+      "notes": "Dusk over an empty field of broken chariots and banners. No bodies."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "silhouette",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.22,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "three-survivors",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Kripa",
+        "hi": "कृपाचार्य",
+        "style": "name-tag",
+        "sub": {
+          "en": "one of three",
+          "hi": "तीन में से एक"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Three silhouettes standing; the light on the middle one, Kripa. 9.1.33-34."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "old-receiving",
+          "x": 0.28,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "parikshit",
+          "pose": "boy-standing",
+          "x": 0.5,
+          "y": 0.9,
+          "scale": 0.7,
+          "flip": true,
+          "action": "breathe"
+        },
+        {
+          "id": "yudhishthira",
+          "pose": "entrusting",
+          "x": 0.74,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Years later, as the Pandavas left on their last journey, Yudhishthira placed his heir, young Parikshit, in Kripa's care. He had taught Arjuna; now he taught Arjuna's grandson.",
+        "hi": "बरसों बाद, जब पांडव अंतिम यात्रा पर निकले, तो युधिष्ठिर ने अपने उत्तराधिकारी, छोटे परीक्षित को, कृपाचार्य के हाथों सौंप दिया। कभी उन्होंने अर्जुन को सिखाया था, अब अर्जुन के पोते को।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Arjuna",
+            "hi": "अर्जुन"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        },
+        {
+          "onWord": {
+            "en": "grandson",
+            "hi": "पोते"
+          },
+          "do": "hard-cut-to",
+          "target": "s09c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "gong-soft",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Yudhishthira, in bark cloth for the last journey, hands the boy Parikshit to the white-haired Kripa. 17.1.13."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "light": "day",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "teaching",
+          "x": 0.3,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "arjuna",
+          "pose": "drawing-bow",
+          "x": 0.68,
+          "y": 0.9,
+          "scale": 0.9,
+          "flip": true,
+          "action": "breathe"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "dissolve",
+      "notes": "Memory: the young teacher with the young Arjuna."
+    },
+    {
+      "id": "s09c",
+      "beat": 9,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.6,
+          "r": 0.3,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "old-teaching",
+          "x": 0.3,
+          "y": 0.9,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        },
+        {
+          "id": "parikshit",
+          "pose": "boy-bow",
+          "x": 0.64,
+          "y": 0.9,
+          "scale": 0.72,
+          "flip": true,
+          "action": "breathe"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Now: the old Kripa teaching the boy Parikshit the bow, the same way."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 30
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.4,
+          "color": "#9CC8FF",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "seven-sages",
+          "x": 0.5,
+          "y": 0.46,
+          "scale": 1.4,
+          "action": "circle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "The Puranas say that in the next age of the world, Kripa will be one of the seven great sages. Until then, he lives on.",
+        "hi": "पुराण कहते हैं कि अगले युग में कृपाचार्य सप्तर्षियों में से एक होंगे। तब तक, वो जीवित हैं।"
+      },
+      "onScreenText": {
+        "en": "Vishnu Purana · Bhagavata",
+        "hi": "विष्णु पुराण · भागवत",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Until",
+            "hi": "तब"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 1.1,
+      "transition": "cut",
+      "notes": "Seven sages in a ring of starlight, one of them Kripa. VP 3.2.17; Bhagavata 8.13.15-16."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.36,
+          "y": 0.62,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "old-seated",
+          "x": 0.36,
+          "y": 0.79,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The old Kripa alone in a forest hermitage at dusk: \"for now they live in their own hermitages\"."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.46,
+          "y": 0.5,
+          "r": 0.4,
+          "color": "#E8B53A",
+          "pulse": true
+        },
+        {
+          "type": "stars",
+          "n": 16
+        }
+      ],
+      "characters": [
+        {
+          "id": "kripa",
+          "pose": "old-seated",
+          "x": 0.46,
+          "y": 1.3,
+          "scale": 2.3,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.46,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "That's why he's a Chiranjeevi.",
+        "hi": "इसीलिए कृपाचार्य चिरंजीवी हैं।"
+      },
+      "onScreenText": {
+        "en": "Chiranjeevi",
+        "hi": "चिरंजीवी",
+        "style": "name-tag",
+        "sub": {
+          "en": "one who never died",
+          "hi": "जो कभी नहीं मरे"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "music": 1.0,
+      "transition": "dissolve",
+      "notes": "Close on the old Kripa, at peace. The series tag. (Pause before this line in the voice.)"
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "silhouette",
+      "fx": [],
+      "characters": [],
+      "props": [
+        {
+          "id": "vyasa-silhouette",
+          "x": 0.5,
+          "y": 0.56,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "Next: Vyasa.",
+        "hi": "अगली बार: वेदव्यास।"
+      },
+      "onScreenText": {
+        "en": "Vyasa",
+        "hi": "वेदव्यास",
+        "style": "name-tag",
+        "sub": {
+          "en": "next episode",
+          "hi": "अगली कड़ी"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "A sage-poet with a palm-leaf book, in silhouette. (S03E07; research first.)"
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "sharadvan",
+        "status": "new",
+        "poses": {
+          "tapas-bow": "new",
+          "bow-falling": "new",
+          "walking-away": "new",
+          "teaching": "new"
+        }
+      },
+      {
+        "id": "shantanu",
+        "status": "new",
+        "poses": {
+          "hunting": "new",
+          "kneeling-lifting": "new",
+          "holding-twins": "new"
+        }
+      },
+      {
+        "id": "guard",
+        "status": "library",
+        "poses": {
+          "pointing": "library"
+        }
+      },
+      {
+        "id": "kripa",
+        "status": "new",
+        "poses": {
+          "boy-bow": "new",
+          "teaching": "new",
+          "drawing-bow": "new",
+          "old-receiving": "new",
+          "old-teaching": "new",
+          "old-seated": "new"
+        }
+      },
+      {
+        "id": "arjuna",
+        "status": "library",
+        "poses": {
+          "drawing-bow": "library"
+        }
+      },
+      {
+        "id": "parikshit",
+        "status": "new",
+        "poses": {
+          "boy-standing": "new",
+          "boy-bow": "new"
+        }
+      },
+      {
+        "id": "yudhishthira",
+        "status": "new",
+        "poses": {
+          "entrusting": "new"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "reed-marsh",
+        "status": "new"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
+      },
+      {
+        "id": "hermitage",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "forest-hunt",
+        "status": "library"
+      },
+      {
+        "id": "hastinapura-palace",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "chiranjeevi-seal",
+        "status": "library"
+      },
+      {
+        "id": "twins-in-reeds",
+        "status": "new"
+      },
+      {
+        "id": "kripa-silhouette",
+        "status": "library"
+      },
+      {
+        "id": "apsara-silhouette",
+        "status": "library"
+      },
+      {
+        "id": "young-pandavas-group",
+        "status": "library"
+      },
+      {
+        "id": "two-armies",
+        "status": "library"
+      },
+      {
+        "id": "war-remains",
+        "status": "library"
+      },
+      {
+        "id": "three-survivors",
+        "status": "new"
+      },
+      {
+        "id": "seven-sages",
+        "status": "new"
+      },
+      {
+        "id": "vyasa-silhouette",
+        "status": "new"
+      },
+      {
+        "id": "seal-stamp",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
