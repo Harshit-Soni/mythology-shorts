@@ -24,7 +24,7 @@ S01E08 promises "Next season on Shraap: Ashwatthama". So he is **not** an episod
 | E02 | **Bali** | Vamana's three steps; Bali goes to rule Sutala, promised to be a future Indra | Bhagavata Purana, book 8; Vamana Purana (wisdomlib) | `indra`, heaven backgrounds, `three-steps` | 7 Ready to publish (`episodes/S03E02-bali-three-steps/`) |
 | E03 | **Vibhishana** | Ravana's brother who joined Rama; crowned king of Lanka, told to rule long | Valmiki Ramayana, Yuddha and Uttara Kanda | Rama, Hanuman from E01 | 7 Ready to publish (`episodes/S03E03-vibhishana-chose-dharma/`) |
 | E04 | **Parashurama** | The warrior-sage who lives on, doing penance on Mahendra mountain | Mahabharata (Shanti, Udyoga); Puranas | `parashurama`, `mahendra-ashram` | 7 Ready to publish (`episodes/S03E04-parashurama-gave-away-earth/`) |
-| E05 | **Markandeya** | The boy fated to die at sixteen, saved from death by Shiva | Markandeya Purana; Mahabharata (Vana, Markandeya's tales) | sage rigs | 4 Assets: `episodes/S03E05-markandeya-death-could-not-take/` |
+| E05 | **Markandeya** | The boy fated to die at sixteen, saved from death by Shiva | Markandeya Purana; Mahabharata (Vana, Markandeya's tales) | sage rigs | 5 Voice: `episodes/S03E05-markandeya-death-could-not-take/` |
 | E06 | **Kripa** | A survivor of the war; given a place among the future seven sages | Mahabharata; Vishnu Purana 3.2 (to check) | sage / warrior rigs | Planned |
 | E07 | **Vyasa** | The sage who composed the epic and lives on | Mahabharata; Puranas | sage rigs | Planned, finale; ends pointing to Ashwatthama |
 

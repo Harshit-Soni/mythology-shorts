@@ -1,0 +1,1443 @@
+{
+ "episode": "S03E05",
+ "lang": "en",
+ "source": "elevenlabs-flow + scribe",
+ "matched": "239/239",
+ "total": 94.51,
+ "words": [
+  {
+   "beat": 1,
+   "text": "Death",
+   "start": 1.15,
+   "end": 1.39
+  },
+  {
+   "beat": 1,
+   "text": "came",
+   "start": 1.47,
+   "end": 1.63
+  },
+  {
+   "beat": 1,
+   "text": "in",
+   "start": 1.71,
+   "end": 1.87
+  },
+  {
+   "beat": 1,
+   "text": "person",
+   "start": 1.95,
+   "end": 2.43
+  },
+  {
+   "beat": 1,
+   "text": "for",
+   "start": 2.51,
+   "end": 2.59
+  },
+  {
+   "beat": 1,
+   "text": "a",
+   "start": 2.67,
+   "end": 2.75
+  },
+  {
+   "beat": 1,
+   "text": "boy",
+   "start": 2.83,
+   "end": 2.99
+  },
+  {
+   "beat": 1,
+   "text": "of",
+   "start": 3.07,
+   "end": 3.23
+  },
+  {
+   "beat": 1,
+   "text": "sixteen,",
+   "start": 3.31,
+   "end": 4.15
+  },
+  {
+   "beat": 1,
+   "text": "and",
+   "start": 4.43,
+   "end": 4.67
+  },
+  {
+   "beat": 1,
+   "text": "lost.",
+   "start": 4.83,
+   "end": 5.51
+  },
+  {
+   "beat": 2,
+   "text": "That's",
+   "start": 5.79,
+   "end": 5.99
+  },
+  {
+   "beat": 2,
+   "text": "how",
+   "start": 6.03,
+   "end": 6.11
+  },
+  {
+   "beat": 2,
+   "text": "the",
+   "start": 6.19,
+   "end": 6.27
+  },
+  {
+   "beat": 2,
+   "text": "temple",
+   "start": 6.35,
+   "end": 6.59
+  },
+  {
+   "beat": 2,
+   "text": "tradition",
+   "start": 6.71,
+   "end": 6.99
+  },
+  {
+   "beat": 2,
+   "text": "of",
+   "start": 7.07,
+   "end": 7.15
+  },
+  {
+   "beat": 2,
+   "text": "Tamil",
+   "start": 7.23,
+   "end": 7.47
+  },
+  {
+   "beat": 2,
+   "text": "Nadu",
+   "start": 7.55,
+   "end": 7.87
+  },
+  {
+   "beat": 2,
+   "text": "tells",
+   "start": 7.95,
+   "end": 8.19
+  },
+  {
+   "beat": 2,
+   "text": "it.",
+   "start": 8.27,
+   "end": 8.55
+  },
+  {
+   "beat": 2,
+   "text": "The",
+   "start": 8.83,
+   "end": 8.91
+  },
+  {
+   "beat": 2,
+   "text": "sage",
+   "start": 8.99,
+   "end": 9.23
+  },
+  {
+   "beat": 2,
+   "text": "Mrikandu",
+   "start": 9.31,
+   "end": 10.03
+  },
+  {
+   "beat": 2,
+   "text": "prayed",
+   "start": 10.11,
+   "end": 10.35
+  },
+  {
+   "beat": 2,
+   "text": "to",
+   "start": 10.43,
+   "end": 10.51
+  },
+  {
+   "beat": 2,
+   "text": "Shiva",
+   "start": 10.59,
+   "end": 10.91
+  },
+  {
+   "beat": 2,
+   "text": "for",
+   "start": 10.99,
+   "end": 11.07
+  },
+  {
+   "beat": 2,
+   "text": "a",
+   "start": 11.15,
+   "end": 11.23
+  },
+  {
+   "beat": 2,
+   "text": "son.",
+   "start": 11.31,
+   "end": 11.83
+  },
+  {
+   "beat": 3,
+   "text": "Shiva",
+   "start": 12.19,
+   "end": 12.51
+  },
+  {
+   "beat": 3,
+   "text": "gave",
+   "start": 12.59,
+   "end": 12.67
+  },
+  {
+   "beat": 3,
+   "text": "him",
+   "start": 12.75,
+   "end": 12.83
+  },
+  {
+   "beat": 3,
+   "text": "a",
+   "start": 12.91,
+   "end": 12.95
+  },
+  {
+   "beat": 3,
+   "text": "choice:",
+   "start": 12.99,
+   "end": 13.87
+  },
+  {
+   "beat": 3,
+   "text": "a",
+   "start": 13.91,
+   "end": 13.95
+  },
+  {
+   "beat": 3,
+   "text": "long-lived",
+   "start": 14.03,
+   "end": 14.51
+  },
+  {
+   "beat": 3,
+   "text": "son",
+   "start": 14.59,
+   "end": 14.83
+  },
+  {
+   "beat": 3,
+   "text": "without",
+   "start": 14.99,
+   "end": 15.15
+  },
+  {
+   "beat": 3,
+   "text": "virtue,",
+   "start": 15.23,
+   "end": 15.95
+  },
+  {
+   "beat": 3,
+   "text": "or",
+   "start": 16.03,
+   "end": 16.11
+  },
+  {
+   "beat": 3,
+   "text": "a",
+   "start": 16.19,
+   "end": 16.27
+  },
+  {
+   "beat": 3,
+   "text": "good",
+   "start": 16.35,
+   "end": 16.51
+  },
+  {
+   "beat": 3,
+   "text": "son",
+   "start": 16.59,
+   "end": 16.83
+  },
+  {
+   "beat": 3,
+   "text": "with",
+   "start": 16.99,
+   "end": 17.15
+  },
+  {
+   "beat": 3,
+   "text": "only",
+   "start": 17.31,
+   "end": 17.47
+  },
+  {
+   "beat": 3,
+   "text": "sixteen",
+   "start": 17.59,
+   "end": 17.95
+  },
+  {
+   "beat": 3,
+   "text": "years.",
+   "start": 18.03,
+   "end": 18.67
+  },
+  {
+   "beat": 3,
+   "text": "He",
+   "start": 19.043,
+   "end": 19.07
+  },
+  {
+   "beat": 3,
+   "text": "chose",
+   "start": 19.15,
+   "end": 19.39
+  },
+  {
+   "beat": 3,
+   "text": "the",
+   "start": 19.47,
+   "end": 19.55
+  },
+  {
+   "beat": 3,
+   "text": "good",
+   "start": 19.63,
+   "end": 19.71
+  },
+  {
+   "beat": 3,
+   "text": "son.",
+   "start": 19.79,
+   "end": 20.35
+  },
+  {
+   "beat": 4,
+   "text": "The",
+   "start": 20.723,
+   "end": 20.75
+  },
+  {
+   "beat": 4,
+   "text": "boy,",
+   "start": 20.91,
+   "end": 21.23
+  },
+  {
+   "beat": 4,
+   "text": "Markandeya,",
+   "start": 21.31,
+   "end": 22.19
+  },
+  {
+   "beat": 4,
+   "text": "grew",
+   "start": 22.23,
+   "end": 22.35
+  },
+  {
+   "beat": 4,
+   "text": "up",
+   "start": 22.43,
+   "end": 22.59
+  },
+  {
+   "beat": 4,
+   "text": "devoted",
+   "start": 22.71,
+   "end": 23.07
+  },
+  {
+   "beat": 4,
+   "text": "to",
+   "start": 23.15,
+   "end": 23.23
+  },
+  {
+   "beat": 4,
+   "text": "Shiva.",
+   "start": 23.31,
+   "end": 24.19
+  },
+  {
+   "beat": 4,
+   "text": "As",
+   "start": 24.323,
+   "end": 24.35
+  },
+  {
+   "beat": 4,
+   "text": "his",
+   "start": 24.43,
+   "end": 24.51
+  },
+  {
+   "beat": 4,
+   "text": "sixteenth",
+   "start": 24.59,
+   "end": 25.07
+  },
+  {
+   "beat": 4,
+   "text": "year",
+   "start": 25.15,
+   "end": 25.31
+  },
+  {
+   "beat": 4,
+   "text": "ended,",
+   "start": 25.51,
+   "end": 26.03
+  },
+  {
+   "beat": 4,
+   "text": "he",
+   "start": 26.11,
+   "end": 26.19
+  },
+  {
+   "beat": 4,
+   "text": "learned",
+   "start": 26.27,
+   "end": 26.43
+  },
+  {
+   "beat": 4,
+   "text": "the",
+   "start": 26.51,
+   "end": 26.59
+  },
+  {
+   "beat": 4,
+   "text": "truth,",
+   "start": 26.79,
+   "end": 27.31
+  },
+  {
+   "beat": 4,
+   "text": "and",
+   "start": 27.43,
+   "end": 27.55
+  },
+  {
+   "beat": 4,
+   "text": "sat",
+   "start": 27.67,
+   "end": 27.79
+  },
+  {
+   "beat": 4,
+   "text": "before",
+   "start": 27.95,
+   "end": 28.11
+  },
+  {
+   "beat": 4,
+   "text": "a",
+   "start": 28.19,
+   "end": 28.27
+  },
+  {
+   "beat": 4,
+   "text": "Shiva",
+   "start": 28.31,
+   "end": 28.51
+  },
+  {
+   "beat": 4,
+   "text": "linga",
+   "start": 28.59,
+   "end": 28.91
+  },
+  {
+   "beat": 4,
+   "text": "to",
+   "start": 28.99,
+   "end": 29.07
+  },
+  {
+   "beat": 4,
+   "text": "pray.",
+   "start": 29.15,
+   "end": 29.87
+  },
+  {
+   "beat": 5,
+   "text": "Death's",
+   "start": 29.95,
+   "end": 30.27
+  },
+  {
+   "beat": 5,
+   "text": "messengers",
+   "start": 30.35,
+   "end": 30.91
+  },
+  {
+   "beat": 5,
+   "text": "couldn't",
+   "start": 30.99,
+   "end": 31.31
+  },
+  {
+   "beat": 5,
+   "text": "come",
+   "start": 31.39,
+   "end": 31.47
+  },
+  {
+   "beat": 5,
+   "text": "near",
+   "start": 31.55,
+   "end": 31.71
+  },
+  {
+   "beat": 5,
+   "text": "him.",
+   "start": 31.79,
+   "end": 32.43
+  },
+  {
+   "beat": 5,
+   "text": "So",
+   "start": 32.643,
+   "end": 32.67
+  },
+  {
+   "beat": 5,
+   "text": "Yama,",
+   "start": 32.75,
+   "end": 33.39
+  },
+  {
+   "beat": 5,
+   "text": "the",
+   "start": 33.47,
+   "end": 33.55
+  },
+  {
+   "beat": 5,
+   "text": "god",
+   "start": 33.63,
+   "end": 33.71
+  },
+  {
+   "beat": 5,
+   "text": "of",
+   "start": 33.79,
+   "end": 33.95
+  },
+  {
+   "beat": 5,
+   "text": "death,",
+   "start": 34.11,
+   "end": 34.51
+  },
+  {
+   "beat": 5,
+   "text": "came",
+   "start": 34.59,
+   "end": 34.83
+  },
+  {
+   "beat": 5,
+   "text": "himself,",
+   "start": 34.99,
+   "end": 35.71
+  },
+  {
+   "beat": 5,
+   "text": "and",
+   "start": 35.83,
+   "end": 35.95
+  },
+  {
+   "beat": 5,
+   "text": "threw",
+   "start": 35.99,
+   "end": 36.19
+  },
+  {
+   "beat": 5,
+   "text": "his",
+   "start": 36.27,
+   "end": 36.43
+  },
+  {
+   "beat": 5,
+   "text": "noose.",
+   "start": 36.51,
+   "end": 37.23
+  },
+  {
+   "beat": 6,
+   "text": "Markandeya",
+   "start": 37.502,
+   "end": 37.95
+  },
+  {
+   "beat": 6,
+   "text": "threw",
+   "start": 38.03,
+   "end": 38.19
+  },
+  {
+   "beat": 6,
+   "text": "his",
+   "start": 38.27,
+   "end": 38.43
+  },
+  {
+   "beat": 6,
+   "text": "arms",
+   "start": 38.51,
+   "end": 38.67
+  },
+  {
+   "beat": 6,
+   "text": "around",
+   "start": 38.75,
+   "end": 38.99
+  },
+  {
+   "beat": 6,
+   "text": "the",
+   "start": 39.03,
+   "end": 39.07
+  },
+  {
+   "beat": 6,
+   "text": "linga,",
+   "start": 39.19,
+   "end": 39.63
+  },
+  {
+   "beat": 6,
+   "text": "and",
+   "start": 39.71,
+   "end": 39.79
+  },
+  {
+   "beat": 6,
+   "text": "the",
+   "start": 39.83,
+   "end": 39.87
+  },
+  {
+   "beat": 6,
+   "text": "noose",
+   "start": 39.95,
+   "end": 40.27
+  },
+  {
+   "beat": 6,
+   "text": "caught",
+   "start": 40.39,
+   "end": 40.51
+  },
+  {
+   "beat": 6,
+   "text": "them",
+   "start": 40.63,
+   "end": 40.75
+  },
+  {
+   "beat": 6,
+   "text": "both.",
+   "start": 40.91,
+   "end": 41.47
+  },
+  {
+   "beat": 7,
+   "text": "Shiva",
+   "start": 41.55,
+   "end": 41.95
+  },
+  {
+   "beat": 7,
+   "text": "burst",
+   "start": 42.03,
+   "end": 42.27
+  },
+  {
+   "beat": 7,
+   "text": "out",
+   "start": 42.35,
+   "end": 42.43
+  },
+  {
+   "beat": 7,
+   "text": "of",
+   "start": 42.47,
+   "end": 42.51
+  },
+  {
+   "beat": 7,
+   "text": "the",
+   "start": 42.59,
+   "end": 42.67
+  },
+  {
+   "beat": 7,
+   "text": "linga",
+   "start": 42.79,
+   "end": 43.07
+  },
+  {
+   "beat": 7,
+   "text": "and",
+   "start": 43.19,
+   "end": 43.31
+  },
+  {
+   "beat": 7,
+   "text": "struck",
+   "start": 43.39,
+   "end": 43.71
+  },
+  {
+   "beat": 7,
+   "text": "Death",
+   "start": 43.79,
+   "end": 44.03
+  },
+  {
+   "beat": 7,
+   "text": "down.",
+   "start": 44.11,
+   "end": 44.763
+  },
+  {
+   "beat": 7,
+   "text": "The",
+   "start": 44.83,
+   "end": 44.99
+  },
+  {
+   "beat": 7,
+   "text": "boy",
+   "start": 45.11,
+   "end": 45.23
+  },
+  {
+   "beat": 7,
+   "text": "would",
+   "start": 45.31,
+   "end": 45.47
+  },
+  {
+   "beat": 7,
+   "text": "stay",
+   "start": 45.55,
+   "end": 45.79
+  },
+  {
+   "beat": 7,
+   "text": "sixteen",
+   "start": 45.87,
+   "end": 46.43
+  },
+  {
+   "beat": 7,
+   "text": "forever,",
+   "start": 46.51,
+   "end": 47.257
+  },
+  {
+   "beat": 7,
+   "text": "and",
+   "start": 47.283,
+   "end": 47.31
+  },
+  {
+   "beat": 7,
+   "text": "at",
+   "start": 47.39,
+   "end": 47.47
+  },
+  {
+   "beat": 7,
+   "text": "the",
+   "start": 47.51,
+   "end": 47.55
+  },
+  {
+   "beat": 7,
+   "text": "gods'",
+   "start": 47.63,
+   "end": 47.95
+  },
+  {
+   "beat": 7,
+   "text": "plea,",
+   "start": 48.03,
+   "end": 48.63
+  },
+  {
+   "beat": 7,
+   "text": "Yama",
+   "start": 48.67,
+   "end": 48.99
+  },
+  {
+   "beat": 7,
+   "text": "was",
+   "start": 49.07,
+   "end": 49.15
+  },
+  {
+   "beat": 7,
+   "text": "revived.",
+   "start": 49.23,
+   "end": 50.19
+  },
+  {
+   "beat": 8,
+   "text": "That's",
+   "start": 50.27,
+   "end": 50.51
+  },
+  {
+   "beat": 8,
+   "text": "the",
+   "start": 50.59,
+   "end": 50.67
+  },
+  {
+   "beat": 8,
+   "text": "temple's",
+   "start": 50.75,
+   "end": 51.07
+  },
+  {
+   "beat": 8,
+   "text": "story.",
+   "start": 51.15,
+   "end": 51.87
+  },
+  {
+   "beat": 8,
+   "text": "In",
+   "start": 51.91,
+   "end": 51.95
+  },
+  {
+   "beat": 8,
+   "text": "the",
+   "start": 51.99,
+   "end": 52.03
+  },
+  {
+   "beat": 8,
+   "text": "Mahabharata,",
+   "start": 52.11,
+   "end": 53.07
+  },
+  {
+   "beat": 8,
+   "text": "Markandeya",
+   "start": 53.19,
+   "end": 53.71
+  },
+  {
+   "beat": 8,
+   "text": "is",
+   "start": 53.79,
+   "end": 53.95
+  },
+  {
+   "beat": 8,
+   "text": "already",
+   "start": 54.03,
+   "end": 54.43
+  },
+  {
+   "beat": 8,
+   "text": "an",
+   "start": 54.51,
+   "end": 54.59
+  },
+  {
+   "beat": 8,
+   "text": "ancient",
+   "start": 54.67,
+   "end": 55.07
+  },
+  {
+   "beat": 8,
+   "text": "sage,",
+   "start": 55.15,
+   "end": 55.79
+  },
+  {
+   "beat": 8,
+   "text": "thousands",
+   "start": 55.87,
+   "end": 56.27
+  },
+  {
+   "beat": 8,
+   "text": "of",
+   "start": 56.31,
+   "end": 56.35
+  },
+  {
+   "beat": 8,
+   "text": "years",
+   "start": 56.43,
+   "end": 56.67
+  },
+  {
+   "beat": 8,
+   "text": "old.",
+   "start": 56.75,
+   "end": 57.39
+  },
+  {
+   "beat": 9,
+   "text": "He",
+   "start": 57.532,
+   "end": 57.55
+  },
+  {
+   "beat": 9,
+   "text": "told",
+   "start": 57.59,
+   "end": 57.79
+  },
+  {
+   "beat": 9,
+   "text": "Yudhishthira",
+   "start": 57.87,
+   "end": 58.59
+  },
+  {
+   "beat": 9,
+   "text": "how",
+   "start": 58.67,
+   "end": 58.75
+  },
+  {
+   "beat": 9,
+   "text": "he",
+   "start": 58.83,
+   "end": 58.99
+  },
+  {
+   "beat": 9,
+   "text": "watched",
+   "start": 59.07,
+   "end": 59.39
+  },
+  {
+   "beat": 9,
+   "text": "the",
+   "start": 59.47,
+   "end": 59.55
+  },
+  {
+   "beat": 9,
+   "text": "world",
+   "start": 59.71,
+   "end": 59.87
+  },
+  {
+   "beat": 9,
+   "text": "end:",
+   "start": 59.95,
+   "end": 60.75
+  },
+  {
+   "beat": 9,
+   "text": "one",
+   "start": 60.83,
+   "end": 61.15
+  },
+  {
+   "beat": 9,
+   "text": "endless",
+   "start": 61.23,
+   "end": 61.63
+  },
+  {
+   "beat": 9,
+   "text": "ocean,",
+   "start": 61.71,
+   "end": 62.43
+  },
+  {
+   "beat": 9,
+   "text": "and",
+   "start": 62.51,
+   "end": 62.59
+  },
+  {
+   "beat": 9,
+   "text": "he",
+   "start": 62.67,
+   "end": 62.75
+  },
+  {
+   "beat": 9,
+   "text": "alone,",
+   "start": 62.83,
+   "end": 63.51
+  },
+  {
+   "beat": 9,
+   "text": "adrift.",
+   "start": 63.55,
+   "end": 64.51
+  },
+  {
+   "beat": 10,
+   "text": "Then",
+   "start": 64.59,
+   "end": 64.83
+  },
+  {
+   "beat": 10,
+   "text": "he",
+   "start": 64.91,
+   "end": 65.07
+  },
+  {
+   "beat": 10,
+   "text": "saw",
+   "start": 65.11,
+   "end": 65.23
+  },
+  {
+   "beat": 10,
+   "text": "a",
+   "start": 65.31,
+   "end": 65.39
+  },
+  {
+   "beat": 10,
+   "text": "banyan",
+   "start": 65.43,
+   "end": 65.79
+  },
+  {
+   "beat": 10,
+   "text": "tree,",
+   "start": 65.87,
+   "end": 66.39
+  },
+  {
+   "beat": 10,
+   "text": "and",
+   "start": 66.43,
+   "end": 66.59
+  },
+  {
+   "beat": 10,
+   "text": "on",
+   "start": 66.67,
+   "end": 66.75
+  },
+  {
+   "beat": 10,
+   "text": "it,",
+   "start": 66.83,
+   "end": 67.19
+  },
+  {
+   "beat": 10,
+   "text": "a",
+   "start": 67.23,
+   "end": 67.31
+  },
+  {
+   "beat": 10,
+   "text": "child.",
+   "start": 67.39,
+   "end": 68.19
+  },
+  {
+   "beat": 10,
+   "text": "\"You're",
+   "start": 68.27,
+   "end": 68.43
+  },
+  {
+   "beat": 10,
+   "text": "tired,\"",
+   "start": 68.51,
+   "end": 69.283
+  },
+  {
+   "beat": 10,
+   "text": "the",
+   "start": 69.337,
+   "end": 69.39
+  },
+  {
+   "beat": 10,
+   "text": "child",
+   "start": 69.55,
+   "end": 69.71
+  },
+  {
+   "beat": 10,
+   "text": "said.",
+   "start": 69.83,
+   "end": 70.35
+  },
+  {
+   "beat": 10,
+   "text": "\"Rest",
+   "start": 70.39,
+   "end": 70.67
+  },
+  {
+   "beat": 10,
+   "text": "inside",
+   "start": 70.91,
+   "end": 71.15
+  },
+  {
+   "beat": 10,
+   "text": "me.\"",
+   "start": 71.43,
+   "end": 71.721
+  },
+  {
+   "beat": 10,
+   "text": "And",
+   "start": 71.79,
+   "end": 71.95
+  },
+  {
+   "beat": 10,
+   "text": "inside",
+   "start": 72.03,
+   "end": 72.43
+  },
+  {
+   "beat": 10,
+   "text": "the",
+   "start": 72.51,
+   "end": 72.59
+  },
+  {
+   "beat": 10,
+   "text": "child,",
+   "start": 72.79,
+   "end": 73.23
+  },
+  {
+   "beat": 10,
+   "text": "Markandeya",
+   "start": 73.31,
+   "end": 73.95
+  },
+  {
+   "beat": 10,
+   "text": "saw",
+   "start": 74.03,
+   "end": 74.19
+  },
+  {
+   "beat": 10,
+   "text": "the",
+   "start": 74.27,
+   "end": 74.43
+  },
+  {
+   "beat": 10,
+   "text": "whole",
+   "start": 74.51,
+   "end": 74.83
+  },
+  {
+   "beat": 10,
+   "text": "world.",
+   "start": 74.91,
+   "end": 75.67
+  },
+  {
+   "beat": 11,
+   "text": "That",
+   "start": 75.79,
+   "end": 75.95
+  },
+  {
+   "beat": 11,
+   "text": "child,",
+   "start": 76.03,
+   "end": 76.643
+  },
+  {
+   "beat": 11,
+   "text": "he",
+   "start": 76.697,
+   "end": 76.75
+  },
+  {
+   "beat": 11,
+   "text": "said,",
+   "start": 76.83,
+   "end": 77.35
+  },
+  {
+   "beat": 11,
+   "text": "was",
+   "start": 77.39,
+   "end": 77.55
+  },
+  {
+   "beat": 11,
+   "text": "Krishna.",
+   "start": 77.63,
+   "end": 78.358
+  },
+  {
+   "beat": 11,
+   "text": "\"By",
+   "start": 78.43,
+   "end": 78.67
+  },
+  {
+   "beat": 11,
+   "text": "his",
+   "start": 78.79,
+   "end": 78.91
+  },
+  {
+   "beat": 11,
+   "text": "boon,",
+   "start": 78.99,
+   "end": 79.55
+  },
+  {
+   "beat": 11,
+   "text": "I",
+   "start": 79.63,
+   "end": 79.657
+  },
+  {
+   "beat": 11,
+   "text": "have",
+   "start": 79.683,
+   "end": 79.71
+  },
+  {
+   "beat": 11,
+   "text": "a",
+   "start": 79.95,
+   "end": 80.057
+  },
+  {
+   "beat": 11,
+   "text": "long",
+   "start": 80.163,
+   "end": 80.27
+  },
+  {
+   "beat": 11,
+   "text": "life,",
+   "start": 80.59,
+   "end": 80.937
+  },
+  {
+   "beat": 11,
+   "text": "and",
+   "start": 80.963,
+   "end": 80.99
+  },
+  {
+   "beat": 11,
+   "text": "I",
+   "start": 81.23,
+   "end": 81.27
+  },
+  {
+   "beat": 11,
+   "text": "die",
+   "start": 81.31,
+   "end": 81.63
+  },
+  {
+   "beat": 11,
+   "text": "only",
+   "start": 81.71,
+   "end": 82.03
+  },
+  {
+   "beat": 11,
+   "text": "when",
+   "start": 82.15,
+   "end": 82.27
+  },
+  {
+   "beat": 11,
+   "text": "I",
+   "start": 82.51,
+   "end": 82.59
+  },
+  {
+   "beat": 11,
+   "text": "choose.\"",
+   "start": 82.67,
+   "end": 83.43
+  },
+  {
+   "beat": 12,
+   "text": "And",
+   "start": 83.541,
+   "end": 83.55
+  },
+  {
+   "beat": 12,
+   "text": "in",
+   "start": 83.63,
+   "end": 83.67
+  },
+  {
+   "beat": 12,
+   "text": "the",
+   "start": 83.71,
+   "end": 83.79
+  },
+  {
+   "beat": 12,
+   "text": "Bhagavata",
+   "start": 83.83,
+   "end": 84.35
+  },
+  {
+   "beat": 12,
+   "text": "Purana,",
+   "start": 84.39,
+   "end": 85.11
+  },
+  {
+   "beat": 12,
+   "text": "Shiva",
+   "start": 85.15,
+   "end": 85.47
+  },
+  {
+   "beat": 12,
+   "text": "blesses",
+   "start": 85.55,
+   "end": 85.95
+  },
+  {
+   "beat": 12,
+   "text": "him:",
+   "start": 86.19,
+   "end": 86.59
+  },
+  {
+   "beat": 12,
+   "text": "no",
+   "start": 86.67,
+   "end": 86.75
+  },
+  {
+   "beat": 12,
+   "text": "old",
+   "start": 86.83,
+   "end": 86.99
+  },
+  {
+   "beat": 12,
+   "text": "age,",
+   "start": 87.15,
+   "end": 87.71
+  },
+  {
+   "beat": 12,
+   "text": "no",
+   "start": 87.79,
+   "end": 87.95
+  },
+  {
+   "beat": 12,
+   "text": "death,",
+   "start": 88.03,
+   "end": 88.723
+  },
+  {
+   "beat": 12,
+   "text": "until",
+   "start": 88.857,
+   "end": 88.99
+  },
+  {
+   "beat": 12,
+   "text": "this",
+   "start": 89.07,
+   "end": 89.31
+  },
+  {
+   "beat": 12,
+   "text": "age",
+   "start": 89.39,
+   "end": 89.63
+  },
+  {
+   "beat": 12,
+   "text": "ends.",
+   "start": 89.71,
+   "end": 90.51
+  },
+  {
+   "beat": 12,
+   "text": "That's",
+   "start": 90.59,
+   "end": 90.83
+  },
+  {
+   "beat": 12,
+   "text": "why",
+   "start": 90.91,
+   "end": 91.07
+  },
+  {
+   "beat": 12,
+   "text": "he's",
+   "start": 91.11,
+   "end": 91.23
+  },
+  {
+   "beat": 12,
+   "text": "a",
+   "start": 91.31,
+   "end": 91.35
+  },
+  {
+   "beat": 12,
+   "text": "Chiranjeevi.",
+   "start": 91.39,
+   "end": 92.59
+  },
+  {
+   "beat": 13,
+   "text": "Next:",
+   "start": 92.67,
+   "end": 93.39
+  },
+  {
+   "beat": 13,
+   "text": "Kripa.",
+   "start": 93.43,
+   "end": 94.11
+  }
+ ]
+}
