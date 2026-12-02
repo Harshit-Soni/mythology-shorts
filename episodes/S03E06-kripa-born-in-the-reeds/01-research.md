@@ -60,6 +60,7 @@ Unlike Markandeya, **Kripa's story is in the Mahabharata itself**, from birth to
 - **Not in the texts read:** that Kripa will "teach the next Manu" or "guide Kalki" (seen online). `UNSOURCED`: don't use.
 
 ## Decision for the owner: the night raid
+**Decided 2026-12-02 (owner): option A, leave it out.** The script says only that he was one of three left alive on his side. The raid (both halves) and Abhimanyu (row 12) go in the replies, told whole.
 The spine (reeds → pity → teacher → war → survivor → Parikshit's teacher → future sage) works without the raid. But if the script shows the raid at all, it must show both halves.
 - **A: Leave the raid out.** Say only that he was one of three left alive on his side. True, simpler, keeps the story about the foundling-teacher. Ashwatthama's raid belongs to S02E01 anyway.
 - **B: Both halves, briefly.** "He told his nephew killing sleeping men was wrong. Then he stood guard at the gate." Honest and strong, but heavy, and it turns the ending dark.
