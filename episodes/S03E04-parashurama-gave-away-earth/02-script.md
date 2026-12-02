@@ -23,6 +23,7 @@
 **Length:**
 - EN 231 words ≈ 90 s; HI 244 words ≈ 100 s. Both include the sting (EN at 2.6 words/s; HI at S03E03's 2.45).
 - Both are over the series' 75–85 s band, about as long as E03 (95 s). Cutting beat 10 (Drona) brings them to ≈ 82 s / ≈ 90 s.
+- **Owner, 2026-12-02: keep beat 10 (Drona).** The length is accepted, as with E03.
 
 **Source used:**
 - Mahabharata, critical edition: Vana 3.116–117, Shanti 12.49, Adi 1.2 and 1.121.
