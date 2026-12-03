@@ -26,7 +26,7 @@ S01E08 promises "Next season on Shraap: Ashwatthama". So he is **not** an episod
 | E04 | **Parashurama** | The warrior-sage who lives on, doing penance on Mahendra mountain | Mahabharata (Shanti, Udyoga); Puranas | `parashurama`, `mahendra-ashram` | 7 Ready to publish (`episodes/S03E04-parashurama-gave-away-earth/`) |
 | E05 | **Markandeya** | The boy fated to die at sixteen, saved from death by Shiva | Markandeya Purana; Mahabharata (Vana, Markandeya's tales) | sage rigs | 7 Ready to publish (`episodes/S03E05-markandeya-death-could-not-take/`) |
 | E06 | **Kripa** | A survivor of the war; given a place among the future seven sages | Mahabharata (Adi 1.120 to Mahaprasthanika 17.1); Vishnu Purana 3.2.17 | sage / warrior rigs | 7 Ready to publish (`episodes/S03E06-kripa-born-in-the-reeds/`) |
-| E07 | **Vyasa** | The sage who composed the epic and lives on | Mahabharata (Adi 1.54–1.107, Bhishma 6.2, Ashramavasika 15.39–41, Svargarohana 18.5); Vishnu Purana 3.2–3.4 | sage rigs | 5 Voice, finale; ends pointing to Ashwatthama (`episodes/S03E07-vyasa-wrote-himself-in/`) |
+| E07 | **Vyasa** | The sage who composed the epic and lives on | Mahabharata (Adi 1.54–1.107, Bhishma 6.2, Ashramavasika 15.39–41, Svargarohana 18.5); Vishnu Purana 3.2–3.4 | sage rigs | 6 Render, finale; ends pointing to Ashwatthama (`episodes/S03E07-vyasa-wrote-himself-in/`) |
 
 ## Recurring elements
 - **Sting `s00`** (1 s): parchment card, folk-art border, an undying-lamp seal (`chiranjeevi-seal`) stamped in, **CHIRANJEEVI I / चिरंजीवी I** (numbered per episode). Built in S03E01's `svg/build-scenes.py`; copy it from there.

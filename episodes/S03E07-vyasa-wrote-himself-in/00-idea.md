@@ -37,6 +37,6 @@
 - [x] 3 Storyboard
 - [x] 4 Assets
 - [x] 5 Voice (EN 85.3 s, HI 89.1 s)
-- [ ] 6 Render (watched on phone, sound on + off)
+- [ ] 6 Render (watched on phone, sound on + off): rendered EN 85.2 s, HI 89.0 s; phone check pending
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)

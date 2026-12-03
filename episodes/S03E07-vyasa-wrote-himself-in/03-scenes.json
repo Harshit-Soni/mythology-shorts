@@ -44,12 +44,12 @@
     },
     "titleLines": {
       "en": [
-        "He Wrote the War.",
-        "Both Sides Were His."
+        "His Epic.",
+        "His Grandsons."
       ],
       "hi": [
-        "महाभारत लिखी,",
-        "दोनों पक्ष उनके पोते"
+        "उनकी कथा,",
+        "उनके ही पोते"
       ]
     }
   },
@@ -1024,8 +1024,8 @@
         {
           "id": "battle-silhouettes",
           "x": 0.5,
-          "y": 0.66,
-          "scale": 1.4,
+          "y": 0.56,
+          "scale": 2.4,
           "action": "still"
         }
       ],
@@ -1395,8 +1395,8 @@
         {
           "id": "vyasa-silhouette",
           "x": 0.5,
-          "y": 0.56,
-          "scale": 1.3,
+          "y": 0.42,
+          "scale": 1.8,
           "action": "still"
         }
       ],
