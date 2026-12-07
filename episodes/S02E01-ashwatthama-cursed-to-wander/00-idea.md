@@ -32,7 +32,7 @@
 ## Status
 - [ ] 1 Research (verified by me)
 - [ ] 2 Script (read aloud, EN + HI): v1 written
-- [ ] 3 Storyboard
+- [x] 3 Storyboard
 - [ ] 4 Assets
 - [ ] 4b Silent preview (approved by me before any voice credits)
 - [ ] 5 Voice
