@@ -1,6 +1,6 @@
 # Script: S02E01, The Warrior Cursed to Wander
 
-**v1 (2026-12-07).** The Shraap Season 2 opener. **The research rows are not yet verified by the owner.**
+**v1.1 (2026-12-07).** The Shraap Season 2 opener. v1.1 applies the owner's pasted review (checked against the text): beat 8 "caught him" → "tracked him down" (they find him by the Ganga, 10.13.12–14); Hindi beats 3, 7, 9 and 12 tightened (the three ready cuts, and "तो" dropped); Hindi beat 12 "देनी पड़ी" → "उसे देकर" (the text just says he gave it, 10.16.19). **Voice note:** a clear pause between "King Parikshit." and "And Ashwatthama?" (beat 13), so the two threads don't blur. Not changed: "महाभारत … बताता है" (the verb agrees with महाभारत, masculine, not with गिनती; as in "विष्णु पुराण कहता है", S03E07); the sting's "CURSED" (S1's sting is "शाप / CURSED", so it stays for continuity). **The research rows are not yet verified by the owner.**
 
 **Spine (one thread):**
 1. Everyone says he's cursed forever; the epic gives a number.
@@ -17,7 +17,7 @@
 
 **Opening:** the series sting, the S1 border with **शाप · सीज़न 2 / CURSED · SEASON 2** stamped in gold (≈1 s; storyboard to fix the exact text).
 
-**Length:** EN 224 words, HI 229 words (same count as S03E06/E07, which gave 219/222 words = 86/93 s). Expect **EN ≈ 88 s, HI ≈ 95 s**: over the 75–85 s band, flagged. Already tightened once (v0 was 246/272); the ready cuts below take it lower.
+**Length:** EN 225 words, HI 222 words (same count as S03E06/E07, which gave 219/222 words = 86/93 s). Expect **EN ≈ 88 s, HI ≈ 92 s**: over the 75–85 s band, flagged. Already tightened once (v0 was 246/272); the ready cuts below take it lower.
 
 **Sources used:** Mahabharata, critical edition: Drona 7.164–165 (beats 3–4), Sauptika 10.1, 10.5, 10.8, 10.13–10.16 (beats 5–12), Ashvamedhika 14.65–69 (beat 13), Vana 3.11 (beat 14).
 
@@ -38,7 +38,7 @@
 | 5 | On the war's last night, Ashwatthama couldn't sleep for rage. | Source tag; a dark forest camp; two figures asleep, one sitting awake, glaring | 3, 5 |
 | 6 | Above him, an owl swooped down on a tree full of sleeping crows. That gave him his idea. | A banyan at night, crows asleep; an owl's silhouette dives; feathers; close on his eyes | 4 |
 | 7 | He crept into the Pandava camp, and killed their sleeping warriors, and Draupadi's five sons. | Symbolic only: tents at night, a shadow with a sword passing, torches going out one by one; five small lamps blow out | 8 |
-| 8 | Next day, the Pandavas caught him. He turned a blade of grass into a Brahmastra, the deadliest weapon. | By the river: Ashwatthama with a blade of grass that bursts into fire; Krishna, Arjuna, Bhima facing him | 12 |
+| 8 | Next day, the Pandavas tracked him down. He turned a blade of grass into a Brahmastra, the deadliest weapon. | By the river: Ashwatthama with a blade of grass that bursts into fire; Krishna, Arjuna, Bhima facing him | 12 |
 | 9 | Arjuna answered with his own. Two sages stepped between them, and Arjuna took his back. Ashwatthama couldn't. | Two fires meet in the sky; two sages (Vyasa, Narada) stand between, palms raised; Arjuna's fire returns to his bow; Ashwatthama's stays | 13, 14 |
 | 10 | So he turned it on Uttara's unborn son: Arjuna's grandson. | The fire bends away, toward a sleeping young woman in a palace; a soft glow over her (no harm shown). Tag: *Uttara* | 16, 17 |
 | 11 | Krishna said: "The child will be born dead, and then live long. And you will wander this earth three thousand years: alone, smelling of pus and blood, with every disease." | Source tag; Krishna, calm and grave, palm raised; stamp **CURSED**; visions: empty lands, a lone figure | 18 |
@@ -46,7 +46,7 @@
 | 13 | The baby was born dead. Krishna brought him back to life: King Parikshit. And Ashwatthama? Three thousand years. Not forever. | A baby in Krishna's hands; light; a crowned young king (S01E07). Then the lone wanderer, small, on a long road; tag *3000 years* | 18, 19, 23 |
 | 14 (tease) | Next on Shraap: the curse on Duryodhana's thigh. | A sage's raised hand; a prince slapping his thigh; stamp | Vana 3.11.28 |
 
-**Word count:** 224 · **Read-aloud time:** ≈ 88 s with the sting
+**Word count:** 225 · **Read-aloud time:** ≈ 88 s with the sting
 
 **Ready cuts (EN):**
 - Beat 7: *", and killed their sleeping warriors, and Draupadi's five sons"* → *"and killed Draupadi's five sons in their sleep"* (−4).
@@ -58,25 +58,24 @@
 |---|---|---|
 | 1 (hook) | सब कहते हैं, अश्वत्थामा को हमेशा जीने का शाप मिला। पर महाभारत गिनती बताता है: तीन हज़ार साल। | Same as EN; **3000** |
 | 2 | वो द्रोणाचार्य के पुत्र थे। युद्ध में पिता-पुत्र कौरवों की ओर से लड़े। | Tag: *अश्वत्थामा, द्रोण के पुत्र* |
-| 3 | द्रोण को हराने के लिए पांडवों ने कहा: "अश्वत्थामा मारा गया।" मरा था उसी नाम का एक हाथी। | Same as EN |
+| 3 | द्रोण से पांडवों ने कहा: "अश्वत्थामा मारा गया।" मरा था उसी नाम का एक हाथी। | Same as EN |
 | 4 | द्रोण ने सच मान लिया, हथियार रख दिए, और मारे गए। | Same as EN |
 | 5 | युद्ध की आख़िरी रात, ग़ुस्से में अश्वत्थामा सो नहीं पाए। | Same as EN |
 | 6 | पेड़ पर एक उल्लू ने सोते कौओं पर झपट्टा मारा। उन्हें तरकीब मिल गई। | Same as EN |
-| 7 | वो चुपके से पांडवों के शिविर में घुसे, और सोते योद्धाओं और द्रौपदी के पाँचों बेटों को मार डाला। | Same as EN |
-| 8 | अगले दिन पांडवों ने उन्हें पकड़ लिया। उन्होंने घास के एक तिनके को ब्रह्मास्त्र बना दिया। | Same as EN |
-| 9 | अर्जुन ने भी अस्त्र छोड़ा। ऋषि बीच में आए, तो अर्जुन ने अपना लौटा लिया। अश्वत्थामा नहीं लौटा पाए। | Same as EN |
+| 7 | वो चुपके से पांडवों के शिविर में घुसे, और द्रौपदी के पाँचों बेटों को सोते में मार डाला। | Same as EN |
+| 8 | अगले दिन पांडवों ने उन्हें ढूँढ़ निकाला। उन्होंने घास के एक तिनके को ब्रह्मास्त्र बना दिया। | Same as EN |
+| 9 | अर्जुन ने भी अस्त्र छोड़ा। ऋषि बीच में आए, अर्जुन ने अपना लौटा लिया। अश्वत्थामा नहीं लौटा पाए। | Same as EN |
 | 10 | तो उन्होंने उसे उत्तरा के गर्भ पर छोड़ दिया, जहाँ अर्जुन का पोता था। | Tag: *उत्तरा* |
 | 11 | कृष्ण बोले: "बच्चा मरा हुआ जन्मेगा, फिर लंबा जिएगा। और तुम तीन हज़ार साल धरती पर भटकोगे: अकेले, पीप और ख़ून की गंध लिए, हर रोग से घिरे।" | Stamp **शाप** |
-| 12 | और जन्म से माथे पर जो मणि थी, जो हर रोग दूर रखती थी? वो देनी पड़ी, और वो वन में चले गए। | Same as EN |
+| 12 | और जन्म से माथे पर जो मणि थी, जो हर रोग दूर रखती थी? उसे देकर, वो वन में चले गए। | Same as EN |
 | 13 | बच्चा मरा हुआ जन्मा। कृष्ण ने उसे जीवित किया: राजा परीक्षित। और अश्वत्थामा? तीन हज़ार साल। हमेशा नहीं। | Tag: *3000 साल* |
 | 14 (tease) | शाप में आगे: दुर्योधन की जाँघ का शाप। | Same as EN |
 
-**Word count:** 229 · **Read-aloud time:** ≈ 95 s with the sting
+**Word count:** 222 · **Read-aloud time:** ≈ 92 s with the sting
 
-**Ready cuts (HI):**
-- Beat 7: *"और सोते योद्धाओं और द्रौपदी के पाँचों बेटों को मार डाला"* → *"और द्रौपदी के पाँचों बेटों को सोते में मार डाला"* (−3).
-- Beat 3: *"द्रोण को हराने के लिए"* → *"द्रोण से"* (−4).
-- Beat 12: *"वो देनी पड़ी, और वो वन में चले गए"* → *"वो देकर, वो वन में चले गए"* (−3).
+**Ready cuts (HI):** the three v1 cuts are applied (review, 2026-12-07). If still long:
+- Beat 11: drop *"धरती पर"* (−2).
+- Beat 2: *"युद्ध में पिता-पुत्र कौरवों की ओर से लड़े"* → *"पिता-पुत्र कौरवों की ओर से लड़े"* (−2).
 
 ## The hook, and how it's paid off
 | Said in beat 1 | Paid off in |
