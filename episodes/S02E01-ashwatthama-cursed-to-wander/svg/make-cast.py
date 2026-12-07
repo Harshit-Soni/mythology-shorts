@@ -175,7 +175,7 @@ def character_json():
         files = {f[:-4]: f for f in sorted(os.listdir(f'{OUT}/{cid}')) if f.endswith('.svg')}
         d['files'] = files
         d['poses'] = list(dict.fromkeys(d.get('poses', []) + POSES[cid]))
-        d['expressions'] = sorted({f.split('__')[1] for f in files if '__' in f})
+        d['expressions'] = sorted(set(d.get('expressions', [])) | {f.split('__')[1] for f in files if '__' in f})
         if 'S02E01' not in d.get('appearsIn', []):
             d['appearsIn'] = d.get('appearsIn', []) + ['S02E01']
         fb = d.get('facingByPose')
