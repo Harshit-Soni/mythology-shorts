@@ -15,14 +15,17 @@
     "looking-on",
     "reclining",
     "seated-blessing",
-    "rising"
+    "rising",
+    "holding-baby"
   ],
   "appearsIn": [
     "S01E08",
-    "S03E05"
+    "S03E05",
+    "S02E01"
   ],
   "files": {
     "envoy": "envoy.svg",
+    "holding-baby": "holding-baby.svg",
     "looking-on": "looking-on.svg",
     "reclining": "reclining.svg",
     "rising": "rising.svg",
@@ -39,7 +42,11 @@
     "looking-on": "right",
     "reclining": "right",
     "seated-blessing": "right",
-    "rising": "right"
+    "rising": "right",
+    "holding-baby": "right"
   },
-  "notes": "Made in code by episodes/S01E08-gandhari-curses-krishna/svg/make-cast.py. Mirror with flip."
+  "notes": "Made in code by episodes/S01E08-gandhari-curses-krishna/svg/make-cast.py. Mirror with flip. S02E01 poses (holding-baby) by episodes/S02E01-ashwatthama-cursed-to-wander/svg/make-cast.py.",
+  "expressions": [
+    "smile"
+  ]
 }

@@ -33,3 +33,4 @@ Where characters' feet (`y`) go on each background, as a fraction of the 9:16 fr
 | `gopuram` | courtyard from ≈ 0.80; feet ≈ 0.86; the tower centred at x 0.5, up to ≈ 0.12; flagstaff at x 0.8 (S03E05) |
 | `pralaya-ocean` | no ground: one endless sea from ≈ 0.60; figures afloat at ≈ 0.62–0.68 (S03E05) |
 | `reed-marsh` | near bank from ≈ 0.76; feet ≈ 0.86; the reed clump centre-back x 0.30–0.71 (the twins prop lies in front of it at x ≈ 0.4–0.5, y 0.80); the stream 0.64–0.76; `layer-front`: tall reeds at x ≤ 0.13 and ≥ 0.87 and low tufts near 0.84 (S03E06) |
+| `war-camp` | night camp: near tents' base ≈ 0.80; ground from ≈ 0.81; feet ≈ 0.86; a dim fire at x 0.5 behind; the moon at x 0.76, y 0.17 (S02E01) |

@@ -1,0 +1,41 @@
+{
+  "id": "ashwatthama",
+  "divine": false,
+  "name": {
+    "en": "Ashwatthama",
+    "hi": "अश्वत्थामा"
+  },
+  "role": "Drona's son; the warrior Krishna cursed to wander three thousand years; named among the Chiranjeevi and as the next Vyasa",
+  "look": "Concept A: the pandu rig (as Kripa), a dark topknot, a gold cuirass, a maroon (Kaurava) dhoti and gold sash, the jewel he was born with on his brow.",
+  "sourceNotes": "MBh CE 10.11.20, 10.15.29 (born with the jewel; it kept away weapons, disease, hunger), 10.16.8-19 (the curse; he gives up the jewel). No forehead wound in the text.",
+  "poses": [
+    "armoured-standing",
+    "seated-awake",
+    "grass-blade",
+    "giving-jewel",
+    "walking-away"
+  ],
+  "expressions": [
+    "desperate"
+  ],
+  "appearsIn": [
+    "S02E01"
+  ],
+  "files": {
+    "armoured-standing": "armoured-standing.svg",
+    "giving-jewel": "giving-jewel.svg",
+    "grass-blade": "grass-blade.svg",
+    "grass-blade__desperate": "grass-blade__desperate.svg",
+    "seated-awake": "seated-awake.svg",
+    "walking-away": "walking-away.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "armoured-standing": "right",
+    "seated-awake": "right",
+    "grass-blade": "right",
+    "giving-jewel": "right",
+    "walking-away": "right"
+  },
+  "notes": "Made in code by episodes/S02E01-ashwatthama-cursed-to-wander/svg/make-cast.py. Mirror with flip."
+}

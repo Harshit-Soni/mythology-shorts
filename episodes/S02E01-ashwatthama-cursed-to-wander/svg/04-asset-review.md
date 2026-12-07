@@ -1,0 +1,39 @@
+# Asset review: S02E01 (2026-12-07)
+
+All new assets were made in code from the library rigs (reuse before create), then checked on contact sheets and in the stills render.
+
+## Concept check: Ashwatthama
+`svg/concepts/ashwatthama-A|B|C.svg` (`make-concepts.py`): the pandu rig, as his uncle Kripa (S03E06), with a brahmin's topknot, a cuirass and the jewel on his brow.
+
+| Look | | Verdict |
+|---|---|---|
+| A | maroon dhoti (the Kaurava side), gold cuirass | **picked**: it matches the maroon army in `two-armies` and stands apart from his father Drona's slate blue when they share a frame (s02) |
+| B | slate blue (Drona's colour), bronze cuirass | blends into Drona in s02 |
+| C | charcoal and blood red, iron armour, darker skin | reads as a villain; the script keeps him a grieving son first |
+
+**Look to confirm (owner):** Ashwatthama A.
+**Accuracy:** the jewel sits on his brow (*sahaja mani*, born with him, 10.11.20); no forehead wound anywhere (the text has none; he gives the jewel, 10.16.19). After he gives it (giving-jewel, walking-away) the brow is bare.
+
+## New in the library
+| Asset | File(s) | Notes |
+|---|---|---|
+| `ashwatthama` (new) | armoured-standing, seated-awake, grass-blade (+ `__desperate`), giving-jewel, walking-away | concept A |
+| `narada` (new) | palm-raised | the sage rig, white hair, saffron, a veena |
+| `drona` | standing-bow (+ `__shocked`), laying-down-bow | his S01E05 look |
+| `krishna` | holding-baby | his S01E08 look; the newborn Parikshit cradled in front of his arms |
+| `uttara` | resting | her S01E03 look, lying asleep, hands on her chest (head left; scenes flip) |
+| props | `fallen-elephant`, `banyan-crows`, `owl`, `five-lamps` | |
+| background | `war-camp` | night camp; ground line in `assets/backgrounds/GROUND_LINES.md` (feet 0.86) |
+
+## Fixes made during the check
+- **Armour:** the first cuirass was a flat box; reshaped to taper to the waist, with gold bands.
+- **Jewel:** sat on the hairline; moved down onto the brow.
+- **Drona laying down his bow:** the bow lay across his body; now it's lowered toward the ground.
+- **Krishna holding the baby:** the baby was hidden behind his arms; now cradled in front, larger.
+- **Uttara resting:** ran off the right of the canvas; scaled to fit.
+- **The owl** read as a bat (scalloped wings: LEARNINGS, the S01E01 vultures); redrawn with straight-edged wings, finger primaries and a pale facial disc.
+- **Stills framing (`build-scenes.py`):** the sting's "CURSED · SEASON 2" was too small to read → "SEASON 2" (the S01E08 stamp); Ashwatthama's seated close-ups (s05b, s06b) and the jewel close-up (s12) sat under the captions → raised; the five lamps (s07b) were lost in the dark → larger, with a warm glow; Uttara (s10b) was tiny → larger.
+
+## Still to judge in motion (silent preview)
+- s09's two weapon rings (`astra-ring`, `astra-ring-dark`, from S01) read as "two weapons meeting" only with the shake; check it in motion.
+- s07 is very dark by design (the raid); check it on a phone.

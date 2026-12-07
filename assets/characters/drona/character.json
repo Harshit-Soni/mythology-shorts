@@ -10,20 +10,31 @@
   "sourceNotes": "Shanti §II.",
   "poses": [
     "refusing",
-    "asking"
+    "asking",
+    "standing-bow",
+    "laying-down-bow"
   ],
   "appearsIn": [
     "S01E05",
-    "S03E04"
+    "S03E04",
+    "S02E01"
   ],
   "files": {
     "asking": "asking.svg",
-    "refusing": "refusing.svg"
+    "laying-down-bow": "laying-down-bow.svg",
+    "refusing": "refusing.svg",
+    "standing-bow": "standing-bow.svg",
+    "standing-bow__shocked": "standing-bow__shocked.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
     "refusing": "right",
-    "asking": "right"
+    "asking": "right",
+    "standing-bow": "right",
+    "laying-down-bow": "right"
   },
-  "notes": "Made in code by episodes/S01E05-karna-two-curses/svg/make-cast.py. All poses face right; mirror with flip. S03E04 poses (asking) by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py."
+  "notes": "Made in code by episodes/S01E05-karna-two-curses/svg/make-cast.py. All poses face right; mirror with flip. S03E04 poses (asking) by episodes/S03E04-parashurama-gave-away-earth/svg/make-cast.py. S02E01 poses (standing-bow, laying-down-bow) by episodes/S02E01-ashwatthama-cursed-to-wander/svg/make-cast.py.",
+  "expressions": [
+    "shocked"
+  ]
 }

@@ -79,8 +79,8 @@
       },
       "fixedDurationSec": 1.0,
       "onScreenText": {
-        "en": "CURSED · SEASON 2",
-        "hi": "शाप · सीज़न 2",
+        "en": "SEASON 2",
+        "hi": "सीज़न 2",
         "style": "stamp-gold"
       },
       "cues": [],
@@ -587,7 +587,7 @@
           "id": "ashwatthama",
           "pose": "seated-awake",
           "x": 0.42,
-          "y": 1.05,
+          "y": 0.82,
           "scale": 1.9,
           "flip": false,
           "action": "still",
@@ -709,7 +709,7 @@
           "id": "ashwatthama",
           "pose": "seated-awake",
           "x": 0.42,
-          "y": 1.35,
+          "y": 1.02,
           "scale": 2.6,
           "flip": false,
           "action": "still",
@@ -809,6 +809,14 @@
         {
           "type": "stars",
           "n": 10
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.74,
+          "r": 0.3,
+          "color": "#E07A2E",
+          "pulse": true
         }
       ],
       "characters": [],
@@ -816,8 +824,8 @@
         {
           "id": "five-lamps",
           "x": 0.5,
-          "y": 0.74,
-          "scale": 1.3,
+          "y": 0.7,
+          "scale": 1.7,
           "action": "still"
         }
       ],
@@ -1254,9 +1262,9 @@
       "fx": [
         {
           "type": "glow",
-          "x": 0.55,
+          "x": 0.5,
           "y": 0.66,
-          "r": 0.22,
+          "r": 0.26,
           "color": "#FFD98A",
           "pulse": true
         },
@@ -1269,9 +1277,9 @@
         {
           "id": "uttara",
           "pose": "resting",
-          "x": 0.55,
-          "y": 0.9,
-          "scale": 1.0,
+          "x": 0.5,
+          "y": 0.95,
+          "scale": 1.7,
           "flip": true,
           "action": "breathe",
           "expression": "eyes-closed"
@@ -1518,7 +1526,7 @@
           "id": "ashwatthama",
           "pose": "giving-jewel",
           "x": 0.42,
-          "y": 1.25,
+          "y": 1.08,
           "scale": 2.1,
           "flip": false,
           "action": "still",
@@ -1850,30 +1858,30 @@
     "characters": [
       {
         "id": "drona",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "standing-bow": "new",
-          "laying-down-bow": "new"
+          "standing-bow": "library",
+          "laying-down-bow": "library"
         }
       },
       {
         "id": "ashwatthama",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "armoured-standing": "new",
-          "seated-awake": "new",
-          "walking-away": "new",
-          "grass-blade": "new",
-          "giving-jewel": "new"
+          "armoured-standing": "library",
+          "seated-awake": "library",
+          "walking-away": "library",
+          "grass-blade": "library",
+          "giving-jewel": "library"
         }
       },
       {
         "id": "krishna",
-        "status": "new",
+        "status": "library",
         "poses": {
           "standing": "library",
           "envoy": "library",
-          "holding-baby": "new"
+          "holding-baby": "library"
         }
       },
       {
@@ -1892,16 +1900,16 @@
       },
       {
         "id": "narada",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "palm-raised": "new"
+          "palm-raised": "library"
         }
       },
       {
         "id": "uttara",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "resting": "new"
+          "resting": "library"
         }
       },
       {
@@ -1938,7 +1946,7 @@
       },
       {
         "id": "war-camp",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "yamuna-bank",
@@ -1972,7 +1980,7 @@
       },
       {
         "id": "fallen-elephant",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "three-survivors",
@@ -1980,11 +1988,11 @@
       },
       {
         "id": "banyan-crows",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "owl",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "torch",
@@ -1992,7 +2000,7 @@
       },
       {
         "id": "five-lamps",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "astra-ring",

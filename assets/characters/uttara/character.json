@@ -10,23 +10,24 @@
   "sourceNotes": "Virata §11, §37, §72.",
   "poses": [
     "dancing",
-    "pleading"
+    "pleading",
+    "resting"
   ],
-  "expressions": [
-    "joyful",
-    "pleading"
-  ],
+  "expressions": [],
   "appearsIn": [
-    "S01E03"
+    "S01E03",
+    "S02E01"
   ],
   "files": {
     "dancing": "dancing.svg",
-    "pleading": "pleading.svg"
+    "pleading": "pleading.svg",
+    "resting": "resting.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
     "dancing": "right",
-    "pleading": "right"
+    "pleading": "right",
+    "resting": "left (lying, head at the left)"
   },
-  "notes": "Made in code by episodes/S01E03-urvashi-curses-arjuna/svg/make-cast.py from the pandu rig (the women via S01E02 make-concepts.py). All poses face right; mirror with flip."
+  "notes": "Made in code by episodes/S01E03-urvashi-curses-arjuna/svg/make-cast.py from the pandu rig (the women via S01E02 make-concepts.py). All poses face right; mirror with flip. S02E01 poses (resting) by episodes/S02E01-ashwatthama-cursed-to-wander/svg/make-cast.py."
 }

@@ -1,0 +1,26 @@
+{
+  "id": "narada",
+  "divine": false,
+  "name": {
+    "en": "Narada",
+    "hi": "नारद"
+  },
+  "role": "The wandering sage; with Vyasa, he stands between the two Brahmastras",
+  "look": "The sage rig, white hair, saffron cloth, a veena.",
+  "sourceNotes": "MBh CE 10.14.11-12.",
+  "poses": [
+    "palm-raised"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E01"
+  ],
+  "files": {
+    "palm-raised": "palm-raised.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "palm-raised": "right"
+  },
+  "notes": "Made in code by episodes/S02E01-ashwatthama-cursed-to-wander/svg/make-cast.py. Mirror with flip."
+}
