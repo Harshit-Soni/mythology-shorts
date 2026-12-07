@@ -1101,9 +1101,9 @@
         {
           "id": "vyasa",
           "pose": "appearing",
-          "x": 0.36,
+          "x": 0.27,
           "y": 0.84,
-          "scale": 0.95,
+          "scale": 0.9,
           "flip": false,
           "action": "step-forward",
           "expression": "calm"
@@ -1111,9 +1111,9 @@
         {
           "id": "narada",
           "pose": "palm-raised",
-          "x": 0.64,
+          "x": 0.73,
           "y": 0.84,
-          "scale": 0.95,
+          "scale": 0.9,
           "flip": true,
           "action": "step-forward",
           "expression": "calm"

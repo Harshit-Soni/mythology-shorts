@@ -34,6 +34,9 @@ All new assets were made in code from the library rigs (reuse before create), th
 - **The owl** read as a bat (scalloped wings: LEARNINGS, the S01E01 vultures); redrawn with straight-edged wings, finger primaries and a pale facial disc.
 - **Stills framing (`build-scenes.py`):** the sting's "CURSED · SEASON 2" was too small to read → "SEASON 2" (the S01E08 stamp); Ashwatthama's seated close-ups (s05b, s06b) and the jewel close-up (s12) sat under the captions → raised; the five lamps (s07b) were lost in the dark → larger, with a warm glow; Uttara (s10b) was tiny → larger.
 
-## Still to judge in motion (silent preview)
+## Silent preview (Stage 4b, 2026-12-07)
+Rendered `render/S02E01-en-preview.mp4` and `-hi-preview.mp4` (estimated timing, captions on, debug labels). Motion sheets checked in both languages; one fix: s09b's Vyasa and Narada overlapped → spread to x 0.27 / 0.73.
+
+## Still to judge in motion
 - s09's two weapon rings (`astra-ring`, `astra-ring-dark`, from S01) read as "two weapons meeting" only with the shake; check it in motion.
 - s07 is very dark by design (the raid); check it on a phone.

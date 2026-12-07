@@ -34,7 +34,7 @@
 - [ ] 2 Script (read aloud, EN + HI): v1 written
 - [x] 3 Storyboard
 - [x] 4 Assets
-- [ ] 4b Silent preview (approved by me before any voice credits)
+- [ ] 4b Silent preview (approved by me before any voice credits): rendered 2026-12-07 (EN ≈ 99 s, HI ≈ 86 s estimated); waiting for approval
 - [ ] 5 Voice
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
