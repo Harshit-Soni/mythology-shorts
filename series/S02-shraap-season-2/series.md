@@ -1,7 +1,7 @@
 # Series 2: Shraap, Season 2
 **Hindi title:** शाप: सीज़न 2 *(working title)*
 
-**Status (2026-11-26):** planned. Nothing researched yet. Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
+**Status (2026-12-07):** S02E01 started: 0 Idea (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
 
 ## The promise S1 made
 S01E08's last line, in both languages, on a **SEASON 2** stamp over Ashwatthama's silhouette:
