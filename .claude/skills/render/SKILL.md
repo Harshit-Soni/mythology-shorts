@@ -6,7 +6,7 @@ argument-hint: <episode-id> [en|hi] [final]
 
 Render $ARGUMENTS. Read `PIPELINE.md` → Stage 6 and `studio/SCENE_SPEC.md`. Node is Homebrew's (`export PATH=/opt/homebrew/bin:$PATH`); run from `studio/` (first time: `npm install`).
 
-1. **Preview:** `npm run render -- <ID> <lang>` (debug labels on: scene id, duration, missing assets). Without audio, timing is estimated; with `audio/<lang>.timestamps.json` it follows the voice.
+1. **Preview:** `npm run render -- <ID> <lang>` (debug labels on: scene id, duration, missing assets). Without audio, timing is estimated; with `audio/<lang>.timestamps.json` it follows the voice. The first, voiceless preview is the **silent preview** (PIPELINE.md → Stage 4b): the user approves it before any voice is generated.
 2. **Review frames:** extract a frame per scene (mid-scene, plus right after each cue) with `npx remotion ffmpeg -ss <t> -i <video> -frames:v 1` and put them on one contact sheet. Compute times from the timeline (`node --input-type=module -e` importing `src/generated/data.ts` and `src/lib/timing.ts`). Check:
    - every character stands on its background's ground line (`assets/backgrounds/GROUND_LINES.md`), nobody floats or overlaps badly
    - faces point at who they interact with; mirrored characters move the way they face

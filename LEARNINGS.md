@@ -49,6 +49,7 @@ Lessons from making and publishing episodes. One line per lesson, with the episo
 - Insert shots share their parent's beat: they must have empty narration, or real-audio timing duplicates words and desyncs everything after. (S01E01, fixed in the studio)
 
 ## Voice
+- **Silent preview before any voice credits** (owner, 2026-12-07): render the voiceless preview in both languages (estimated timing, captions on) and get the user's OK before generating voice; every take costs ~1,300–1,500 ElevenLabs credits, and a picture or script change after voicing means paying again. PIPELINE.md → Stage 4b. *(from Lucid Explains)*
 - ElevenLabs free tier: the shared queue is often busy. Generate one take at a time and retry later; failed takes aren't charged. (S01E01)
 - Pause-based alignment (`voice:import ... auto`) worked well for beats separated by paragraph breaks: all pauses were accounted for in EN and HI. (S01E01)
 - Scribe inside our ElevenLabs flow echoes the prompt (even the [tags]), so "n/n words matched" only proves alignment, not that the words were said. Check English offline: `HF_HUB_OFFLINE=1 uv run --offline --no-project --with faster-whisper` with the cached `small.en` model; Hindi needs a human listen. (S01E05)

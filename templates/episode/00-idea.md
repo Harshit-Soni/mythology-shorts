@@ -10,6 +10,7 @@
 - [ ] 2 Script (read aloud, EN + HI)
 - [ ] 3 Storyboard
 - [ ] 4 Assets
+- [ ] 4b Silent preview (approved by me before any voice credits)
 - [ ] 5 Voice
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)

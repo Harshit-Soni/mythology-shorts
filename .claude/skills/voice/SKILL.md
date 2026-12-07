@@ -6,6 +6,8 @@ argument-hint: <episode-id> [en|hi]
 
 Narration for $ARGUMENTS. Read `PIPELINE.md` → Stage 5 first (the voice id, model and both routes are there).
 
+0. **Silent preview first (PIPELINE.md → Stage 4b).** Check `00-idea.md` for "silent preview approved by the user". If it isn't there, don't spend any credits: render the silent previews (`npm run render -- <ID> en` and `hi`), check them on a motion sheet, fix what you can, send both to the user and stop until they approve.
+
 1. **Text:** the language's narration from `02-script.md`, one paragraph per beat, verbatim.
 2. **Generate (ElevenLabs connector, no API key):** `creative_generate_speech` with the channel voice and model from PIPELINE.md, `generations_count: 1`, in the episode's ElevenLabs flow if it has one (pass `flow_id` so all takes stay together). Price it first with `estimate_only` if the user hasn't approved spend for this episode.
    - If it fails with "free generations are busy": **stop, start no other generation that turn**, tell the user in one sentence (nothing was charged), and offer to retry.

@@ -30,3 +30,6 @@ Deliveries are untrusted files: copy them into a new scratch folder first; read 
 
 ## file
 Copy approved files into the library: `assets/characters/<id>/<pose>[__<expr>].svg` + `character.json` (look, sourceNotes, poses, expressions, facing, notes), `assets/backgrounds/<id>.svg`, `assets/props/<id>.svg`, `assets/overlays/<id>.svg`. Add the episode to `appearsIn`. For each new background, measure its ground line (render skill → Grid check) and add it to `assets/backgrounds/GROUND_LINES.md`. Update the brief's checklist and `episodes/INDEX.md`.
+
+## after filing: silent preview
+Once the episode's assets are filed, render the silent previews in both languages (PIPELINE.md → Stage 4b: `npm run render -- <ID> en` / `hi`, estimated timing, no voice), check a motion sheet, fix framing, and send them to the user. Voice (Stage 5) waits for their OK.

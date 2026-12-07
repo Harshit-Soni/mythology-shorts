@@ -3,8 +3,8 @@
 Every new idea goes through the same 8 stages. Each stage writes a file into the episode folder, so you can always see where an episode stands and redo any stage without redoing everything.
 
 ```
-0 Idea → 1 Research → 2 Script → 3 Storyboard → 4 Assets → 5 Voice → 6 Render → 7 Publish → 8 Review
-          [GATE]       [GATE]                                         [GATE]
+0 Idea → 1 Research → 2 Script → 3 Storyboard → 4 Assets → 4b Silent preview → 5 Voice → 6 Render → 7 Publish → 8 Review
+          [GATE]       [GATE]                               [GATE]                           [GATE]
 ```
 
 **GATE** = you personally check it before moving on. Don't skip these. They are what keeps the channel accurate and makes it yours rather than mass-produced.
@@ -52,6 +52,20 @@ How it runs (worked out on S01E01):
 **Two versions per episode, two folders.** Every episode folder has a shared root (idea, research, script, `03-scenes.json` beats, `audio/`, publish, review) plus one folder per visual version: `svg/` for the cut-out version and `illustrated/` for the painted-stills version. Each version only writes into its own folder and its own asset library (`assets/characters|backgrounds|props|overlays` vs `assets/illustrated/`), so the two never collide. The template creates both folders (see `templates/episode/README.md`). S01E01 predates this and keeps its SVG files at the root.
 
 **Illustrated version (painted stills):** everything for it lives in the episode's `illustrated/` folder (shot list `illustrated/03-shots.json`; prompts, reference tries, raw deliveries and cleaned shots in `illustrated/images/`); the style is `styles/ink-wash-graphic-novel.md`. Images come from Nano Banana (2.1) by one of two routes: **Claude through the Higgsfield connector** (S01E01), or **the user in the Gemini app by hand** from prompt sheets Claude writes in `illustrated/images/prompts/` (X001). Confirm the route and any credit cost with the user first, and review every image before moving on. Order: character sheets → location plates → one test shot → the rest. Gemini-app images arrive at 1116×2000 with a ✦ watermark near the bottom-right corner: keep the original in `images/raw/` and crop it out for `images/shots/` (full-bleed: `crop=1052:1870:32:0`; images with a painted paper border: `crop=976:1735:70:70`). Approved sheets and plates go into `assets/illustrated/` (see its `README.md`) and are reused by later episodes.
+
+## Stage 4b: Silent preview (before any voice credits) *(owner, 2026-12-07)*
+**Why:** voice costs ElevenLabs credits (about 1,300–1,500 per take). Check the picture first, so a story or framing change never means paying for a second take. (The same rule as Lucid Explains: "show a silent preview before paying for voice".)
+
+**Run** (from `studio/`, after the assets are filed):
+```
+npm run render -- <ID> en       → render/<ID>-en-preview.mp4   (no voice: estimated timing, captions on, debug labels)
+npm run render -- <ID> hi       → render/<ID>-hi-preview.mp4
+```
+With no `audio/<lang>.timestamps.json`, word timing is estimated from the text, so shot lengths are close to, not exactly, the voiced ones. Music and sound effects play; there is no narration.
+
+**Claude first:** make a motion sheet (4 frames per shot, both languages) and fix what it shows (framing, sizes, captions over faces, facing, cue placement) before sending the previews.
+
+**GATE:** the user watches both previews (captions on, no sound needed) and says OK, or asks for changes. **No voice is generated until the user has approved the silent preview** for that episode. Record it in `00-idea.md` ("silent preview approved by the user <date>"). A script change after approval means a new preview.
 
 ## Stage 5: Voice ✅ *(built 2026-11-07)*
 **Run:** `/voice <episode-id> [en|hi]`
