@@ -49,3 +49,6 @@ v2 was "still confusing". v3 opens on Krishna and the curse, then answers why: 9
 
 ## Script v3.1 (2026-12-09)
 The owner asked how the jewel helped the baby: it did not, but v3 showed them side by side. Beat 7 now says the jewel was the price of his life and his only protection from disease, then "And the baby? Krishna saved him himself." New insert s07n: him alone, bare brow, on "Now nothing could protect him" (it also breaks up a 12 s close-up).
+
+## Final render (2026-12-09)
+`render/S02E01-en.mp4` 72.3 s and `-hi.mp4` 78.5 s (timed from the voice), thumbnails `S02E01-thumb-en|hi.png` (s07, "Cursed for 3000 Years." / "3000 साल का शाप"). Sync: 182/182 and 188/188 words, 0 off-sync; video and audio lengths match; mix peaks −1.0 dB (EN) and −0.6 dB (HI). Motion sheets checked in both languages.

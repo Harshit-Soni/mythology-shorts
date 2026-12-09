@@ -36,6 +36,6 @@
 - [x] 4 Assets
 - [x] 4b Silent preview (approved by me before any voice credits): v1.1 preview rejected 2026-12-09 ("super confusing story"; "Season 2" sting); v2 also "still confusing"; v3 preview rendered 2026-12-09, silent preview approved by the user 2026-12-09 (v3.1)
 - [x] 5 Voice: 2026-12-09, EN 70.2 s, HI 76.4 s (Hindi needs a listen)
-- [ ] 6 Render (watched on phone, sound on + off)
+- [ ] 6 Render (watched on phone, sound on + off): rendered 2026-12-09, EN 72.3 s, HI 78.5 s; 0 off-sync; waiting for your phone check
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)
