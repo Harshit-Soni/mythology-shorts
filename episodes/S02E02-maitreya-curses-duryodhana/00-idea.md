@@ -14,5 +14,5 @@
 - [x] 4b Silent preview (approved by me before any voice credits): rendered 2026-12-09 (EN ≈ 88 s, HI ≈ 79 s estimated); silent preview approved by the user 2026-12-09
 - [x] 5 Voice: 2026-12-09, EN 78.0 s, HI 82.6 s (Hindi needs a listen)
 - [ ] 6 Render (watched on phone, sound on + off): rendered 2026-12-09, EN 80.1 s, HI 84.7 s; 0 off-sync; waiting for your phone check
-- [ ] 7 Published (links in INDEX.md)
+- [ ] 7 Published (links in INDEX.md): kit written 2026-12-09; suggested HI Wed 13 Jan / EN Thu 14 Jan
 - [ ] 8 Reviewed (7 days after upload)

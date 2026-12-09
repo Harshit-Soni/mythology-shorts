@@ -1,7 +1,7 @@
 # Series 2: Shraap, Season 2
 **Hindi title:** शाप: सीज़न 2 *(working title)*
 
-**Status (2026-12-09):** S02E01 at 7 Ready to publish (v3.1: curse first, then why; EN 72 s, HI 78 s; suggested HI Sat 9 Jan / EN Sun 10 Jan); ends teasing Maitreya → Duryodhana as S02E02, to confirm (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
+**Status (2026-12-09):** S02E01 (Ashwatthama) and S02E02 (Maitreya → Duryodhana's thigh) at 7 Ready to publish (suggested HI Sat 9 / EN Sun 10 Jan, and HI Wed 13 / EN Thu 14 Jan). S02E02 ends teasing the Vasus (Ganga drowns seven sons) as S02E03, to confirm. (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
 
 ## The promise S1 made
 S01E08's last line, in both languages, on a **SEASON 2** stamp over Ashwatthama's silhouette:
