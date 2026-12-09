@@ -1,85 +1,1455 @@
 {
   "id": "S02E02",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Prince Who Slapped His Thigh",
+    "hi": "जाँघ पर पड़ा शाप"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Mahabharata (Vana, Shalya Parva)",
+    "hi": "महाभारत (वन, शल्य पर्व)"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
     "scene": "s01",
-    "at": 0.5,
+    "at": 0.4,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Shraap · Season 2 · Episode 2",
+      "hi": "शाप · सीज़न 2 · भाग 2"
     },
     "title": {
       "en": "The Prince Who Slapped His Thigh",
-      "hi": "{{TITLE_HI}}"
+      "hi": "जाँघ पर पड़ा शाप"
+    },
+    "titleLines": {
+      "en": [
+        "One Mockery,",
+        "One Curse."
+      ],
+      "hi": [
+        "एक मज़ाक़,",
+        "एक शाप"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.49,
+          "y": 0.43,
+          "scale": 1.25,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CURSED II",
+        "hi": "शाप II",
+        "style": "stamp-gold",
+        "sub": {
+          "en": "SEASON 2",
+          "hi": "सीज़न 2"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.7
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.9
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Shraap series sting: CURSED II / शाप II, SEASON 2 / सीज़न 2 under it."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
+      "background": "king-court",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
       "characters": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
+          "id": "duryodhana",
+          "pose": "slapping-thigh",
           "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
+          "y": 1.1,
+          "scale": 2.0,
           "flip": false,
-          "action": "idle"
+          "action": "still",
+          "expression": "smirk"
         }
       ],
       "props": [],
       "camera": {
-        "move": "slow-zoom-in",
+        "move": "push-in-fast",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "He slapped his thigh to mock a sage. Years later, that's exactly where the mace struck.",
+        "hi": "एक ऋषि का मज़ाक़ उड़ाने के लिए उन्होंने अपनी जाँघ ठोकी। बरसों बाद, गदा ठीक वहीं पड़ी।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Years",
+            "hi": "बरसों"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "music": 0.9,
+      "transition": "cut",
+      "notes": "Hook: close on the prince, smiling, his hand slapping his thigh (Vana 3.11.28)."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 18
+        },
+        {
+          "type": "embers",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "bhima",
+          "pose": "swinging-low",
+          "x": 0.5,
+          "y": 0.84,
+          "scale": 1.2,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.6
+        ]
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.8
+        }
+      ],
+      "transition": "cut",
+      "notes": "Hard cut: a mace swinging low across the frame (Bhima, from behind/side; no injury). 9.57.43-44."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "king-court",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "refusing",
+          "x": 0.5,
+          "y": 0.88,
+          "scale": 1.05,
+          "flip": false,
+          "action": "still",
+          "expression": "proud"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "His name was Duryodhana. He had taken everything from his cousins, the Pandavas, in a crooked game of dice, and sent them to the forest.",
+        "hi": "ये थे दुर्योधन। जुए के छल से उन्होंने अपने चचेरे भाइयों, पांडवों का सब कुछ छीनकर, उन्हें वन भेज दिया था।"
+      },
+      "onScreenText": {
+        "en": "Duryodhana",
+        "hi": "दुर्योधन",
+        "style": "name-tag",
+        "sub": {
+          "en": "a Kuru prince",
+          "hi": "कुरु राजकुमार"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "crooked",
+            "hi": "छल"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        },
+        {
+          "onWord": {
+            "en": "sent",
+            "hi": "वन"
+          },
+          "do": "hard-cut-to",
+          "target": "s02c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Duryodhana in the Kuru court, proud."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "parchment-card",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "dice-board",
+          "x": 0.5,
+          "y": 0.52,
+          "scale": 1.4,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "coins-spill",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "The dice board: the crooked game (Sabha). No Draupadi scene."
+    },
+    {
+      "id": "s02c",
+      "beat": 2,
+      "type": "character",
+      "background": "forest-hunt",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "young-pandavas-group",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.0,
+          "action": "walk-left"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "the Pandavas",
+        "hi": "पांडव",
+        "style": "name-tag",
+        "sub": {
+          "en": "his cousins",
+          "hi": "उनके चचेरे भाई"
+        }
+      },
+      "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "Five brothers walking into the forest (exile). young-pandavas-group reads as boys at this size: replace with grown men at the assets stage."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "king-court",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        },
+        {
+          "type": "glow",
+          "x": 0.3,
+          "y": 0.55,
+          "r": 0.22,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "maitreya",
+          "pose": "palm-open",
+          "x": 0.3,
+          "y": 0.88,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        },
+        {
+          "id": "duryodhana",
+          "pose": "refusing",
+          "x": 0.74,
+          "y": 0.88,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "proud"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Then the sage Maitreya came to his palace, and begged him gently: \"Make peace with them. Don't walk into death.\"",
+        "hi": "तब ऋषि मैत्रेय महल आए, और प्यार से समझाया: \"पांडवों से संधि कर लो। मौत के मुँह में मत जाओ।\""
+      },
+      "onScreenText": {
+        "en": "Maitreya",
+        "hi": "मैत्रेय",
+        "style": "name-tag",
+        "sub": {
+          "en": "Mahabharata, Vana Parva 3.11",
+          "hi": "महाभारत, वन पर्व 3.11"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The sage, gentle, palm open, speaking to the prince (3.11.18-27). Duryodhana faces him (flipped)."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "king-court",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "slapping-thigh",
+          "x": 0.5,
+          "y": 1.1,
+          "scale": 2.0,
+          "flip": false,
+          "action": "still",
+          "expression": "smirk"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "narration": {
+        "en": "Duryodhana didn't answer. He smiled, slapped his thigh, and scratched the floor with his foot.",
+        "hi": "दुर्योधन कुछ नहीं बोले। मुस्कुराए, जाँघ पर हाथ मारा, और पैर से ज़मीन कुरेदने लगे।"
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "onWord": {
+            "en": "slapped",
+            "hi": "हाथ"
+          },
+          "volume": 0.6,
+          "offset": 0
+        }
+      ],
+      "transition": "cut",
+      "notes": "Close: the smile; the slap on the thigh (3.11.28-29)."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "king-court",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 8
+        },
+        {
+          "type": "glow",
+          "x": 0.42,
+          "y": 0.5,
+          "r": 0.25,
+          "color": "#C8442E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "maitreya",
+          "pose": "cursing",
+          "x": 0.42,
+          "y": 0.98,
+          "scale": 1.5,
+          "flip": false,
+          "action": "still",
+          "expression": "angry",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "push-in-fast",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.42,
+          0.42
+        ]
+      },
+      "narration": {
+        "en": "So Maitreya cursed him: \"There will be a great war. And in it, Bhima will break that thigh with his mace.\"",
+        "hi": "तो मैत्रेय ने शाप दिया: \"एक महायुद्ध होगा। और उसमें भीम अपनी गदा से तुम्हारी यही जाँघ तोड़ेगा।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Bhima",
+            "hi": "भीम"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        }
+      ],
+      "sfx": [],
+      "music": 1.0,
+      "transition": "cut",
+      "notes": "The sage, eyes red, hand raised: the curse (3.11.30-34)."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 12
+        },
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "bhima",
+          "pose": "with-mace",
+          "x": 0.5,
+          "y": 0.84,
+          "scale": 1.15,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.5,
+          "y": 0.24,
+          "scale": 0.7,
+          "action": "stamp-in"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "CURSED",
+        "hi": "शाप",
+        "style": "stamp-gold"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "thigh",
+            "hi": "जाँघ"
+          },
+          "do": "stamp-next",
+          "target": "shaap-stamp"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "onWord": {
+            "en": "thigh",
+            "hi": "जाँघ"
+          },
+          "volume": 0.9,
+          "offset": 0
+        }
+      ],
+      "transition": "cut",
+      "notes": "A glimpse of Bhima with his mace; CURSED stamps on \"thigh\"."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "king-court",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "dhritarashtra",
+          "pose": "begging",
+          "x": 0.3,
+          "y": 0.88,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "worried"
+        },
+        {
+          "id": "maitreya",
+          "pose": "palm-open",
+          "x": 0.72,
+          "y": 0.88,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "His father begged for mercy. The sage said: \"If your son makes peace, the curse won't come true.\"",
+        "hi": "पिता ने हाथ जोड़कर दया माँगी। ऋषि बोले: \"अगर आपका बेटा संधि कर ले, तो शाप सच नहीं होगा।\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "sage",
+            "hi": "ऋषि"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "His father, the blind king, hands joined, begs (3.11.35)."
+    },
+    {
+      "id": "s06b",
+      "beat": 6,
+      "type": "character",
+      "background": "king-court",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "maitreya",
+          "pose": "palm-open",
+          "x": 0.5,
+          "y": 1.05,
+          "scale": 1.8,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Close: the sage, calm: \"If your son makes peace…\" (3.11.36)."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "red-sky-plain",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "embers",
+          "n": 16
+        },
+        {
+          "type": "dust",
+          "n": 12
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "two-armies",
+          "x": 0.5,
+          "y": 0.64,
+          "scale": 1.5,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.3,
+          0.6
+        ]
+      },
+      "narration": {
+        "en": "Duryodhana never made peace. The war came, and his whole army fell.",
+        "hi": "पर दुर्योधन ने संधि नहीं की। युद्ध हुआ, और उनकी पूरी सेना ख़त्म हो गई।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "fell",
+            "hi": "ख़त्म"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "battle-distant",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 1.0,
+      "transition": "cut",
+      "notes": "The two armies; banners."
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "war-remains",
+          "x": 0.5,
+          "y": 0.8,
+          "scale": 1.3,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "An empty field at dusk: his army gone."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "with-mace",
+          "x": 0.3,
+          "y": 0.82,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "expression": "angry"
+        },
+        {
+          "id": "bhima",
+          "pose": "with-mace",
+          "x": 0.72,
+          "y": 0.82,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "On the last day, he faced Bhima alone. For thirteen years, he had trained on an iron statue of Bhima.",
+        "hi": "आख़िरी दिन, वो अकेले भीम के सामने थे। तेरह साल उन्होंने भीम की लोहे की मूर्ति पर अभ्यास किया था।"
+      },
+      "onScreenText": {
+        "en": "Mahabharata",
+        "hi": "महाभारत",
+        "style": "name-tag",
+        "sub": {
+          "en": "Shalya Parva",
+          "hi": "शल्य पर्व"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "thirteen",
+            "hi": "तेरह"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "The last day: Duryodhana and Bhima face each other, maces raised (9.32-9.57)."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "with-mace",
+          "x": 0.32,
+          "y": 0.9,
+          "scale": 0.95,
+          "flip": false,
+          "action": "step-forward",
+          "expression": "angry"
+        }
+      ],
+      "props": [
+        {
+          "id": "iron-man",
+          "x": 0.66,
+          "y": 0.9,
+          "scale": 1.0,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Flashback: years of practice on an iron figure of Bhima (9.32.4)."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        },
+        {
+          "type": "embers",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "with-mace",
+          "x": 0.32,
+          "y": 0.82,
+          "scale": 0.95,
+          "flip": false,
+          "action": "step-forward",
+          "expression": "angry"
+        },
+        {
+          "id": "bhima",
+          "pose": "with-mace",
+          "x": 0.7,
+          "y": 0.82,
+          "scale": 0.95,
+          "flip": true,
+          "action": "step-forward"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "He was the better fighter. But as he leapt, Bhima swung low, at his thighs, and broke them.",
+        "hi": "वो भीम से ज़्यादा कुशल थे। पर जैसे ही वो उछले, भीम ने उनकी जाँघों पर गदा मारी, और दोनों तोड़ दीं।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "leapt",
+            "hi": "उछले"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        },
+        {
+          "onWord": {
+            "en": "broke",
+            "hi": "तोड़"
+          },
+          "do": "hard-cut-to",
+          "target": "s09c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "scale-clank-boom",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "music": 1.2,
+      "transition": "cut",
+      "notes": "The duel: maces clash, sparks (9.57.19-38)."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 16
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "leaping",
+          "x": 0.38,
+          "y": 0.7,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "angry"
+        },
+        {
+          "id": "bhima",
+          "pose": "swinging-low",
+          "x": 0.7,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "shake-then-zoom",
+        "from": 1.0,
+        "to": 1.06
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "arrow-whoosh-magic",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "He leaps; Bhima swings low at his thighs (9.57.41-43). No impact shown."
+    },
+    {
+      "id": "s09c",
+      "beat": 9,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 22
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "fallen",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still",
+          "expression": "pain"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.06,
+        "to": 1.0
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "at": 0,
+          "volume": 0.9
+        }
+      ],
+      "transition": "cut",
+      "notes": "He has fallen; dust, the earth shaking (9.57.45-46). No injury shown."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        },
+        {
+          "type": "glow",
+          "x": 0.6,
+          "y": 0.5,
+          "r": 0.3,
+          "color": "#9CC8FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "krishna",
+          "pose": "envoy",
+          "x": 0.6,
+          "y": 0.84,
+          "scale": 1.15,
+          "flip": true,
+          "action": "still",
+          "expression": "calm",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "It was against the rules. But Krishna said: \"A sage cursed that thigh, long ago.\"",
+        "hi": "ये नियम के ख़िलाफ़ था। पर कृष्ण बोले: \"उस जाँघ को तो बरसों पहले एक ऋषि शाप दे चुके थे।\""
+      },
+      "onScreenText": {
+        "en": "Krishna",
+        "hi": "कृष्ण",
+        "style": "name-tag"
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Krishna, calm: \"A sage cursed that thigh, long ago\" (9.59.14-15)."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "duryodhana",
+          "pose": "fallen",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 0.8,
+          "flip": false,
+          "action": "still",
+          "expression": "pain"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "One word could have saved him: peace.",
+        "hi": "एक शब्द उन्हें बचा सकता था: संधि।"
+      },
+      "onScreenText": {
+        "en": "peace",
+        "hi": "संधि",
+        "style": "plate"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "peace",
+            "hi": "संधि"
+          },
+          "do": "title-in"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "The fallen prince, small, at night; the word \"peace\" appears on \"peace\"."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.6,
+          "r": 0.3,
+          "color": "#B8F0FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Next on Shraap: why the river goddess drowned seven of her own sons.",
+        "hi": "शाप में आगे: गंगा ने अपने ही सात बेटों को क्यों डुबोया?"
+      },
+      "onScreenText": {
+        "en": "Ganga",
+        "hi": "गंगा",
+        "style": "name-tag",
+        "sub": {
+          "en": "next, on Shraap",
+          "hi": "आगे, शाप में"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "Tease: the river goddess rising at dawn (Adi 1.93)."
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "duryodhana",
+        "status": "new",
+        "poses": {
+          "slapping-thigh": "new",
+          "refusing": "library",
+          "with-mace": "new",
+          "leaping": "new",
+          "fallen": "new"
+        }
+      },
+      {
+        "id": "bhima",
+        "status": "new",
+        "poses": {
+          "swinging-low": "new",
+          "with-mace": "new"
+        }
+      },
+      {
+        "id": "maitreya",
+        "status": "new",
+        "poses": {
+          "palm-open": "new",
+          "cursing": "new"
+        }
+      },
+      {
+        "id": "dhritarashtra",
+        "status": "new",
+        "poses": {
+          "begging": "new"
+        }
+      },
+      {
+        "id": "krishna",
+        "status": "library",
+        "poses": {
+          "envoy": "library"
+        }
+      },
+      {
+        "id": "ganga",
+        "status": "library",
+        "poses": {
+          "rising": "library"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "king-court",
+        "status": "library"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
+      },
+      {
+        "id": "forest-hunt",
+        "status": "library"
+      },
+      {
+        "id": "hastinapura-palace",
+        "status": "library"
+      },
+      {
+        "id": "yamuna-bank",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "shaap-stamp",
+        "status": "library"
+      },
+      {
+        "id": "dice-board",
+        "status": "library"
+      },
+      {
+        "id": "young-pandavas-group",
+        "status": "library"
+      },
+      {
+        "id": "two-armies",
+        "status": "library"
+      },
+      {
+        "id": "war-remains",
+        "status": "library"
+      },
+      {
+        "id": "iron-man",
+        "status": "new"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
