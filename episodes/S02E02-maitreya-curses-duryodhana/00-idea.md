@@ -8,7 +8,7 @@
 
 ## Status
 - [ ] 1 Research (verified by me): written 2026-12-09, 22 rows; to verify
-- [ ] 2 Script (read aloud, EN + HI)
+- [ ] 2 Script (read aloud, EN + HI): v1 written 2026-12-09
 - [ ] 3 Storyboard
 - [ ] 4 Assets
 - [ ] 4b Silent preview (approved by me before any voice credits)
