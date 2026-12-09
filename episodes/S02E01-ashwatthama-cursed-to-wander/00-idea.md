@@ -31,10 +31,10 @@
 
 ## Status
 - [ ] 1 Research (verified by me)
-- [ ] 2 Script (read aloud, EN + HI): v2 written 2026-12-09 (one thread, after the confusing v1.1 preview)
+- [ ] 2 Script (read aloud, EN + HI): v3 written 2026-12-09 (curse first, then why; v1.1 and v2 previews read as confusing)
 - [x] 3 Storyboard
 - [x] 4 Assets
-- [ ] 4b Silent preview (approved by me before any voice credits): v1.1 preview rejected 2026-12-09 ("super confusing story"; "Season 2" sting); v2 preview rendered 2026-12-09, waiting for approval
+- [ ] 4b Silent preview (approved by me before any voice credits): v1.1 preview rejected 2026-12-09 ("super confusing story"; "Season 2" sting); v2 also "still confusing"; v3 preview rendered 2026-12-09, waiting for approval
 - [ ] 5 Voice
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)

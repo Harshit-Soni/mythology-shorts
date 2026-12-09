@@ -43,3 +43,6 @@ Rendered `render/S02E01-en-preview.mp4` and `-hi-preview.mp4` (estimated timing,
 
 ## Script v2 (2026-12-09)
 The owner found the v1.1 preview "super confusing" and the "SEASON 2" sting unplaceable. v2 is one thread in 10 beats, 22 shots (was 29). Now unused in this episode but kept in the library: `narada`, `fallen-elephant`, `banyan-crows`, `owl`, the sages' shot and the weapon rings. The sting is CURSED I with SEASON 2 under it (owner, 2026-12-09; a bare "SEASON 2" stamp said nothing); the thumbnail is s08 (the jewel), series line "Shraap · Season 2 · Episode 1".
+
+## Script v3 (2026-12-09)
+v2 was "still confusing". v3 opens on Krishna and the curse, then answers why: 9 beats, 20 shots, three names. s02 is now Ashwatthama alone in close-up, so his name tag can't be read as the old man beside him. Drona's name, the Kauravas, Parikshit's name and the king-crowning shot are out. Thumbnail: s07 (the jewel), "Cursed for / 3000 Years." / "3000 साल / का शाप".

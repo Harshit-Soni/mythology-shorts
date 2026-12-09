@@ -1,106 +1,99 @@
 # Script: S02E01, The Warrior Cursed to Wander
 
-**v2 (2026-12-09).** Rewritten after the owner watched the silent preview: "super confusing story". v1.1 told three stories in one (Drona's death by the elephant trick, the owl and the raid, the Brahmastra duel with the sages) and named nine people; it also opened on a "SEASON 2" stamp new viewers can't place. v2 is one thread, revenge → crime → weapon → curse → the jewel, with a "so / then / but" link between every beat. v1.1 is kept in `review/02-script-v1.1.md`. **Voice note:** a clear pause between "King Parikshit." and "And Ashwatthama?" (beat 9). **The research rows are not yet verified by the owner.**
+**v3 (2026-12-09).** The owner found v1.1 and v2 confusing in the silent preview. v2 still asked a newcomer to hold six names and two family links, opened by correcting a belief they don't have ("people say forever"), and "they told Drona his son was dead" raised a question it never answered. v3 opens on the curse and answers **why?** in a straight line; only three names (Ashwatthama, Krishna, the Pandavas), each explained the moment it appears. Earlier versions: `review/02-script-v1.1.md`, `review/02-script-v2.md`. **The research rows are not yet verified by the owner.**
 
-**Spine (one thread):**
-1. Everyone says forever; the epic gives a number.
-2. Why he's angry: his father was killed by a trick.
-3. The last night: he wants revenge.
-4. He kills the Pandavas' sleeping sons (the brothers themselves were away).
-5. Hunted down, he fires the deadliest weapon.
-6. He can't take it back, so he aims it at the last heir, an unborn baby.
-7. Krishna: the child lives; you wander three thousand years, alone, with every disease.
-8. To keep his life he gives up the jewel that kept disease away.
-9. The baby becomes King Parikshit. Three thousand years, not forever.
+**Spine (one question, one answer):**
+1. Krishna cursed this warrior: three thousand years, alone and sick. Why?
+2. His father was killed by a trick.
+3. **So** he took revenge: killed the Pandavas' sleeping warriors and five sons.
+4. Hunted down, he fired the deadliest weapon, and couldn't take it back.
+5. **So** he turned it on an unborn baby.
+6. **That's when** Krishna cursed him.
+7. He gave up his jewel and left; the baby lived.
+8. Some say he still wanders; the text says three thousand years.
 
-**Opening:** the Shraap sting numbered like Season 1's: **CURSED I** with **SEASON 2** under it (**शाप I / सीज़न 2**).
+**Opening:** the Shraap sting, **CURSED I** with **SEASON 2** under it (**शाप I / सीज़न 2**), ≈1 s.
 
-**Length:** EN 183 words, HI 197 words. Expect **EN ≈ 71 s, HI ≈ 81 s** (S03E06/E07 rates).
+**Length:** EN 162 words, HI 161 words. Expect **EN ≈ 63 s, HI ≈ 67 s** (S03E06/E07 rates).
 
-**Sources used:** Mahabharata, critical edition: Drona 7.164–165 (beat 2), Shalya 9.61 (beat 4), Sauptika 10.1, 10.8, 10.13–10.16 (beats 3–8), Ashvamedhika 14.65–69 (beat 9), Vana 3.11 (beat 10).
+**Sources used:** Mahabharata, critical edition: Drona 7.164–165 (beat 2), Shalya 9.61 (beat 3), Sauptika 10.1, 10.5, 10.8, 10.13–10.16 (beats 3–7), Ashvamedhika 14.65–69 (beat 7), Vana 3.11 (beat 9).
 
-**Source on screen:**
-- s03: "Mahabharata, Sauptika Parva" / "महाभारत, सौप्तिक पर्व".
-- s07: "Sauptika Parva 10.16" / "सौप्तिक पर्व 10.16" (on the curse).
+**Source on screen:** s06: "Mahabharata, Sauptika Parva 10.16" / "महाभारत, सौप्तिक पर्व 10.16" (on the curse).
 
-**Left out (for one plain thread), all for the replies:** the elephant named Ashwatthama (the half-truth); the owl and the crows; Shiva; Kripa and Kritavarma; Dhrishtadyumna and Shikhandi; Draupadi by name and her demand for the jewel; Arjuna's answering weapon and the two sages; Uttara by name; "no rain for twelve years"; the baby born dead and revived; Yudhishthira wearing the jewel; "I will stay among men with you"; the Vishnu Purana's "next Vyasa".
+**Left out, for the replies:** Drona by name and the elephant half-truth; the Kauravas; the owl; Arjuna's answering weapon and the two sages; Draupadi and Uttara by name; the baby born dead and revived; Parikshit by name; "to keep his life" (Vyasa's terms); Yudhishthira wearing the jewel.
 
 ## English
 | Beat | Narration | On-screen (visual idea) | Research # |
 |---|---|---|---|
-| 1 (hook) | People say Ashwatthama is cursed to live forever. The Mahabharata says something else: three thousand years. | A lone warrior's silhouette walking through a storm; a gold **3000** stamps over it | 18 |
-| 2 | He fought for the Kauravas. The Pandavas killed his father, Drona, with a trick: they told Drona his son was dead. | Father and son side by side (tag *Ashwatthama*); then Drona lowering his bow, eyes closed | 1, 2 |
-| 3 | On the war's last night, the Kauravas had lost. Ashwatthama wanted revenge. | Source tag; a dark forest, the three survivors; close on him, awake, furious | 3, 5 |
-| 4 | The five Pandava brothers were away that night. He crept into their camp, and killed their sleeping warriors, and their five sons. | Symbolic only: the camp at night, a shadow slipping between tents; five small lamps go out | 7, 8 |
-| 5 | Next day, the Pandavas hunted him down. Cornered, he fired the Brahmastra, the deadliest weapon there is. | By the river: Krishna and Arjuna face him; fire bursts from his hand | 12 |
-| 6 | He couldn't call it back. So he aimed it at the last Pandava heir: Arjuna's grandson, still in his mother's womb. | Close: the fire stuck in his hand; it bends away into the night sky; a soft glow over a sleeping young mother (no harm shown) | 14, 16, 17 |
-| 7 | Krishna stepped in: "The child will live. And you will wander this earth three thousand years: alone, smelling of pus and blood, with every disease." | Source tag; Krishna, calm and grave, palm raised; stamp **CURSED**; a lone figure in empty land | 18 |
-| 8 | To keep his life, he gave up the jewel on his forehead, the one that kept disease away, and walked into the forest. | Close on the jewel glowing on his brow; he holds it out; he walks into dark trees | 16, 22 |
-| 9 | Krishna saved the baby, who grew up to be King Parikshit. And Ashwatthama? Three thousand years. Not forever. | Krishna holding the newborn; light; King Parikshit (S01E07); the lone wanderer, small; plate *3000 years* | 19, 23 |
-| 10 (tease) | Next on Shraap: the curse on Duryodhana's thigh. | Duryodhana in the court; drum | Vana 3.11.28 |
+| 1 (hook) | Krishna himself cursed this warrior to wander the earth for three thousand years, alone and sick. Why? | Krishna, grave, palm raised; cut to a lone warrior's silhouette in a storm; a gold **3000** stamps over him | 18 |
+| 2 | His name was Ashwatthama. In the great war, his father was killed by a trick. | Father and son side by side (tag *Ashwatthama*); then the father lowering his bow, eyes closed | 1, 2 |
+| 3 | So on the war's last night, he took revenge. He crept into the camp of his enemies, the Pandavas, and killed their sleeping warriors, and their five young sons. | Close on him, furious; a shadow slipping between tents at night; five small lamps go out (symbolic only) | 5, 7, 8 |
+| 4 | The Pandavas hunted him down. He fired the deadliest weapon there is, and couldn't take it back. | By the river: Krishna and Arjuna face him; fire bursts from his hand | 12, 14 |
+| 5 | So he turned it on an unborn baby, the last heir of the Pandavas. | The fire falls through the night sky; a soft glow over a sleeping young mother (no harm shown) | 16, 17 |
+| 6 | That's when Krishna cursed him: "The baby will live. And you will wander three thousand years: alone, smelling of pus and blood, with every disease." | Source tag; Krishna speaking; stamp **CURSED**; a lone figure in empty land | 18 |
+| 7 | He gave up the jewel on his forehead, the one that kept him safe, and walked into the forest. The baby lived, and became a king. | Close: he holds out the jewel; walks into dark trees; Krishna holding the newborn in light | 16, 22, 23 |
+| 8 | Some say Ashwatthama still wanders. The Mahabharata says three thousand years. | The lone wanderer, small, on a long road; plate *3000 years* | 18; Versions |
+| 9 (tease) | Next on Shraap: the curse on Duryodhana's thigh. | Duryodhana in the court; drum | Vana 3.11.28 |
 
-**Word count:** 183 · **Read-aloud time:** ≈ 71 s with the sting
+**Word count:** 162 · **Read-aloud time:** ≈ 63 s with the sting
 
 **Ready cuts (EN):**
-- Beat 5: drop *", the deadliest weapon there is"* (−5).
-- Beat 7: drop *"this earth"* (−2).
+- Beat 3: drop *"young"* (−1).
+- Beat 4: drop *"there is"* (−2).
 
 ## हिंदी
 | Beat | Narration | On-screen |
 |---|---|---|
-| 1 (hook) | सब कहते हैं, अश्वत्थामा को हमेशा जीने का शाप मिला। पर महाभारत कुछ और कहता है: तीन हज़ार साल। | **3000** |
-| 2 | वो कौरवों की ओर से लड़े। पांडवों ने छल से उनके पिता द्रोण को मारा: द्रोण से कह दिया कि उनका बेटा मारा गया। | Same as EN |
-| 3 | युद्ध की आख़िरी रात, कौरव हार चुके थे। अश्वत्थामा को बदला चाहिए था। | Same as EN |
-| 4 | उस रात पाँचों पांडव शिविर से बाहर थे। अश्वत्थामा चुपके से घुसे, और सोते योद्धाओं और पांडवों के पाँचों बेटों को मार डाला। | Same as EN |
-| 5 | अगले दिन पांडवों ने उन्हें ढूँढ़ निकाला। घिर गए, तो उन्होंने सबसे भयानक अस्त्र छोड़ा: ब्रह्मास्त्र। | Same as EN |
-| 6 | पर उसे वापस लेना उन्हें नहीं आता था। तो उन्होंने उसे पांडवों के आख़िरी वारिस पर मोड़ दिया: अर्जुन का पोता, जो अभी माँ के गर्भ में था। | Same as EN |
-| 7 | कृष्ण बीच में आए: "बच्चा जिएगा। और तुम तीन हज़ार साल धरती पर भटकोगे: अकेले, पीप और ख़ून की गंध लिए, हर रोग से घिरे।" | Stamp **शाप** |
-| 8 | जान बचाने के लिए, उन्होंने माथे की वो मणि दे दी जो हर रोग दूर रखती थी, और वन में चले गए। | Same as EN |
-| 9 | कृष्ण ने बच्चे को बचा लिया, जो बड़े होकर राजा परीक्षित बने। और अश्वत्थामा? तीन हज़ार साल। हमेशा नहीं। | Plate *3000 साल* |
-| 10 (tease) | शाप में आगे: दुर्योधन की जाँघ का शाप। | Same as EN |
+| 1 (hook) | ख़ुद कृष्ण ने इस योद्धा को शाप दिया: तीन हज़ार साल धरती पर भटको, अकेले और बीमार। क्यों? | Same as EN |
+| 2 | इनका नाम था अश्वत्थामा। महायुद्ध में इनके पिता को छल से मारा गया था। | Same as EN |
+| 3 | तो युद्ध की आख़िरी रात, इन्होंने बदला लिया। दुश्मनों, यानी पांडवों के शिविर में चुपके से घुसे, और सोते योद्धाओं और पांडवों के पाँच बेटों को मार डाला। | Same as EN |
+| 4 | पांडवों ने इन्हें ढूँढ़ निकाला। तब अश्वत्थामा ने सबसे भयानक अस्त्र छोड़ा, पर उसे वापस नहीं ले पाए। | Same as EN |
+| 5 | तो उसे एक अजन्मे बच्चे पर मोड़ दिया, पांडवों के आख़िरी वारिस पर। | Same as EN |
+| 6 | तब कृष्ण ने शाप दिया: "बच्चा जिएगा। और तुम तीन हज़ार साल भटकोगे: अकेले, पीप और ख़ून की गंध लिए, हर रोग से घिरे।" | Same as EN |
+| 7 | इन्होंने माथे की वो मणि दे दी जो इनकी रक्षा करती थी, और वन में चले गए। बच्चा बचा, और राजा बना। | Same as EN |
+| 8 | कुछ लोग कहते हैं, अश्वत्थामा आज भी भटक रहे हैं। महाभारत कहता है: तीन हज़ार साल। | Same as EN |
+| 9 (tease) | शाप में आगे: दुर्योधन की जाँघ का शाप। | Same as EN |
 
-**Word count:** 197 · **Read-aloud time:** ≈ 81 s with the sting
+**Word count:** 161 · **Read-aloud time:** ≈ 67 s with the sting
 
 **Ready cuts (HI):**
-- Beat 7: drop *"धरती पर"* (−2).
-- Beat 4: *"सोते योद्धाओं और पांडवों के पाँचों बेटों को"* → *"पांडवों के पाँचों बेटों को सोते में"* (−1).
+- Beat 1: drop *"धरती पर"* (−2).
+- Beat 3: *"दुश्मनों, यानी पांडवों के शिविर में"* → *"पांडवों के शिविर में"* (−2).
 
 ## The hook, and how it's paid off
 | Said in beat 1 | Paid off in |
 |---|---|
-| Everyone says … forever | 9: "Three thousand years. Not forever." |
-| The Mahabharata says three thousand years | 7: Krishna's curse, close to word for word (10.16.10–12) |
+| Krishna cursed him … Why? | 2–5 answer it, each beat following from the last; 6: "That's when Krishna cursed him" |
+| Three thousand years, alone and sick | 6: the curse in Krishna's words (10.16.10–12) |
+| (the popular "forever") | 8: "Some say he still wanders. The Mahabharata says three thousand years." |
 
-## First-time viewer check (a twelve-year-old who has never heard of him)
+## First-time viewer check (someone who has never heard of him)
 | Question | Answered in |
 |---|---|
-| Who is he, whose side? | 2: he fought for the Kauravas; Drona was his father |
-| Why is he angry? | 2: the Pandavas killed his father by a trick |
-| Why are the Pandavas still alive after the raid? | 4: they were away that night |
-| Who did he kill? | 4: their warriors and their five sons |
-| What's a Brahmastra? | 5: the deadliest weapon there is |
-| Why the baby? | 6: he couldn't take the weapon back, so he aimed it at the last Pandava heir |
-| What's the curse? | 7: three thousand years, alone, with every disease |
-| Why give up the jewel? | 8: to keep his life; and it was the thing that kept disease away |
-| Did the baby die? | 9: no, Krishna saved him: King Parikshit |
+| Who is this? | 2: Ashwatthama, a warrior whose father was killed by a trick |
+| Who are the Pandavas? | 3: his enemies (said in the same line) |
+| Why the raid? | 3: revenge for his father ("So…") |
+| Why are the Pandavas still alive? | 3: he killed their warriors and sons, not them; 4: they hunt him down |
+| Why the baby? | 4–5: he couldn't take the weapon back, so he turned it on their last heir |
+| What happened to the baby? | 7: it lived, and became a king |
+| Is he still alive? | 8: some say so; the text says three thousand years |
 
-One person or group per sentence; every "he" is Ashwatthama except inside Krishna's quote. Names used: Ashwatthama, Drona, the Pandavas, the Kauravas, Arjuna, Krishna, Parikshit (and Duryodhana in the tease).
+Every "he" is Ashwatthama except inside Krishna's quote. Hindi uses अश्वत्थामा by name in beat 4, where "उन्होंने" after "पांडवों ने" would be ambiguous.
 
 ## Accuracy notes
-- **Beat 1:** "Forever" is the popular belief (research → Versions). The number: *trīṇi varṣasahasrāṇi cariṣyasi mahīm imām* (10.16.10).
-- **Beat 2:** both fought for the Kauravas (7). "Killed … with a trick: they told Drona his son was dead": Krishna's plan, Bhima's and Yudhishthira's words "Ashwatthama is dead" (meaning the elephant, 7.164.67–106); Drona lays down his weapons and is killed (7.165.34–47). "The Pandavas" covers Krishna's plan, the brothers' words and Dhrishtadyumna's blow on their side; the half-truth goes in the replies.
-- **Beat 3:** Duryodhana lies broken; only three are left on the Kaurava side (9.64, 10.1.63); "burning with rage, he could not sleep" (10.1.32–33). His motive is his father: "my father laid down his weapons" (10.5.14–35).
-- **Beat 4:** the Pandavas, Krishna and Satyaki stayed outside the camp that night (9.61.35–36). The raid: warriors killed asleep or waking, and Draupadi's five sons, one by each Pandava (10.8). "Their five sons" is literal.
-- **Beat 5:** found by the Ganga the next day (10.13.12–14); he fires the *brahmaśiras* from a blade of grass "for the destruction of the Pandavas" (10.13.17–20). "Cornered": he sees them coming and fires in fear (10.13.15–16). "The deadliest weapon there is": a gloss for *paramāstra*.
-- **Beat 6:** Arjuna withdraws his; Ashwatthama "could not" (10.15.11–12, only one who has kept his vows can). He turns it on "the wombs of the Pandava women" (10.15.31–33); Krishna speaks of Uttara's child, the one who will carry on the line "when the Kurus have dwindled" (10.16.2–7). "The last Pandava heir" follows Krishna.
-- **Beat 7:** Krishna steps in after Vyasa (10.16.8–12): *sa tu garbho mr̥to jāto dīrgham āyur avāpsyati* ("born dead, and then live long", shortened to "the child will live"); three thousand years; alone, in empty lands, *pūyaśoṇitagandhī*, *sarvavyādhisamanvitaḥ*.
-- **Beat 8:** Vyasa: "give them the jewel on your head; taking it, the Pandavas will give you your life" (*etad ādāya te prāṇān pratidāsyanti pāṇḍavāḥ*, 10.15.27); the jewel keeps away "weapons, disease and hunger" (10.15.29); he gives it and goes to the forest (10.16.19).
-- **Beat 9:** born dead, revived by Krishna (14.65.9; 14.68.18–21), named Parikshit (14.69.10). "Saved" covers the revival. "Not forever": the epic never makes him deathless.
-- **Beat 10:** Maitreya curses Duryodhana's thigh (Vana 3.11.28). **Owner to confirm S02E02 = Maitreya → Duryodhana.**
+- **Beat 1:** Krishna's curse, 10.16.8–12: three thousand years (*trīṇi varṣasahasrāṇi*), alone in empty lands, with every disease. "Alone and sick" sums it up; beat 6 gives it in full. Vyasa confirms the curse (10.16.16–17); not said, to keep one speaker.
+- **Beat 2:** his father Drona, killed after being told "Ashwatthama is dead" (the elephant, 7.164.67–106; 7.165.34–47). "Killed by a trick" covers the plan and the half-truth; the details go in the replies.
+- **Beat 3:** his motive is his father (10.5.14–35). "The camp of his enemies, the Pandavas": the five brothers were away that night (9.61.35–36), so the line says he killed **their** warriors and sons, not them. The raid: warriors killed asleep or waking, and Draupadi's five sons, one by each Pandava (10.8).
+- **Beat 4:** found by the Ganga (10.13.12–14); he fires the *brahmaśiras* "for the destruction of the Pandavas" (10.13.17–20); he cannot withdraw it (10.15.11–12). "The deadliest weapon there is": a gloss for *paramāstra*.
+- **Beat 5:** on "the wombs of the Pandava women" (10.15.31–33); Krishna speaks of Uttara's child, who will carry on the line (10.16.2–7). "The last heir" follows Krishna.
+- **Beat 6:** 10.16.8–12, close to word for word; "the baby will live" shortens "born dead, then live long".
+- **Beat 7:** the jewel keeps away weapons, disease and hunger (10.15.29): "kept him safe". He gives it and goes to the forest (10.16.19). The baby revived by Krishna and crowned later (14.65–69; 10.16.13–15 says he will rule 60 years): "lived, and became a king".
+- **Beat 8:** "still wanders" is popular belief (research → Versions), said as "some say"; the text's number is three thousand years.
+- **Beat 9:** Maitreya curses Duryodhana's thigh (Vana 3.11.28). **Owner to confirm S02E02 = Maitreya → Duryodhana.**
 
 ## Sensitivity
-- **Beat 4:** no killing shown: shadows, tents, lamps going out. "Sleeping" is said once.
-- **Beat 6:** an unborn child: never harm on screen, only a glow over the sleeping mother; beat 9 shows the baby alive.
-- **Beat 7:** "pus and blood" is the text's own phrase; said, not shown.
+- **Beat 3:** no killing shown: shadows, tents, lamps going out. "Sleeping" is said once.
+- **Beat 5:** an unborn child: never harm on screen, only a glow over the sleeping mother; beat 7 shows the baby alive.
+- **Beat 6:** "pus and blood" is the text's own phrase; said, not shown.
 - **Krishna:** calm, grave, just: the curse follows the deed, and he saves the child.
-- **Ashwatthama:** grief first (beats 2–3), then the deed; not a cartoon villain. **Hindi:** respectful forms for him (लड़े, घुसे, गए), as for every character.
+- **Ashwatthama:** grief first (beats 2–3, the grieving son), then the deed; not a cartoon villain. **Hindi:** respectful forms for him (लड़े, घुसे, गए), as for every character.
