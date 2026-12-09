@@ -1,0 +1,29 @@
+{
+  "id": "maitreya",
+  "divine": false,
+  "name": {
+    "en": "Maitreya",
+    "hi": "मैत्रेय"
+  },
+  "role": "The sage who begged Duryodhana to make peace, and cursed his thigh",
+  "look": "The sage rig, white hair and beard, terracotta cloth, rudraksha beads.",
+  "sourceNotes": "MBh CE 3.11.4-36.",
+  "poses": [
+    "palm-open",
+    "cursing"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E02"
+  ],
+  "files": {
+    "cursing": "cursing.svg",
+    "palm-open": "palm-open.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "palm-open": "right",
+    "cursing": "right"
+  },
+  "notes": "Made in code by episodes/S02E02-maitreya-curses-duryodhana/svg/make-cast.py. Mirror with flip."
+}

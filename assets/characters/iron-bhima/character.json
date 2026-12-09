@@ -1,0 +1,26 @@
+{
+  "id": "iron-bhima",
+  "divine": false,
+  "name": {
+    "en": "iron statue of Bhima",
+    "hi": "भीम की लोहे की मूर्ति"
+  },
+  "role": "The iron figure Duryodhana trained on for thirteen years",
+  "look": "Bhima's war pose with a mace, recoloured to iron greys, on a stone base.",
+  "sourceNotes": "MBh CE 9.32.4 (āyase puruṣe).",
+  "poses": [
+    "standing"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E02"
+  ],
+  "files": {
+    "standing": "standing.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "standing": "right"
+  },
+  "notes": "Made in code by episodes/S02E02-maitreya-curses-duryodhana/svg/make-cast.py. Mirror with flip."
+}

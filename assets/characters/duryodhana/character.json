@@ -9,17 +9,31 @@
   "look": "The pandu rig: maroon and gold, crown, a black moustache.",
   "sourceNotes": "CE 5.127.",
   "poses": [
-    "refusing"
+    "refusing",
+    "slapping-thigh",
+    "with-mace",
+    "leaping",
+    "fallen"
   ],
   "appearsIn": [
-    "S01E08"
+    "S01E08",
+    "S02E02"
   ],
   "files": {
-    "refusing": "refusing.svg"
+    "fallen": "fallen.svg",
+    "leaping": "leaping.svg",
+    "refusing": "refusing.svg",
+    "slapping-thigh": "slapping-thigh.svg",
+    "with-mace": "with-mace.svg"
   },
   "facing": "right",
   "facingByPose": {
-    "refusing": "right"
+    "refusing": "right",
+    "slapping-thigh": "right",
+    "with-mace": "right",
+    "leaping": "right",
+    "fallen": "right (lying, head at the left)"
   },
-  "notes": "Made in code by episodes/S01E08-gandhari-curses-krishna/svg/make-cast.py. Mirror with flip."
+  "notes": "Made in code by episodes/S01E08-gandhari-curses-krishna/svg/make-cast.py. Mirror with flip. S02E02 poses (slapping-thigh, with-mace, leaping, fallen) by episodes/S02E02-maitreya-curses-duryodhana/svg/make-cast.py.",
+  "expressions": []
 }

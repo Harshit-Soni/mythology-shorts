@@ -10,23 +10,30 @@
   "sourceNotes": "CE 3.175–176.",
   "poses": [
     "held",
-    "freed"
+    "freed",
+    "with-mace",
+    "swinging-low"
   ],
   "expressions": [
     "weak"
   ],
   "appearsIn": [
-    "S01E06"
+    "S01E06",
+    "S02E02"
   ],
   "files": {
     "freed": "freed.svg",
     "held": "held.svg",
-    "held__weak": "held__weak.svg"
+    "held__weak": "held__weak.svg",
+    "swinging-low": "swinging-low.svg",
+    "with-mace": "with-mace.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
     "held": "right",
-    "freed": "right"
+    "freed": "right",
+    "with-mace": "right",
+    "swinging-low": "right"
   },
-  "notes": "Made in code by episodes/S01E06-nahusha-becomes-a-snake/svg/make-cast.py. Mirror with flip."
+  "notes": "Made in code by episodes/S01E06-nahusha-becomes-a-snake/svg/make-cast.py. Mirror with flip. S02E02 poses (with-mace, swinging-low) by episodes/S02E02-maitreya-curses-duryodhana/svg/make-cast.py. At war (S02E02): crown, olive-green, a bronze cuirass."
 }

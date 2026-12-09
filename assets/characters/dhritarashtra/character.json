@@ -1,0 +1,26 @@
+{
+  "id": "dhritarashtra",
+  "divine": false,
+  "name": {
+    "en": "Dhritarashtra",
+    "hi": "धृतराष्ट्र"
+  },
+  "role": "The blind Kuru king, Duryodhana's father",
+  "look": "The sage rig as an old king: white hair and beard, a gold crown, maroon and gold, eyes closed (blind).",
+  "sourceNotes": "MBh CE 3.11.35.",
+  "poses": [
+    "begging"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E02"
+  ],
+  "files": {
+    "begging": "begging.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "begging": "right"
+  },
+  "notes": "Made in code by episodes/S02E02-maitreya-curses-duryodhana/svg/make-cast.py. Mirror with flip."
+}
