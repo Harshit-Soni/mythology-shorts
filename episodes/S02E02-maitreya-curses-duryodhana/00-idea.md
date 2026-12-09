@@ -1,0 +1,18 @@
+# S02E02: The Prince Who Slapped His Thigh
+
+- **Series:** S02 Shraap, Season 2 (episode 2)
+- **Idea (one line):** The sage Maitreya begs Duryodhana to make peace with the Pandavas; Duryodhana smirks and slaps his thigh, and the sage curses it: Bhima will break that thigh in battle. Years later, on the war's last day, that is exactly how Duryodhana falls (Vana Parva 3.11; Shalya Parva).
+- **Why it will work:** one careless gesture decides how a king dies, years later, to the letter. The curse is small and physical, so a newcomer can follow it in one line, and the payoff is the most famous blow of the war. It also completes S02E01, which opens on the war's last night with Duryodhana lying broken (a link the replies can make). Teased at the end of S02E01: "Next on Shraap: the curse on Duryodhana's thigh."
+- **Angle (one thread):** the warning → the insult → the curse → years of war → the mace fight → the blow lands exactly where the curse said. Keep the dice game and Draupadi to one line at most (Bhima's own vow on the thigh is a second promise about the same spot: check the text before using it).
+- **Created:** 2026-12-09
+
+## Status
+- [ ] 1 Research (verified by me)
+- [ ] 2 Script (read aloud, EN + HI)
+- [ ] 3 Storyboard
+- [ ] 4 Assets
+- [ ] 4b Silent preview (approved by me before any voice credits)
+- [ ] 5 Voice
+- [ ] 6 Render (watched on phone, sound on + off)
+- [ ] 7 Published (links in INDEX.md)
+- [ ] 8 Reviewed (7 days after upload)
