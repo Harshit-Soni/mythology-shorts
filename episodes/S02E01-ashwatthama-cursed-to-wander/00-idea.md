@@ -34,8 +34,8 @@
 - [ ] 2 Script (read aloud, EN + HI): v3 written 2026-12-09 (curse first, then why; v1.1 and v2 previews read as confusing)
 - [x] 3 Storyboard
 - [x] 4 Assets
-- [ ] 4b Silent preview (approved by me before any voice credits): v1.1 preview rejected 2026-12-09 ("super confusing story"; "Season 2" sting); v2 also "still confusing"; v3 preview rendered 2026-12-09, waiting for approval
-- [ ] 5 Voice
+- [x] 4b Silent preview (approved by me before any voice credits): v1.1 preview rejected 2026-12-09 ("super confusing story"; "Season 2" sting); v2 also "still confusing"; v3 preview rendered 2026-12-09, silent preview approved by the user 2026-12-09 (v3.1)
+- [ ] 5 Voice: EN done 2026-12-09 (70.2 s); HI take made, transcript (Scribe) pending
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)

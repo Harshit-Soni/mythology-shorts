@@ -50,6 +50,7 @@ Lessons from making and publishing episodes. One line per lesson, with the episo
 
 ## Voice
 - **Silent preview before any voice credits** (owner, 2026-12-07): render the voiceless preview in both languages (estimated timing, captions on) and get the user's OK before generating voice; every take costs ~1,300–1,500 ElevenLabs credits, and a picture or script change after voicing means paying again. PIPELINE.md → Stage 4b. *(from Lucid Explains)*
+- English word times can come from offline Whisper instead of Scribe: `faster-whisper` `small.en` with `word_timestamps=True` gives `[{text,start,end}]`, which `voice:import` takes as-is; it's free and measured from the audio (S02E01 EN: 181/182 matched). Hindi still needs Scribe (no multilingual model cached). If a flow ID starts failing with "no access to this template", make a new flow for the episode (S02E01). (S02E01)
 - ElevenLabs free tier: the shared queue is often busy. Generate one take at a time and retry later; failed takes aren't charged. (S01E01)
 - Pause-based alignment (`voice:import ... auto`) worked well for beats separated by paragraph breaks: all pauses were accounted for in EN and HI. (S01E01)
 - Scribe inside our ElevenLabs flow echoes the prompt (even the [tags]), so "n/n words matched" only proves alignment, not that the words were said. Check English offline: `HF_HUB_OFFLINE=1 uv run --offline --no-project --with faster-whisper` with the cached `small.en` model; Hindi needs a human listen. (S01E05)
