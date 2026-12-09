@@ -3,7 +3,7 @@
 **Voice:** ElevenLabs `5gaEGrWSk4v20HMfIhgC`, model `eleven_v4` (PIPELINE.md Stage 5), the channel's narrator, for EN and HI. One full take per language, beats as paragraphs; delivery from the inline tags.
 **ElevenLabs flow:** `WnznNW6bFOdFYNu4ZOjF` ("S02E01 Ashwatthama: voice"). The old channel flow `NvM1H2Qyly5DBYGmdnbi` now answers "You do not have access to this template" and is gone from the flow list (2026-12-09); nothing was charged by that failed call.
 **Narration:** script v3.1 (2026-12-09), after the owner approved the silent preview (Stage 4b, 2026-12-09).
-**Word times:** EN from offline Whisper (`small.en`, word timestamps) on the real take: free, and measured from the audio rather than echoed from the prompt (Scribe's free queue was busy). HI needs Scribe (no multilingual Whisper model cached).
+**Word times:** EN from offline Whisper (`small.en`, word timestamps) on the real take: free, and measured from the audio rather than echoed from the prompt (Scribe's free queue was busy). HI from Scribe (no multilingual Whisper model cached).
 
 **The arc:** a grave question (cursed… why?) → plain storytelling with a somber turn at the trick → tense and low for the raid, soft at the five sons → urgent for the hunt → grave for the unborn baby → solemn, then Krishna stern and measured → somber for the jewel, a pause, warm relief at "And the baby?" → mysterious for "still wanders", firm for the number → intrigued tease.
 
@@ -54,6 +54,8 @@
 | Lang | Status |
 |---|---|
 | EN | ✅ node `LHzCCXbVLZJuHcMoe1CE`, generation `6T5TIHsnauqkbxAWt6DV`, 1,241 credits · 69.1 s take · word times from offline Whisper (`audio/en.whisper.json`) · 181/182 words matched ("Shraap" interpolated; Whisper hears "Shrop": a listen item, as in S03E07) · every word spoken, no tag read aloud · natural pauses already where wanted (0.64 s before "Why?", 0.68 s before "And the baby?"), none added · **speech ends 70.2 s with the sting** |
-| HI | ⏳ node `uREnIiR5ojx4gEluC2fs`, generation `43DjzjKuie20kNLXhZOi`, 1,133 credits · 74.9 s take, downloaded (`audio/hi.take.mp3`) · **Scribe not yet run** (free queue busy 2026-12-09; nothing charged) · needs a human listen |
+| HI | ✅ node `uREnIiR5ojx4gEluC2fs`, generation `43DjzjKuie20kNLXhZOi`, 1,133 credits · 74.9 s take · Scribe node `ozQ2gQoR7fvXJc54IRzE` (retried 2026-12-09 after the busy queue; free) · tags dropped from the echoed transcript (`audio/hi.scribe.json`) · 188/188 words matched · measured pauses 0.62 s before "क्यों?" and 0.50 s before "और बच्चा?" (Scribe's word starts within ~0.05 s of them), none added · **speech ends 76.4 s with the sting** · **needs a human listen** |
 
 **Files:** `audio/<lang>.take.mp3` (the raw take), `en.whisper.json` (word times), `<lang>.mp3` + `<lang>.timestamps.json` (imported by voice:import).
+
+**Length:** EN 70.2 s, HI 76.4 s, inside the series' 75–85 s band or just under it.
