@@ -9,8 +9,8 @@
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "Mahabharata (Drona, Sauptika, Ashvamedhika Parva)",
-    "hi": "महाभारत (द्रोण, सौप्तिक, आश्वमेधिक पर्व)"
+    "en": "Mahabharata (Drona, Shalya, Sauptika, Ashvamedhika Parva)",
+    "hi": "महाभारत (द्रोण, शल्य, सौप्तिक, आश्वमेधिक पर्व)"
   },
   "safeZone": {
     "bottom": 0.2,
@@ -32,11 +32,11 @@
     "sfxVolume": 0.8
   },
   "thumbnail": {
-    "scene": "s12",
+    "scene": "s08",
     "at": 0.5,
     "series": {
-      "en": "Shraap · Season 2",
-      "hi": "शाप · सीज़न 2"
+      "en": "Shraap",
+      "hi": "शाप"
     },
     "title": {
       "en": "The Warrior Cursed to Wander",
@@ -79,8 +79,8 @@
       },
       "fixedDurationSec": 1.0,
       "onScreenText": {
-        "en": "SEASON 2",
-        "hi": "सीज़न 2",
+        "en": "CURSED",
+        "hi": "शाप",
         "style": "stamp-gold"
       },
       "cues": [],
@@ -98,7 +98,7 @@
       ],
       "transition": "border-wipe",
       "music": 0.6,
-      "notes": "Shraap series sting (S1), now SEASON 2. Border closes in, stamp lands."
+      "notes": "Shraap series sting, plain CURSED / शाप (no season number). Border closes in, stamp lands."
     },
     {
       "id": "s01",
@@ -140,8 +140,8 @@
         ]
       },
       "narration": {
-        "en": "Everyone says Ashwatthama is cursed forever. The Mahabharata gives a number: three thousand years.",
-        "hi": "सब कहते हैं, अश्वत्थामा को हमेशा जीने का शाप मिला। पर महाभारत गिनती बताता है: तीन हज़ार साल।"
+        "en": "People say Ashwatthama is cursed to live forever. The Mahabharata says something else: three thousand years.",
+        "hi": "सब कहते हैं, अश्वत्थामा को हमेशा जीने का शाप मिला। पर महाभारत कुछ और कहता है: तीन हज़ार साल।"
       },
       "onScreenText": {
         "en": "3000",
@@ -220,23 +220,23 @@
         "to": 1.04
       },
       "narration": {
-        "en": "He was Drona's son. In the war, father and son fought for the Kauravas.",
-        "hi": "वो द्रोणाचार्य के पुत्र थे। युद्ध में पिता-पुत्र कौरवों की ओर से लड़े।"
+        "en": "He fought for the Kauravas. The Pandavas killed his father, Drona, with a trick: they told Drona his son was dead.",
+        "hi": "वो कौरवों की ओर से लड़े। पांडवों ने छल से उनके पिता द्रोण को मारा: द्रोण से कह दिया कि उनका बेटा मारा गया।"
       },
       "onScreenText": {
         "en": "Ashwatthama",
         "hi": "अश्वत्थामा",
         "style": "name-tag",
         "sub": {
-          "en": "Drona's son",
-          "hi": "द्रोण के पुत्र"
+          "en": "with his father, Drona",
+          "hi": "पिता द्रोण के साथ"
         }
       },
       "cues": [
         {
           "onWord": {
-            "en": "war",
-            "hi": "युद्ध"
+            "en": "trick",
+            "hi": "छल"
           },
           "do": "hard-cut-to",
           "target": "s02b"
@@ -255,179 +255,6 @@
     {
       "id": "s02b",
       "beat": 2,
-      "type": "character",
-      "background": "red-sky-plain",
-      "light": "fire",
-      "fx": [
-        {
-          "type": "embers",
-          "n": 12
-        },
-        {
-          "type": "dust",
-          "n": 10
-        }
-      ],
-      "characters": [],
-      "props": [
-        {
-          "id": "two-armies",
-          "x": 0.5,
-          "y": 0.64,
-          "scale": 1.5,
-          "action": "still"
-        }
-      ],
-      "camera": {
-        "move": "slow-zoom-in",
-        "from": 1.0,
-        "to": 1.06,
-        "focus": [
-          0.3,
-          0.6
-        ]
-      },
-      "narration": {
-        "en": "",
-        "hi": ""
-      },
-      "onScreenText": {
-        "en": "Kauravas",
-        "hi": "कौरव",
-        "style": "name-tag"
-      },
-      "cues": [],
-      "sfx": [
-        {
-          "id": "battle-distant",
-          "at": 0,
-          "volume": 0.4
-        }
-      ],
-      "transition": "cut",
-      "notes": "The two armies; the camera leans to the maroon (Kaurava) side."
-    },
-    {
-      "id": "s03",
-      "beat": 3,
-      "type": "character",
-      "background": "red-sky-plain",
-      "backgroundVariant": "dusk",
-      "light": "fire",
-      "fx": [
-        {
-          "type": "embers",
-          "n": 10
-        }
-      ],
-      "characters": [
-        {
-          "id": "drona",
-          "pose": "standing-bow",
-          "x": 0.4,
-          "y": 0.98,
-          "scale": 1.5,
-          "flip": false,
-          "action": "still",
-          "expression": "shocked"
-        }
-      ],
-      "props": [],
-      "camera": {
-        "move": "push-in-fast",
-        "from": 1.0,
-        "to": 1.06,
-        "focus": [
-          0.42,
-          0.45
-        ]
-      },
-      "narration": {
-        "en": "To beat Drona, the Pandavas told him: \"Ashwatthama is dead.\" They meant an elephant with the same name.",
-        "hi": "द्रोण से पांडवों ने कहा: \"अश्वत्थामा मारा गया।\" मरा था उसी नाम का एक हाथी।"
-      },
-      "onScreenText": {
-        "en": "Mahabharata",
-        "hi": "महाभारत",
-        "style": "name-tag",
-        "sub": {
-          "en": "Drona Parva",
-          "hi": "द्रोण पर्व"
-        }
-      },
-      "cues": [
-        {
-          "onWord": {
-            "en": "meant",
-            "hi": "मरा"
-          },
-          "do": "hard-cut-to",
-          "target": "s03b"
-        }
-      ],
-      "sfx": [
-        {
-          "id": "drum-hit",
-          "onWord": {
-            "en": "dead",
-            "hi": "मारा"
-          },
-          "volume": 0.7,
-          "offset": 0
-        }
-      ],
-      "transition": "cut",
-      "notes": "Close on Drona as the words reach him: \"Ashwatthama is dead.\" 7.164.71-106."
-    },
-    {
-      "id": "s03b",
-      "beat": 3,
-      "type": "character",
-      "background": "red-sky-plain",
-      "backgroundVariant": "dusk",
-      "light": "dusk",
-      "fx": [
-        {
-          "type": "dust",
-          "n": 10
-        }
-      ],
-      "characters": [],
-      "props": [
-        {
-          "id": "fallen-elephant",
-          "x": 0.5,
-          "y": 0.8,
-          "scale": 1.4,
-          "action": "still"
-        }
-      ],
-      "camera": {
-        "move": "slow-zoom-in",
-        "from": 1.0,
-        "to": 1.04
-      },
-      "narration": {
-        "en": "",
-        "hi": ""
-      },
-      "onScreenText": {
-        "en": "Ashwatthama",
-        "hi": "अश्वत्थामा",
-        "style": "name-tag",
-        "sub": {
-          "en": "an elephant",
-          "hi": "एक हाथी"
-        }
-      },
-      "cues": [],
-      "sfx": [],
-      "transition": "cut",
-      "notes": "The truth: a fallen war elephant named Ashwatthama, in silhouette. No wound shown. 7.164.71-73."
-    },
-    {
-      "id": "s04",
-      "beat": 4,
       "type": "character",
       "background": "red-sky-plain",
       "backgroundVariant": "dusk",
@@ -461,43 +288,25 @@
         ]
       },
       "narration": {
-        "en": "Drona believed it. He laid down his weapons, and was killed.",
-        "hi": "द्रोण ने सच मान लिया, हथियार रख दिए, और मारे गए।"
+        "en": "",
+        "hi": ""
       },
       "onScreenText": null,
-      "cues": [
-        {
-          "onWord": {
-            "en": "killed",
-            "hi": "मारे"
-          },
-          "do": "life-fade",
-          "target": "drona"
-        }
-      ],
+      "cues": [],
       "sfx": [
         {
           "id": "gong-soft",
           "at": 0,
           "volume": 0.3
-        },
-        {
-          "id": "drum-boom-deep",
-          "onWord": {
-            "en": "killed",
-            "hi": "मारे"
-          },
-          "volume": 0.6,
-          "offset": 0
         }
       ],
       "music": 0.5,
       "transition": "fade-to-night",
-      "notes": "Drona sets his bow down, eyes closed; on \"killed\" he fades. No blow shown. 7.165.34-47."
+      "notes": "Told his son is dead, Drona lowers his bow, eyes closed. No blow shown. 7.164-165."
     },
     {
-      "id": "s05",
-      "beat": 5,
+      "id": "s03",
+      "beat": 3,
       "type": "character",
       "background": "forest-hunt",
       "backgroundVariant": "night",
@@ -528,8 +337,8 @@
         "to": 1.04
       },
       "narration": {
-        "en": "On the war's last night, Ashwatthama couldn't sleep for rage.",
-        "hi": "युद्ध की आख़िरी रात, ग़ुस्से में अश्वत्थामा सो नहीं पाए।"
+        "en": "On the war's last night, the Kauravas had lost. Ashwatthama wanted revenge.",
+        "hi": "युद्ध की आख़िरी रात, कौरव हार चुके थे। अश्वत्थामा को बदला चाहिए था।"
       },
       "onScreenText": {
         "en": "Mahabharata",
@@ -544,10 +353,10 @@
         {
           "onWord": {
             "en": "Ashwatthama",
-            "hi": "ग़ुस्से"
+            "hi": "अश्वत्थामा"
           },
           "do": "hard-cut-to",
-          "target": "s05b"
+          "target": "s03b"
         }
       ],
       "sfx": [
@@ -559,11 +368,11 @@
       ],
       "music": 0.5,
       "transition": "cut",
-      "notes": "Night in the forest: the three left alive (the S03E06 prop). 10.1.30-33."
+      "notes": "Night in the forest: the three left alive on the Kaurava side. 10.1.30-33."
     },
     {
-      "id": "s05b",
-      "beat": 5,
+      "id": "s03b",
+      "beat": 3,
       "type": "character",
       "background": "forest-hunt",
       "backgroundVariant": "night",
@@ -573,128 +382,6 @@
           "type": "stars",
           "n": 12
         },
-        {
-          "type": "glow",
-          "x": 0.42,
-          "y": 0.55,
-          "r": 0.2,
-          "color": "#E07A2E",
-          "pulse": true
-        }
-      ],
-      "characters": [
-        {
-          "id": "ashwatthama",
-          "pose": "seated-awake",
-          "x": 0.42,
-          "y": 0.82,
-          "scale": 1.9,
-          "flip": false,
-          "action": "still",
-          "expression": "furious"
-        }
-      ],
-      "props": [],
-      "camera": {
-        "move": "slow-zoom-in",
-        "from": 1.0,
-        "to": 1.05,
-        "focus": [
-          0.42,
-          0.4
-        ]
-      },
-      "narration": {
-        "en": "",
-        "hi": ""
-      },
-      "onScreenText": null,
-      "cues": [],
-      "sfx": [],
-      "transition": "cut",
-      "notes": "Close: Ashwatthama sitting up, wide awake, burning with rage, while the other two sleep."
-    },
-    {
-      "id": "s06",
-      "beat": 6,
-      "type": "character",
-      "background": "banyan-road",
-      "backgroundVariant": "night",
-      "light": "night",
-      "fx": [
-        {
-          "type": "stars",
-          "n": 16
-        }
-      ],
-      "characters": [],
-      "props": [
-        {
-          "id": "banyan-crows",
-          "x": 0.5,
-          "y": 0.52,
-          "scale": 1.3,
-          "action": "still"
-        },
-        {
-          "id": "owl",
-          "x": 0.62,
-          "y": 0.34,
-          "scale": 0.9,
-          "action": "descend"
-        }
-      ],
-      "camera": {
-        "move": "slow-zoom-in",
-        "from": 1.0,
-        "to": 1.06,
-        "focus": [
-          0.55,
-          0.45
-        ]
-      },
-      "narration": {
-        "en": "Above him, an owl swooped down on a tree full of sleeping crows. That gave him his idea.",
-        "hi": "पेड़ पर एक उल्लू ने सोते कौओं पर झपट्टा मारा। उन्हें तरकीब मिल गई।"
-      },
-      "onScreenText": null,
-      "cues": [
-        {
-          "onWord": {
-            "en": "That",
-            "hi": "उन्हें"
-          },
-          "do": "hard-cut-to",
-          "target": "s06b"
-        }
-      ],
-      "sfx": [
-        {
-          "id": "night-crickets",
-          "at": 0,
-          "volume": 0.4
-        },
-        {
-          "id": "wind-desolate",
-          "onWord": {
-            "en": "swooped",
-            "hi": "झपट्टा"
-          },
-          "volume": 0.5,
-          "offset": 0
-        }
-      ],
-      "transition": "cut",
-      "notes": "A banyan full of sleeping crows; an owl drops on them out of the dark (silhouettes; feathers, no gore). 10.1.34-41."
-    },
-    {
-      "id": "s06b",
-      "beat": 6,
-      "type": "character",
-      "background": "forest-hunt",
-      "backgroundVariant": "night",
-      "light": "night",
-      "fx": [
         {
           "type": "glow",
           "x": 0.42,
@@ -732,13 +419,19 @@
       },
       "onScreenText": null,
       "cues": [],
-      "sfx": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
       "transition": "cut",
-      "notes": "Push in on his eyes: \"This bird has taught me.\" 10.1.43-44."
+      "notes": "Push in on his eyes: awake, burning with rage."
     },
     {
-      "id": "s07",
-      "beat": 7,
+      "id": "s04",
+      "beat": 4,
       "type": "character",
       "background": "war-camp",
       "backgroundVariant": "night",
@@ -779,28 +472,28 @@
         "to": 1.04
       },
       "narration": {
-        "en": "He crept into the Pandava camp, and killed their sleeping warriors, and Draupadi's five sons.",
-        "hi": "वो चुपके से पांडवों के शिविर में घुसे, और द्रौपदी के पाँचों बेटों को सोते में मार डाला।"
+        "en": "The five Pandava brothers were away that night. He crept into their camp, and killed their sleeping warriors, and their five sons.",
+        "hi": "उस रात पाँचों पांडव शिविर से बाहर थे। अश्वत्थामा चुपके से घुसे, और सोते योद्धाओं और पांडवों के पाँचों बेटों को मार डाला।"
       },
       "onScreenText": null,
       "cues": [
         {
           "onWord": {
-            "en": "Draupadi",
-            "hi": "द्रौपदी"
+            "en": "killed",
+            "hi": "सोते"
           },
           "do": "hard-cut-to",
-          "target": "s07b"
+          "target": "s04b"
         }
       ],
       "sfx": [],
       "music": 0.4,
       "transition": "cut",
-      "notes": "The Pandava camp at night: tents, banners, one torch; a shadow with a sword slips between the tents. No killing shown. 10.8."
+      "notes": "The Pandava camp at night (the brothers away, 9.61.35-36): a shadow with a sword slips between the tents. No killing shown. 10.8."
     },
     {
-      "id": "s07b",
-      "beat": 7,
+      "id": "s04b",
+      "beat": 4,
       "type": "character",
       "background": "war-camp",
       "backgroundVariant": "night",
@@ -853,11 +546,11 @@
       ],
       "music": 0.3,
       "transition": "fade-to-night",
-      "notes": "Five small lamps outside a tent go out one by one: Draupadi's five sons. 10.8.44-49."
+      "notes": "Five small lamps outside a tent, just blown out: the Pandavas' five sons. 10.8."
     },
     {
-      "id": "s08",
-      "beat": 8,
+      "id": "s05",
+      "beat": 5,
       "type": "character",
       "background": "yamuna-bank",
       "backgroundVariant": "dawn",
@@ -871,7 +564,7 @@
       "characters": [
         {
           "id": "ashwatthama",
-          "pose": "grass-blade",
+          "pose": "armoured-standing",
           "x": 0.26,
           "y": 0.84,
           "scale": 0.9,
@@ -907,18 +600,22 @@
         "to": 1.04
       },
       "narration": {
-        "en": "Next day, the Pandavas tracked him down. He turned a blade of grass into a Brahmastra, the deadliest weapon.",
-        "hi": "अगले दिन पांडवों ने उन्हें ढूँढ़ निकाला। उन्होंने घास के एक तिनके को ब्रह्मास्त्र बना दिया।"
+        "en": "Next day, the Pandavas hunted him down. Cornered, he fired the Brahmastra, the deadliest weapon there is.",
+        "hi": "अगले दिन पांडवों ने उन्हें ढूँढ़ निकाला। घिर गए, तो उन्होंने सबसे भयानक अस्त्र छोड़ा: ब्रह्मास्त्र।"
       },
-      "onScreenText": null,
+      "onScreenText": {
+        "en": "Krishna · Arjuna",
+        "hi": "कृष्ण · अर्जुन",
+        "style": "name-tag"
+      },
       "cues": [
         {
           "onWord": {
-            "en": "blade",
-            "hi": "घास"
+            "en": "fired",
+            "hi": "अस्त्र"
           },
           "do": "hard-cut-to",
-          "target": "s08b"
+          "target": "s05b"
         }
       ],
       "sfx": [
@@ -929,11 +626,11 @@
         }
       ],
       "transition": "cut",
-      "notes": "By the Ganga at dawn: Krishna and Arjuna arrive; Ashwatthama faces them. 10.13.12-16."
+      "notes": "By the Ganga at dawn: Krishna and Arjuna arrive; Ashwatthama faces them, cornered. 10.13.12-16."
     },
     {
-      "id": "s08b",
-      "beat": 8,
+      "id": "s05b",
+      "beat": 5,
       "type": "character",
       "background": "yamuna-bank",
       "backgroundVariant": "dawn",
@@ -999,155 +696,11 @@
       ],
       "music": 1.2,
       "transition": "cut",
-      "notes": "Close: the blade of grass in his hand bursts into fire: \"apandavaya!\" 10.13.17-20. Thumbnail candidate."
+      "notes": "Close: fire bursts from his hand (the text: a blade of grass, 10.13.17-20)."
     },
     {
-      "id": "s09",
-      "beat": 9,
-      "type": "character",
-      "background": "heaven-sky",
-      "backgroundVariant": "dusk",
-      "light": "fire",
-      "fx": [
-        {
-          "type": "embers",
-          "n": 16
-        },
-        {
-          "type": "dust",
-          "n": 10
-        }
-      ],
-      "characters": [],
-      "props": [
-        {
-          "id": "astra-ring",
-          "x": 0.32,
-          "y": 0.46,
-          "scale": 1.1,
-          "action": "still"
-        },
-        {
-          "id": "astra-ring-dark",
-          "x": 0.68,
-          "y": 0.46,
-          "scale": 1.1,
-          "action": "still"
-        }
-      ],
-      "camera": {
-        "move": "shake-then-zoom",
-        "from": 1.0,
-        "to": 1.05
-      },
-      "narration": {
-        "en": "Arjuna answered with his own. Two sages stepped between them, and Arjuna took his back. Ashwatthama couldn't.",
-        "hi": "अर्जुन ने भी अस्त्र छोड़ा। ऋषि बीच में आए, अर्जुन ने अपना लौटा लिया। अश्वत्थामा नहीं लौटा पाए।"
-      },
-      "onScreenText": null,
-      "cues": [
-        {
-          "onWord": {
-            "en": "sages",
-            "hi": "ऋषि"
-          },
-          "do": "hard-cut-to",
-          "target": "s09b"
-        },
-        {
-          "onWord": {
-            "en": "Ashwatthama",
-            "hi": "अश्वत्थामा"
-          },
-          "do": "hard-cut-to",
-          "target": "s09c"
-        }
-      ],
-      "sfx": [
-        {
-          "id": "thunder-crack",
-          "at": 0,
-          "volume": 0.6
-        }
-      ],
-      "music": 1.2,
-      "transition": "cut",
-      "notes": "Arjuna's weapon (gold) meets his (dark) in the sky; the earth shakes. 10.14.6-10."
-    },
-    {
-      "id": "s09b",
-      "beat": 9,
-      "type": "character",
-      "background": "yamuna-bank",
-      "backgroundVariant": "dusk",
-      "light": "divine",
-      "fx": [
-        {
-          "type": "rays",
-          "x": 0.5,
-          "y": 0.4,
-          "color": "#FFE6B0"
-        },
-        {
-          "type": "glow",
-          "x": 0.5,
-          "y": 0.5,
-          "r": 0.3,
-          "color": "#E8B53A",
-          "pulse": true
-        }
-      ],
-      "characters": [
-        {
-          "id": "vyasa",
-          "pose": "appearing",
-          "x": 0.27,
-          "y": 0.84,
-          "scale": 0.9,
-          "flip": false,
-          "action": "step-forward",
-          "expression": "calm"
-        },
-        {
-          "id": "narada",
-          "pose": "palm-raised",
-          "x": 0.73,
-          "y": 0.84,
-          "scale": 0.9,
-          "flip": true,
-          "action": "step-forward",
-          "expression": "calm"
-        }
-      ],
-      "props": [],
-      "camera": {
-        "move": "slow-zoom-in",
-        "from": 1.0,
-        "to": 1.04
-      },
-      "narration": {
-        "en": "",
-        "hi": ""
-      },
-      "onScreenText": {
-        "en": "Vyasa · Narada",
-        "hi": "व्यास · नारद",
-        "style": "name-tag"
-      },
-      "cues": [],
-      "sfx": [
-        {
-          "id": "shimmer-descend",
-          "at": 0,
-          "volume": 0.5
-        }
-      ],
-      "transition": "cut",
-      "notes": "Vyasa and Narada stand between the two fires, palms raised. Arjuna takes his back (10.14.11-10.15.10)."
-    },
-    {
-      "id": "s09c",
-      "beat": 9,
+      "id": "s06",
+      "beat": 6,
       "type": "character",
       "background": "yamuna-bank",
       "backgroundVariant": "dusk",
@@ -1189,18 +742,36 @@
         ]
       },
       "narration": {
-        "en": "",
-        "hi": ""
+        "en": "He couldn't call it back. So he aimed it at the last Pandava heir: Arjuna's grandson, still in his mother's womb.",
+        "hi": "पर उसे वापस लेना उन्हें नहीं आता था। तो उन्होंने उसे पांडवों के आख़िरी वारिस पर मोड़ दिया: अर्जुन का पोता, जो अभी माँ के गर्भ में था।"
       },
       "onScreenText": null,
-      "cues": [],
+      "cues": [
+        {
+          "onWord": {
+            "en": "aimed",
+            "hi": "मोड़"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        },
+        {
+          "onWord": {
+            "en": "grandson",
+            "hi": "पोता"
+          },
+          "do": "hard-cut-to",
+          "target": "s06c"
+        }
+      ],
       "sfx": [],
+      "music": 1.0,
       "transition": "cut",
       "notes": "Close: the fire still in his hand; he cannot call it back. 10.15.11-12."
     },
     {
-      "id": "s10",
-      "beat": 10,
+      "id": "s06b",
+      "beat": 6,
       "type": "character",
       "background": "heaven-sky",
       "backgroundVariant": "night",
@@ -1218,7 +789,7 @@
           "x": 0.5,
           "y": 0.4,
           "scale": 1.0,
-          "action": "descend"
+          "action": "plunge"
         }
       ],
       "camera": {
@@ -1227,20 +798,11 @@
         "to": 1.04
       },
       "narration": {
-        "en": "So he turned it on Uttara's unborn son: Arjuna's grandson.",
-        "hi": "तो उन्होंने उसे उत्तरा के गर्भ पर छोड़ दिया, जहाँ अर्जुन का पोता था।"
+        "en": "",
+        "hi": ""
       },
       "onScreenText": null,
-      "cues": [
-        {
-          "onWord": {
-            "en": "Uttara",
-            "hi": "उत्तरा"
-          },
-          "do": "hard-cut-to",
-          "target": "s10b"
-        }
-      ],
+      "cues": [],
       "sfx": [
         {
           "id": "arrow-whoosh-magic",
@@ -1248,13 +810,12 @@
           "volume": 0.5
         }
       ],
-      "music": 0.6,
       "transition": "cut",
       "notes": "The fire bends away and falls through the night sky. 10.15.31-33."
     },
     {
-      "id": "s10b",
-      "beat": 10,
+      "id": "s06c",
+      "beat": 6,
       "type": "character",
       "background": "hastinapura-palace",
       "backgroundVariant": "night",
@@ -1295,23 +856,15 @@
         "en": "",
         "hi": ""
       },
-      "onScreenText": {
-        "en": "Uttara",
-        "hi": "उत्तरा",
-        "style": "name-tag",
-        "sub": {
-          "en": "Abhimanyu's wife",
-          "hi": "अभिमन्यु की पत्नी"
-        }
-      },
+      "onScreenText": null,
       "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": "Uttara asleep in the palace; a soft glow settles over her. No harm shown. 10.16.2-7."
+      "notes": "The mother asleep in the palace (Uttara, not named); a soft glow settles over her. No harm shown. 10.16.2-7."
     },
     {
-      "id": "s11",
-      "beat": 11,
+      "id": "s07",
+      "beat": 7,
       "type": "character",
       "background": "yamuna-bank",
       "backgroundVariant": "dusk",
@@ -1354,8 +907,8 @@
         ]
       },
       "narration": {
-        "en": "Krishna said: \"The child will be born dead, and then live long. And you will wander this earth three thousand years: alone, smelling of pus and blood, with every disease.\"",
-        "hi": "कृष्ण बोले: \"बच्चा मरा हुआ जन्मेगा, फिर लंबा जिएगा। और तुम तीन हज़ार साल धरती पर भटकोगे: अकेले, पीप और ख़ून की गंध लिए, हर रोग से घिरे।\""
+        "en": "Krishna stepped in: \"The child will live. And you will wander this earth three thousand years: alone, smelling of pus and blood, with every disease.\"",
+        "hi": "कृष्ण बीच में आए: \"बच्चा जिएगा। और तुम तीन हज़ार साल धरती पर भटकोगे: अकेले, पीप और ख़ून की गंध लिए, हर रोग से घिरे।\""
       },
       "onScreenText": {
         "en": "Sauptika Parva 10.16",
@@ -1369,7 +922,7 @@
             "hi": "तुम"
           },
           "do": "hard-cut-to",
-          "target": "s11b"
+          "target": "s07b"
         },
         {
           "onWord": {
@@ -1377,17 +930,17 @@
             "hi": "अकेले"
           },
           "do": "hard-cut-to",
-          "target": "s11c"
+          "target": "s07c"
         }
       ],
       "sfx": [],
       "music": 0.8,
       "transition": "cut",
-      "notes": "Krishna, calm and grave, palm raised toward Ashwatthama (off frame left): \"The child will be born dead, and then live long.\" 10.16.8."
+      "notes": "Krishna, calm and grave, palm raised toward Ashwatthama (off frame left): \"The child will live.\" 10.16.8."
     },
     {
-      "id": "s11b",
-      "beat": 11,
+      "id": "s07b",
+      "beat": 7,
       "type": "character",
       "background": "red-sky-plain",
       "backgroundVariant": "night",
@@ -1454,8 +1007,8 @@
       "notes": "The curse lands on \"thousand\": three thousand years. 10.16.10."
     },
     {
-      "id": "s11c",
-      "beat": 11,
+      "id": "s07c",
+      "beat": 7,
       "type": "character",
       "background": "forest-hunt",
       "backgroundVariant": "night",
@@ -1501,8 +1054,8 @@
       "notes": "Alone, small, in empty wild land. \"Pus and blood\" is said, not shown. 10.16.10-12."
     },
     {
-      "id": "s12",
-      "beat": 12,
+      "id": "s08",
+      "beat": 8,
       "type": "character",
       "background": "yamuna-bank",
       "backgroundVariant": "dusk",
@@ -1544,8 +1097,8 @@
         ]
       },
       "narration": {
-        "en": "And the jewel he was born with, that kept all disease away? He gave it up, and walked into the forest.",
-        "hi": "और जन्म से माथे पर जो मणि थी, जो हर रोग दूर रखती थी? उसे देकर, वो वन में चले गए।"
+        "en": "To keep his life, he gave up the jewel on his forehead, the one that kept disease away, and walked into the forest.",
+        "hi": "जान बचाने के लिए, उन्होंने माथे की वो मणि दे दी जो हर रोग दूर रखती थी, और वन में चले गए।"
       },
       "onScreenText": null,
       "cues": [
@@ -1555,7 +1108,7 @@
             "hi": "वन"
           },
           "do": "hard-cut-to",
-          "target": "s12b"
+          "target": "s08b"
         }
       ],
       "sfx": [
@@ -1566,11 +1119,11 @@
         }
       ],
       "transition": "cut",
-      "notes": "Close: the jewel he was born with glows on his brow; he holds it out to give it up (sahaja mani, 10.15.29; 10.16.19). Thumbnail candidate."
+      "notes": "Close: the jewel he was born with; he holds it out to give it up, for his life (10.15.27-29; 10.16.19). Thumbnail."
     },
     {
-      "id": "s12b",
-      "beat": 12,
+      "id": "s08b",
+      "beat": 8,
       "type": "character",
       "background": "forest-hunt",
       "backgroundVariant": "dusk",
@@ -1609,8 +1162,8 @@
       "notes": "He walks into the forest."
     },
     {
-      "id": "s13",
-      "beat": 13,
+      "id": "s09",
+      "beat": 9,
       "type": "character",
       "background": "hastinapura-palace",
       "backgroundVariant": "dawn",
@@ -1654,18 +1207,18 @@
         ]
       },
       "narration": {
-        "en": "The baby was born dead. Krishna brought him back to life: King Parikshit. And Ashwatthama? Three thousand years. Not forever.",
-        "hi": "बच्चा मरा हुआ जन्मा। कृष्ण ने उसे जीवित किया: राजा परीक्षित। और अश्वत्थामा? तीन हज़ार साल। हमेशा नहीं।"
+        "en": "Krishna saved the baby, who grew up to be King Parikshit. And Ashwatthama? Three thousand years. Not forever.",
+        "hi": "कृष्ण ने बच्चे को बचा लिया, जो बड़े होकर राजा परीक्षित बने। और अश्वत्थामा? तीन हज़ार साल। हमेशा नहीं।"
       },
       "onScreenText": null,
       "cues": [
         {
           "onWord": {
-            "en": "Parikshit",
-            "hi": "परीक्षित"
+            "en": "grew",
+            "hi": "बड़े"
           },
           "do": "hard-cut-to",
-          "target": "s13b"
+          "target": "s09b"
         },
         {
           "onWord": {
@@ -1673,15 +1226,15 @@
             "hi": "अश्वत्थामा"
           },
           "do": "hard-cut-to",
-          "target": "s13c"
+          "target": "s09c"
         }
       ],
       "sfx": [
         {
           "id": "temple-bells",
           "onWord": {
-            "en": "back",
-            "hi": "जीवित"
+            "en": "saved",
+            "hi": "बचा"
           },
           "volume": 0.4,
           "offset": 0
@@ -1689,11 +1242,11 @@
       ],
       "music": 1.0,
       "transition": "cut",
-      "notes": "Krishna holds the newborn; light: he brings him back to life. 14.65.9; 14.68.18-21."
+      "notes": "Krishna holds the newborn in light. 14.65.9; 14.68.18-21."
     },
     {
-      "id": "s13b",
-      "beat": 13,
+      "id": "s09b",
+      "beat": 9,
       "type": "character",
       "background": "hastinapura-palace",
       "backgroundVariant": "dawn",
@@ -1738,11 +1291,11 @@
       "cues": [],
       "sfx": [],
       "transition": "cut",
-      "notes": "The boy grown: King Parikshit (the S01E07 king). 10.16.13-15."
+      "notes": "The boy grown: King Parikshit (the S01E07 king)."
     },
     {
-      "id": "s13c",
-      "beat": 13,
+      "id": "s09c",
+      "beat": 9,
       "type": "character",
       "background": "red-sky-plain",
       "backgroundVariant": "dusk",
@@ -1792,8 +1345,8 @@
       "notes": "The wanderer, small, on a long empty plain; the plate \"3000 years\" on \"Three\". A pause before \"And Ashwatthama?\" in the voice."
     },
     {
-      "id": "s14",
-      "beat": 14,
+      "id": "s10",
+      "beat": 10,
       "type": "character",
       "background": "king-court",
       "light": "dusk",
@@ -1851,7 +1404,7 @@
         }
       ],
       "transition": "cut-to-black",
-      "notes": "Tease: Duryodhana in the Kuru court, turning away from advice (a different court from Parikshit's palace in s13b). Next: the sage Maitreya's curse (Vana 3.11)."
+      "notes": "Tease: Duryodhana in the Kuru court. Next: the sage Maitreya's curse (Vana 3.11)."
     }
   ],
   "assets": {
@@ -1892,20 +1445,6 @@
         }
       },
       {
-        "id": "vyasa",
-        "status": "library",
-        "poses": {
-          "appearing": "library"
-        }
-      },
-      {
-        "id": "narada",
-        "status": "library",
-        "poses": {
-          "palm-raised": "library"
-        }
-      },
-      {
         "id": "uttara",
         "status": "library",
         "poses": {
@@ -1941,10 +1480,6 @@
         "status": "library"
       },
       {
-        "id": "banyan-road",
-        "status": "library"
-      },
-      {
         "id": "war-camp",
         "status": "library"
       },
@@ -1975,23 +1510,7 @@
         "status": "library"
       },
       {
-        "id": "two-armies",
-        "status": "library"
-      },
-      {
-        "id": "fallen-elephant",
-        "status": "library"
-      },
-      {
         "id": "three-survivors",
-        "status": "library"
-      },
-      {
-        "id": "banyan-crows",
-        "status": "library"
-      },
-      {
-        "id": "owl",
         "status": "library"
       },
       {
@@ -2000,14 +1519,6 @@
       },
       {
         "id": "five-lamps",
-        "status": "library"
-      },
-      {
-        "id": "astra-ring",
-        "status": "library"
-      },
-      {
-        "id": "astra-ring-dark",
         "status": "library"
       },
       {

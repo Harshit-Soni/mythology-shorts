@@ -67,6 +67,8 @@ Lessons from making and publishing episodes. One line per lesson, with the episo
 - Passing a first-time-viewer table isn't the same as being clear: E08 v1 had an answer for every row, but in cryptic, clever lines. Use plain sentences a twelve-year-old follows; say who fought whom and whose side each person is on; one blame, one curse said in plain parts, ticked off in the same order. (S01E07 v1 and S01E08 v1, owner feedback)
 - Cut side stories in the middle, however good (E07's healer and the burnt tree), and don't open on a riddle: the hook states the danger. A joke needs its setup: why he feels safe, then that it's a joke. (S01E07 v1, owner feedback)
 - Put the way out inside the curse, so the second half is a promise being kept. (S01E06)
+- One episode, one story: S02E01 v1.1 chained three (the father's death by a trick, the owl and the raid, the weapon duel with the sages) and named nine people; the owner found it "super confusing" in the silent preview. Give the backstory one line ("killed by a trick"), cut every link a newcomer must hold in their head (a name that's also an elephant's, two sages, an answering weapon), and say the obvious question out loud (why weren't the Pandavas killed? "they were away that night"). (S02E01 v1.1, owner feedback)
+- No season numbers on screen: a "SEASON 2" sting means nothing to someone who never saw Season 1. Keep the plain series sting (CURSED / शाप) and the series name alone on thumbnails. (S02E01, owner feedback)
 
 - A creature that speaks is a character with mouth groups, not a prop: the moving mouth tells the viewer whose line it is. A scene's `transition` plays on its way **out**. (S01E06)
 

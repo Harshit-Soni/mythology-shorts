@@ -40,3 +40,6 @@ Rendered `render/S02E01-en-preview.mp4` and `-hi-preview.mp4` (estimated timing,
 ## Still to judge in motion
 - s09's two weapon rings (`astra-ring`, `astra-ring-dark`, from S01) read as "two weapons meeting" only with the shake; check it in motion.
 - s07 is very dark by design (the raid); check it on a phone.
+
+## Script v2 (2026-12-09)
+The owner found the v1.1 preview "super confusing" and the "SEASON 2" sting unplaceable. v2 is one thread in 10 beats, 22 shots (was 29). Now unused in this episode but kept in the library: `narada`, `fallen-elephant`, `banyan-crows`, `owl`, the sages' shot and the weapon rings. The sting is the plain CURSED / शाप; the thumbnail is s08 (the jewel), series line "Shraap" alone.

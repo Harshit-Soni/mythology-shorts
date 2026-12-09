@@ -1,14 +1,16 @@
 # Series 2: Shraap, Season 2
 **Hindi title:** शाप: सीज़न 2 *(working title)*
 
-**Status (2026-12-07):** S02E01 at 4 Assets (silent preview next; script v1.1 needs read-aloud; ends teasing Maitreya → Duryodhana as S02E02, to confirm) (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
+**Status (2026-12-09):** S02E01 rewritten as script v2 (one thread) after the silent preview read as confusing; new silent previews for the owner's OK; ends teasing Maitreya → Duryodhana as S02E02, to confirm (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
 
 ## The promise S1 made
 S01E08's last line, in both languages, on a **SEASON 2** stamp over Ashwatthama's silhouette:
 - **EN:** "Next season on Shraap: Ashwatthama, the warrior Krishna himself cursed."
 - **HI:** "शाप के अगले सीज़न में: अश्वत्थामा, जिसे ख़ुद कृष्ण ने शाप दिया।"
 
-So **S02E01 is Ashwatthama**. If the plan changes, S01E08's beat 14 must be re-voiced and re-rendered before it's posted.
+So **S02E01 is Ashwatthama**.
+
+**On screen, no season number** (owner, 2026-12-09): new viewers can't place "Season 2". The sting stays the plain **CURSED / शाप** and thumbnails say **Shraap / शाप** alone. (S01E08's spoken "next season" line is already made; leave it.) If the plan changes, S01E08's beat 14 must be re-voiced and re-rendered before it's posted.
 
 ## S02E01: Krishna curses Ashwatthama
 | | |
