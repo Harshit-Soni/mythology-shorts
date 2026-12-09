@@ -11,8 +11,8 @@
 - [ ] 2 Script (read aloud, EN + HI): v1 written 2026-12-09
 - [x] 3 Storyboard: 2026-12-09, 22 shots
 - [x] 4 Assets: 2026-12-09, made in code and filed
-- [ ] 4b Silent preview (approved by me before any voice credits): rendered 2026-12-09 (EN ≈ 88 s, HI ≈ 79 s estimated); waiting for approval
-- [ ] 5 Voice
+- [x] 4b Silent preview (approved by me before any voice credits): rendered 2026-12-09 (EN ≈ 88 s, HI ≈ 79 s estimated); silent preview approved by the user 2026-12-09
+- [x] 5 Voice: 2026-12-09, EN 78.0 s, HI 82.6 s (Hindi needs a listen)
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)
