@@ -1052,11 +1052,19 @@
         ]
       },
       "narration": {
-        "en": "He gave up the jewel on his forehead, the one that kept him safe, and walked into the forest. The baby lived, and became a king.",
-        "hi": "इन्होंने माथे की वो मणि दे दी जो इनकी रक्षा करती थी, और वन में चले गए। बच्चा बचा, और राजा बना।"
+        "en": "The Pandavas let him live, but took the jewel he was born with, the one that kept disease away. Now nothing could protect him from the curse. He walked into the forest. And the baby? Krishna saved him himself. He grew up to be a king.",
+        "hi": "पांडवों ने उनकी जान बख़्श दी, पर जन्म से माथे पर लगी वो मणि ले ली, जो हर रोग दूर रखती थी। अब शाप से उन्हें कोई नहीं बचा सकता था। वो वन में चले गए। और बच्चा? उसे ख़ुद कृष्ण ने बचाया, और वो बड़ा होकर राजा बना।"
       },
       "onScreenText": null,
       "cues": [
+        {
+          "onWord": {
+            "en": "Now",
+            "hi": "अब"
+          },
+          "do": "hard-cut-to",
+          "target": "s07n"
+        },
         {
           "onWord": {
             "en": "walked",
@@ -1082,7 +1090,59 @@
         }
       ],
       "transition": "cut",
-      "notes": "Close: the jewel he was born with; he holds it out to give it up (10.15.27-29; 10.16.19). Thumbnail."
+      "notes": "Close: the jewel he was born with, given up as the price of his life; nothing protects him now (10.15.27-30; 10.16.19). Thumbnail."
+    },
+    {
+      "id": "s07n",
+      "beat": 7,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        }
+      ],
+      "characters": [
+        {
+          "id": "ashwatthama",
+          "pose": "walking-away",
+          "x": 0.5,
+          "y": 1.1,
+          "scale": 2.2,
+          "flip": false,
+          "action": "still",
+          "expression": "sad"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.38
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.5,
+      "transition": "cut",
+      "notes": "Close: his brow bare now, the light gone; nothing protects him from the curse."
     },
     {
       "id": "s07b",
@@ -1183,7 +1243,7 @@
         }
       ],
       "transition": "cut",
-      "notes": "Krishna holds the newborn in light: he lived (14.65-69)."
+      "notes": "\"And the baby? Krishna saved him himself.\" Krishna holds the newborn in light (14.68.18-21); not the jewel."
     },
     {
       "id": "s08",

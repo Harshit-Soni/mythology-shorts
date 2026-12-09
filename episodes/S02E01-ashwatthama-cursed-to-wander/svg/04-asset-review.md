@@ -46,3 +46,6 @@ The owner found the v1.1 preview "super confusing" and the "SEASON 2" sting unpl
 
 ## Script v3 (2026-12-09)
 v2 was "still confusing". v3 opens on Krishna and the curse, then answers why: 9 beats, 20 shots, three names. s02 is now Ashwatthama alone in close-up, so his name tag can't be read as the old man beside him. Drona's name, the Kauravas, Parikshit's name and the king-crowning shot are out. Thumbnail: s07 (the jewel), "Cursed for / 3000 Years." / "3000 साल / का शाप".
+
+## Script v3.1 (2026-12-09)
+The owner asked how the jewel helped the baby: it did not, but v3 showed them side by side. Beat 7 now says the jewel was the price of his life and his only protection from disease, then "And the baby? Krishna saved him himself." New insert s07n: him alone, bare brow, on "Now nothing could protect him" (it also breaks up a 12 s close-up).
