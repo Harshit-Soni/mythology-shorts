@@ -58,6 +58,7 @@ Lessons from making and publishing episodes. One line per lesson, with the episo
 
 - ElevenLabs sound effects arrive at wildly different levels (peaks from 0 to −46 dBFS), and the music bed is quiet (~−27 dBFS average). Always bring them in with `npm run sound:import` (normalises them) before setting mix volumes. (S01E01)
 - Free-tier queue: send all pending sound nodes in **one** run call. Whatever gets a slot runs and the rest cost nothing; one call let all 10 effects through after many failed tries. Effects cost 7–33 credits each, not the 50 estimated; a 75 s music bed costs 1,125. (S01E01)
+- Check every final's peaks before calling it done: S02E02's mix (loud drums and stamps on the duel) reached 0 dB in both languages. If it does, lower the audio (e.g. `ffmpeg -i in.mp4 -map 0 -c:v copy -af volume=-1.5dB -c:a aac -b:a 320k out.mp4`) or turn the loudest sfx down in the scene spec. (S02E02)
 - To check a mix for clipping, measure the stereo channels: a mono downmix adds the channels and shows false clips 3 dB too high. (S01E01)
 
 - A fall must keep falling: `descend` lands halfway through the scene and then hangs still; use `plunge`. (S01E06)

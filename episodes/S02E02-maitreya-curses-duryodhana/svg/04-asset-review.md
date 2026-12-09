@@ -32,3 +32,6 @@ The mace (*gadā*) is drawn in code (`gada()` in `make-cast.py`): a gold-banded 
 ## Still to judge in motion
 - s01 / s04: does the slap read at phone size (an open palm on the thigh with arcs)?
 - s09b: Duryodhana in the air, Bhima's mace swinging low beneath him: does it read as the blow without showing it?
+
+## Final render (2026-12-09)
+`render/S02E02-en.mp4` 80.1 s and `-hi.mp4` 84.7 s (timed from the voice), thumbnails `S02E02-thumb-en|hi.png` (s01, the slap: "One Mockery, / One Curse." / "एक मज़ाक़, / एक शाप", "Shraap · Season 2 · Episode 2"). Sync: 200/200 and 206/206 words, 0 off-sync; video and audio lengths match. **The mix peaked at 0 dB** (+0.01 EN, +0.03 HI): the audio was lowered 1.5 dB after the render (video stream copied, untouched) → peaks −1.5 dB in both. Motion sheets checked in both languages.
