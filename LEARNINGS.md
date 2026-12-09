@@ -68,7 +68,7 @@ Lessons from making and publishing episodes. One line per lesson, with the episo
 - Cut side stories in the middle, however good (E07's healer and the burnt tree), and don't open on a riddle: the hook states the danger. A joke needs its setup: why he feels safe, then that it's a joke. (S01E07 v1, owner feedback)
 - Put the way out inside the curse, so the second half is a promise being kept. (S01E06)
 - One episode, one story: S02E01 v1.1 chained three (the father's death by a trick, the owl and the raid, the weapon duel with the sages) and named nine people; the owner found it "super confusing" in the silent preview. Give the backstory one line ("killed by a trick"), cut every link a newcomer must hold in their head (a name that's also an elephant's, two sages, an answering weapon), and say the obvious question out loud (why weren't the Pandavas killed? "they were away that night"). (S02E01 v1.1, owner feedback)
-- No season numbers on screen: a "SEASON 2" sting means nothing to someone who never saw Season 1. Keep the plain series sting (CURSED / शाप) and the series name alone on thumbnails. (S02E01, owner feedback)
+- A season sting must say which series it belongs to: "SEASON 2" alone, opening a video, meant nothing. Number it like Season 1 (CURSED I … VIII): Season 2 opens **CURSED I** with **SEASON 2** under it (HI शाप I / सीज़न 2); thumbnails "Shraap · Season 2 · Episode N". (S02E01, owner feedback)
 
 - A creature that speaks is a character with mouth groups, not a prop: the moving mouth tells the viewer whose line it is. A scene's `transition` plays on its way **out**. (S01E06)
 

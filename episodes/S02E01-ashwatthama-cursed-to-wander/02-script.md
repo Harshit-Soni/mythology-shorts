@@ -13,7 +13,7 @@
 8. To keep his life he gives up the jewel that kept disease away.
 9. The baby becomes King Parikshit. Three thousand years, not forever.
 
-**Opening:** the plain Shraap sting, **शाप / CURSED** (as S01E01), with **no season number**: a new viewer doesn't know there was a Season 1.
+**Opening:** the Shraap sting numbered like Season 1's: **CURSED I** with **SEASON 2** under it (**शाप I / सीज़न 2**).
 
 **Length:** EN 183 words, HI 197 words. Expect **EN ≈ 71 s, HI ≈ 81 s** (S03E06/E07 rates).
 

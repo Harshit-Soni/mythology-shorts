@@ -10,7 +10,7 @@ S01E08's last line, in both languages, on a **SEASON 2** stamp over Ashwatthama'
 
 So **S02E01 is Ashwatthama**.
 
-**On screen, no season number** (owner, 2026-12-09): new viewers can't place "Season 2". The sting stays the plain **CURSED / शाप** and thumbnails say **Shraap / शाप** alone. (S01E08's spoken "next season" line is already made; leave it.) If the plan changes, S01E08's beat 14 must be re-voiced and re-rendered before it's posted.
+**The sting** (owner, 2026-12-09): numbered like Season 1's (CURSED I … VIII), restarting at I, with the season under it: **CURSED I · SEASON 2** / **शाप I · सीज़न 2**, then II, III… Thumbnails: "Shraap · Season 2 · Episode N" / "शाप · सीज़न 2 · भाग N". A bare "SEASON 2" stamp is not enough. If the plan changes, S01E08's beat 14 must be re-voiced and re-rendered before it's posted.
 
 ## S02E01: Krishna curses Ashwatthama
 | | |

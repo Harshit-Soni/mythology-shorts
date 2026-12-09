@@ -1,4 +1,4 @@
-"""S02E01 scene spec (v2: one thread; the Shraap season opener, no season number on screen). Narration is parsed from 02-script.md (never retyped; markdown *italics* stripped).
+"""S02E01 scene spec (v2: one thread; the Shraap season opener, the sting says CURSED I · SEASON 2). Narration is parsed from 02-script.md (never retyped; markdown *italics* stripped).
 The series sting plus shots for 10 beats; the picture changes about every 3 s.
 Axis: Ashwatthama is on the left facing right; whoever he faces (the Pandavas, Krishna) is on the right, mirrored.
 Sensitivity: the raid (beat 4) is a shadow, tents and lamps going out; the unborn child (beat 6) is only a glow over the sleeping
@@ -53,13 +53,13 @@ snd = lambda id, en=None, hi=None, at=0, vol=0.6, off=0: ({'id': id, 'onWord': W
 
 
 e03 = json.load(open(f'{root}/episodes/S01E03-urvashi-curses-arjuna/03-scenes.json'))
-# Shraap's sting, plain (as S01E01): no season number, which a new viewer can't place (owner, 2026-12-09).
+# Shraap's sting, numbered per season like S1's (CURSED I-VIII): CURSED I, with SEASON 2 under it (owner, 2026-12-09).
 sting = {'id': 's00', 'beat': 0, 'type': 'title-card', 'background': 'parchment-card', 'characters': [],
-         'props': [{'id': 'shaap-stamp', 'x': 0.44, 'y': 0.42, 'scale': 1.2, 'action': 'stamp-in'}], 'overlay': 'folk-art-border',
+         'props': [{'id': 'shaap-stamp', 'x': 0.49, 'y': 0.43, 'scale': 1.25, 'action': 'stamp-in'}], 'overlay': 'folk-art-border',
          'camera': {'move': 'static'}, 'narration': E, 'fixedDurationSec': 1.0,
-         'onScreenText': {'en': 'CURSED', 'hi': 'शाप', 'style': 'stamp-gold'}, 'cues': [],
+         'onScreenText': {'en': 'CURSED I', 'hi': 'शाप I', 'style': 'stamp-gold', 'sub': {'en': 'SEASON 2', 'hi': 'सीज़न 2'}}, 'cues': [],
          'sfx': [{'id': 'drum-hit', 'at': 0, 'volume': 0.7}, {'id': 'stamp-thud', 'at': 0.15, 'volume': 0.9}],
-         'transition': 'border-wipe', 'music': 0.6, 'notes': 'Shraap series sting, plain CURSED / शाप (no season number). Border closes in, stamp lands.'}
+         'transition': 'border-wipe', 'music': 0.6, 'notes': 'Shraap series sting: CURSED I / शाप I, SEASON 2 / सीज़न 2 under it. Border closes in, stamp lands.'}
 
 RS, YB, HP, HS, FH, BR, WC, PC = 'red-sky-plain', 'yamuna-bank', 'hastinapura-palace', 'heaven-sky', 'forest-hunt', 'banyan-road', 'war-camp', 'parchment-card'
 # Library ground: red-sky-plain feet 0.80-0.82; yamuna-bank 0.84 (the Ganga bank here); hastinapura-palace 0.90; forest-hunt 0.86;
@@ -170,7 +170,7 @@ doc = {
  'format': 'short', 'width': 1080, 'height': 1920, 'fps': 30,
  'sourceCredit': {'en': 'Mahabharata (Drona, Shalya, Sauptika, Ashvamedhika Parva)', 'hi': 'महाभारत (द्रोण, शल्य, सौप्तिक, आश्वमेधिक पर्व)'},
  'safeZone': {'bottom': 0.2, 'right': 0.12}, 'grade': {'grain': 0.12, 'vignette': 0.45, 'shadows': True}, 'sound': e03['sound'],
- 'thumbnail': {'scene': 's08', 'at': 0.5, 'series': {'en': 'Shraap', 'hi': 'शाप'},
+ 'thumbnail': {'scene': 's08', 'at': 0.5, 'series': {'en': 'Shraap · Season 2 · Episode 1', 'hi': 'शाप · सीज़न 2 · भाग 1'},
    'title': TITLE, 'titleLines': {'en': ['3000 Years.', 'Not Forever.'], 'hi': ['3000 साल,', 'हमेशा नहीं']}},
  'scenes': scenes,
  'assets': {'characters': [{'id': i, 'status': 'library' if all(v == 'library' for v in p.values()) else 'new', 'poses': p} for i, p in poses.items()],

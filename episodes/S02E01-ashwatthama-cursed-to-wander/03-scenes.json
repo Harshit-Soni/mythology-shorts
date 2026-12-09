@@ -35,8 +35,8 @@
     "scene": "s08",
     "at": 0.5,
     "series": {
-      "en": "Shraap",
-      "hi": "शाप"
+      "en": "Shraap · Season 2 · Episode 1",
+      "hi": "शाप · सीज़न 2 · भाग 1"
     },
     "title": {
       "en": "The Warrior Cursed to Wander",
@@ -63,9 +63,9 @@
       "props": [
         {
           "id": "shaap-stamp",
-          "x": 0.44,
-          "y": 0.42,
-          "scale": 1.2,
+          "x": 0.49,
+          "y": 0.43,
+          "scale": 1.25,
           "action": "stamp-in"
         }
       ],
@@ -79,9 +79,13 @@
       },
       "fixedDurationSec": 1.0,
       "onScreenText": {
-        "en": "CURSED",
-        "hi": "शाप",
-        "style": "stamp-gold"
+        "en": "CURSED I",
+        "hi": "शाप I",
+        "style": "stamp-gold",
+        "sub": {
+          "en": "SEASON 2",
+          "hi": "सीज़न 2"
+        }
       },
       "cues": [],
       "sfx": [
@@ -98,7 +102,7 @@
       ],
       "transition": "border-wipe",
       "music": 0.6,
-      "notes": "Shraap series sting, plain CURSED / शाप (no season number). Border closes in, stamp lands."
+      "notes": "Shraap series sting: CURSED I / शाप I, SEASON 2 / सीज़न 2 under it. Border closes in, stamp lands."
     },
     {
       "id": "s01",
