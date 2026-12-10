@@ -204,7 +204,8 @@
           "y": 0.86,
           "scale": 1.05,
           "flip": false,
-          "action": "still"
+          "action": "still",
+          "expression": "calm"
         }
       ],
       "props": [],
@@ -258,7 +259,8 @@
           "y": 0.86,
           "scale": 1.0,
           "flip": false,
-          "action": "still"
+          "action": "still",
+          "expression": "calm"
         },
         {
           "id": "shantanu",
@@ -380,7 +382,8 @@
           "y": 0.86,
           "scale": 0.95,
           "flip": false,
-          "action": "still"
+          "action": "still",
+          "expression": "calm"
         }
       ],
       "props": [
@@ -561,7 +564,8 @@
           "y": 1.02,
           "scale": 1.5,
           "flip": true,
-          "action": "still"
+          "action": "still",
+          "expression": "calm"
         }
       ],
       "props": [],
@@ -999,7 +1003,8 @@
           "y": 0.86,
           "scale": 1.0,
           "flip": false,
-          "action": "still"
+          "action": "still",
+          "expression": "calm"
         }
       ],
       "props": [
@@ -1217,7 +1222,8 @@
           "y": 0.86,
           "scale": 0.95,
           "flip": false,
-          "action": "still"
+          "action": "still",
+          "expression": "calm"
         },
         {
           "id": "bhishma",

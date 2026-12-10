@@ -20,7 +20,8 @@
   "files": {
     "cursing": "cursing.svg",
     "holding-light": "holding-light.svg",
-    "rising": "rising.svg"
+    "rising": "rising.svg",
+    "rising__calm": "rising__calm.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
@@ -29,5 +30,8 @@
     "holding-light": "right"
   },
   "notes": "Made in code by episodes/S01E04-amba-vow-bhishma/svg/make-cast.py. All poses face right; mirror with flip. S02E03 poses (holding-light) by episodes/S02E03-vasus-cursed-to-be-born/svg/make-cast.py.",
-  "expressions": []
+  "expressions": [
+    "calm",
+    "calm (rising)"
+  ]
 }

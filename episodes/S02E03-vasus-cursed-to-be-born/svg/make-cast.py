@@ -89,6 +89,19 @@ ORB = ('<g transform="translate(540 590)">'          # warm gold, so it stands o
        f'<circle cx="0" cy="0" r="58" fill="#FFC23C" stroke="{INK}" stroke-width="3" /><circle cx="0" cy="0" r="30" fill="#FFF3C4" /></g>')
 
 
+def ganga_calm():
+    """rising__calm: her S01E04 rising pose rests with an open mouth, so in a shot where someone
+    else speaks she seemed to say their line. Mouth closed, the brows gentle."""
+    import os, re
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'assets', 'characters', 'ganga')
+    s = open(os.path.join(root, 'rising.svg')).read()
+    assert s.count('<g id="mouth-closed" style="display:none">') == 1 and s.count('<g id="mouth-open">') == 1
+    s = s.replace('<g id="mouth-closed" style="display:none">', '<g id="mouth-closed">').replace('<g id="mouth-open">', '<g id="mouth-open" style="display:none">')
+    s, n = re.subn(r'<g id="brows">.*?</g>', '<g id="brows"><path d="M514 164 Q537 160 560 152" stroke="#3C3031" stroke-width="5" fill="none" /><path d="M582 152 Q590 154 598 159" stroke="#3C3031" stroke-width="4" fill="none" /></g>', s, count=1, flags=re.S)
+    assert n == 1
+    open(os.path.join(root, 'rising__calm.svg'), 'w').write(s)
+
+
 def ganga():
     sk = C.WOMEN['ganga']['skin']
     t, r = E4.ganga_base()
@@ -130,6 +143,6 @@ def character_json():
 
 
 if __name__ == '__main__':
-    vasishtha(); shantanu(); ganga()
+    vasishtha(); shantanu(); ganga(); ganga_calm()
     if OUT == 'assets/characters':
         character_json()

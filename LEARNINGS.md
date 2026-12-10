@@ -12,6 +12,7 @@ Lessons from making and publishing episodes. One line per lesson, with the episo
 - Hindi narration runs ~20% longer than the English for the same beats: S01E01 EN 148 words = 61.7 s, HI 183 words = 73.3 s. Budget ≤ ~140 words per language for ≤ 60 s. (S01E01)
 
 ## Assets
+- **Check the resting mouth of a stock pose** (S02E03): Ganga’s `rising` pose rests with an open mouth, so in a reaction shot during the king’s line she looked like the speaker. A pose for a listening character needs a closed-mouth variant (`rising__calm`).
 - Generators keep a style once batch 1 is approved: always do the main characters first, and give later batches the approved files as references. (S01E01)
 - Make expressions about twice as strong as feels natural; open mouths must show through beards; every pose must read as a silhouette; held objects must be unambiguous (a cloth read as a blade). (S01E01 batch 1)
 - Silhouettes can accidentally form religious symbols (a figure on a pole read as a cross). Check every silhouette. (S01E01)

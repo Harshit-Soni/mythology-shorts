@@ -13,6 +13,6 @@
 - [x] 4 Assets: 2026-12-10, made in code and filed
 - [x] 4b Silent preview: approved 2026-12-10
 - [x] 5 Voice: 2026-12-10, EN 80.7 s, HI 82.9 s (HI needs a listen)
-- [ ] 6 Render (watched on phone, sound on + off)
+- [ ] 6 Render (watched on phone, sound on + off): finals rendered 2026-12-10 (EN 82.9 s, HI 85.0 s); waiting for the phone check
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)
