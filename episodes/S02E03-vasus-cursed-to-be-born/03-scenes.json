@@ -119,8 +119,8 @@
         {
           "type": "glow",
           "x": 0.46,
-          "y": 0.7,
-          "r": 0.18,
+          "y": 0.6,
+          "r": 0.2,
           "color": "#E07A2E",
           "pulse": true
         }
@@ -130,18 +130,18 @@
         {
           "id": "river-lamp",
           "x": 0.4,
-          "y": 0.72,
-          "scale": 0.9,
+          "y": 0.585,
+          "scale": 1.25,
           "action": "slide-right"
         }
       ],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.06,
+        "to": 1.08,
         "focus": [
           0.45,
-          0.65
+          0.6
         ]
       },
       "narration": {
@@ -365,8 +365,8 @@
         },
         {
           "type": "glow",
-          "x": 0.45,
-          "y": 0.7,
+          "x": 0.6,
+          "y": 0.6,
           "r": 0.18,
           "color": "#E07A2E",
           "pulse": true
@@ -376,19 +376,19 @@
         {
           "id": "ganga",
           "pose": "rising",
-          "x": 0.72,
+          "x": 0.24,
           "y": 0.86,
           "scale": 0.95,
-          "flip": true,
+          "flip": false,
           "action": "still"
         }
       ],
       "props": [
         {
           "id": "river-lamp",
-          "x": 0.42,
-          "y": 0.72,
-          "scale": 0.9,
+          "x": 0.56,
+          "y": 0.585,
+          "scale": 1.1,
           "action": "slide-right"
         }
       ],
@@ -443,7 +443,7 @@
           "x": 0.42,
           "y": 0.84,
           "scale": 1.0,
-          "flip": false,
+          "flip": true,
           "action": "still"
         }
       ],
@@ -560,7 +560,7 @@
           "x": 0.5,
           "y": 1.02,
           "scale": 1.5,
-          "flip": false,
+          "flip": true,
           "action": "still"
         }
       ],
@@ -727,16 +727,16 @@
       "props": [
         {
           "id": "homa-cow",
-          "x": 0.46,
+          "x": 0.4,
           "y": 0.8,
           "scale": 0.9,
-          "action": "walk-left"
+          "action": "slide-right"
         },
         {
           "id": "vasu-lights",
-          "x": 0.74,
-          "y": 0.66,
-          "scale": 0.5,
+          "x": 0.44,
+          "y": 0.54,
+          "scale": 0.75,
           "action": "slide-right"
         }
       ],
@@ -800,8 +800,8 @@
           "id": "vasishtha",
           "pose": "cursing",
           "x": 0.42,
-          "y": 0.98,
-          "scale": 1.5,
+          "y": 1.08,
+          "scale": 1.45,
           "flip": false,
           "action": "still",
           "expression": "angry"
@@ -1233,8 +1233,8 @@
         {
           "id": "arrow-wall",
           "x": 0.7,
-          "y": 0.74,
-          "scale": 1.1,
+          "y": 0.6,
+          "scale": 0.85,
           "action": "still"
         }
       ],
@@ -1382,13 +1382,13 @@
       "id": "s12",
       "beat": 12,
       "type": "character",
-      "background": "banyan-road",
-      "backgroundVariant": "dusk",
-      "light": "dusk",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
       "fx": [
         {
-          "type": "dust",
-          "n": 10
+          "type": "stars",
+          "n": 20
         }
       ],
       "characters": [
@@ -1396,8 +1396,8 @@
           "id": "bhishma",
           "pose": "bow-still",
           "x": 0.5,
-          "y": 0.84,
-          "scale": 0.75,
+          "y": 0.86,
+          "scale": 0.85,
           "flip": false,
           "action": "still"
         }
@@ -1453,7 +1453,7 @@
       ],
       "music": 0.7,
       "transition": "cut",
-      "notes": "Old Bhishma, alone, small, on an empty road; the stamp lands on \"curse\"."
+      "notes": "Old Bhishma, alone at night by his mother's river; the stamp lands on \"curse\"."
     },
     {
       "id": "s13",
@@ -1523,27 +1523,27 @@
     "characters": [
       {
         "id": "ganga",
-        "status": "new",
+        "status": "library",
         "poses": {
           "rising": "library",
-          "holding-light": "new"
+          "holding-light": "library"
         }
       },
       {
         "id": "shantanu",
-        "status": "new",
+        "status": "library",
         "poses": {
           "hunting": "library",
-          "grieving": "new",
-          "stopping": "new"
+          "grieving": "library",
+          "stopping": "library"
         }
       },
       {
         "id": "vasishtha",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "cursing": "new",
-          "palm-raised": "new"
+          "cursing": "library",
+          "palm-raised": "library"
         }
       },
       {
@@ -1585,10 +1585,6 @@
         "status": "library"
       },
       {
-        "id": "banyan-road",
-        "status": "library"
-      },
-      {
         "id": "red-sky-plain",
         "status": "library"
       }
@@ -1600,7 +1596,7 @@
       },
       {
         "id": "river-lamp",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "vasu-lights",
@@ -1612,7 +1608,7 @@
       },
       {
         "id": "seven-and-one",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "rising-lights",
@@ -1620,11 +1616,11 @@
       },
       {
         "id": "arrow-wall",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "flower-rain",
-        "status": "new"
+        "status": "library"
       }
     ],
     "overlays": [

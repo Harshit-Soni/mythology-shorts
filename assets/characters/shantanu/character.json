@@ -11,21 +11,29 @@
   "poses": [
     "hunting",
     "kneeling-lifting",
-    "holding-twins"
+    "holding-twins",
+    "grieving",
+    "stopping"
   ],
   "appearsIn": [
-    "S03E06"
+    "S03E06",
+    "S02E03"
   ],
   "files": {
+    "grieving": "grieving.svg",
     "holding-twins": "holding-twins.svg",
     "hunting": "hunting.svg",
-    "kneeling-lifting": "kneeling-lifting.svg"
+    "kneeling-lifting": "kneeling-lifting.svg",
+    "stopping": "stopping.svg"
   },
   "facing": "right",
   "facingByPose": {
     "hunting": "right",
     "kneeling-lifting": "right",
-    "holding-twins": "right"
+    "holding-twins": "right",
+    "grieving": "right",
+    "stopping": "right"
   },
-  "notes": "Made in code by episodes/S03E06-kripa-born-in-the-reeds/svg/make-cast.py. Mirror with flip."
+  "notes": "Made in code by episodes/S03E06-kripa-born-in-the-reeds/svg/make-cast.py. Mirror with flip. S02E03 poses (grieving, stopping) by episodes/S02E03-vasus-cursed-to-be-born/svg/make-cast.py.",
+  "expressions": []
 }

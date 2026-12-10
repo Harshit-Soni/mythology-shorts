@@ -78,8 +78,8 @@ LAMP = lambda x=0.5, y=0.72, sc=0.8, **kw: P('river-lamp', x, y, sc, kw.pop('act
 # Sensitivity: never a baby in or near water; the sons are a small lamp carried off on the night river, later lights rising.
 scenes = [sting,
  # 1 hook
- S('s01', 1, YB, variant='night', light='night', narr=N(1), fx=[stars(20), glow(0.46, 0.70, 0.18, FIRE)], props=[LAMP(0.40, 0.72, 0.9)],
-   cam=zoom(1.0, 1.06, [0.45, 0.65]), cues=[cut('She', 'वो', 's01b')], sfx=[snd('drum-hit', at=0, vol=0.5), snd('wind-desolate', at=0, vol=0.4)], music=0.8,
+ S('s01', 1, YB, variant='night', light='night', narr=N(1), fx=[stars(20), glow(0.46, 0.60, 0.2, FIRE)], props=[LAMP(0.40, 0.585, 1.25)],
+   cam=zoom(1.0, 1.08, [0.45, 0.6]), cues=[cut('She', 'वो', 's01b')], sfx=[snd('drum-hit', at=0, vol=0.5), snd('wind-desolate', at=0, vol=0.4)], music=0.8,
    notes='Hook: a small lamp carried away on the dark river (a son, never shown as a baby). 1.92.44.'),
  S('s01b', 1, YB, variant='night', light='night', fx=[stars(16), glow(0.5, 0.55, 0.28, AQUA)], chars=[GA('rising', 0.5, 0.86, 1.05)],
    cam=zoom(1.0, 1.05, [0.5, 0.45]), sfx=[snd('shimmer-descend', at=0, vol=0.4)], notes='Ganga, rising from the river, calm. Thumbnail.'),
@@ -90,15 +90,15 @@ scenes = [sting,
  S('s02b', 2, YB, variant='dawn', light='dawn', fx=[dust(6)], chars=[SH('hunting', 0.5, 1.02, 1.6, flip=True)],
    text=tag('King Shantanu', 'राजा शांतनु'), cam=zoom(1.0, 1.04, [0.5, 0.4]), notes='Close: the king, smitten.'),
  # 3 she gives each son to the river; he says nothing
- S('s03', 3, YB, variant='night', light='night', narr=N(3), fx=[stars(18), glow(0.45, 0.70, 0.18, FIRE)], props=[LAMP(0.42, 0.72, 0.9)], chars=[GA('rising', 0.72, 0.86, 0.95, flip=True)],
+ S('s03', 3, YB, variant='night', light='night', narr=N(3), fx=[stars(18), glow(0.60, 0.60, 0.18, FIRE)], props=[LAMP(0.56, 0.585, 1.1)], chars=[GA('rising', 0.24, 0.86, 0.95)],
    cam=zoom(1.0, 1.04), cues=[cut('king', 'राजा', 's03b')], sfx=[snd('wind-desolate', at=0, vol=0.4)], music=0.5,
    notes='The goddess by the river at night; a lamp drifting off.'),
- S('s03b', 3, YB, variant='night', light='night', fx=[stars(12)], chars=[SH('grieving', 0.42, 0.84, 1.0)],
+ S('s03b', 3, YB, variant='night', light='night', fx=[stars(12)], chars=[SH('grieving', 0.42, 0.84, 1.0, flip=True)],
    cam=zoom(1.0, 1.03), notes='The king turned away, silent, grieving. NEW pose.'),
  # 4 he breaks at the eighth
  S('s04', 4, YB, variant='night', light='night', narr=N(4), fx=[stars(12), glow(0.42, 0.5, 0.22, FIRE)], chars=[SH('stopping', 0.42, 1.02, 1.55, expression='shocked', speaking=True)],
    cam=zoom(1.0, 1.06, [0.42, 0.42], move='push-in-fast'), cues=[cut('Who', 'कौन', 's04b')], sfx=[snd('drum-hit', at=0, vol=0.6)], notes='Close: arm out, shouting "Stop!" (1.92.46-47). NEW pose.'),
- S('s04b', 4, YB, variant='night', light='night', fx=[stars(12), glow(0.5, 0.45, 0.25, AQUA)], chars=[GA('rising', 0.5, 1.02, 1.5)],
+ S('s04b', 4, YB, variant='night', light='night', fx=[stars(12), glow(0.5, 0.45, 0.25, AQUA)], chars=[GA('rising', 0.5, 1.02, 1.5, flip=True)],
    cam=zoom(1.0, 1.05, [0.5, 0.4]), notes='Close: Ganga, turning to him, calm.'),
  # 5 who she is, who they were
  S('s05', 5, YB, variant='night', light='divine', narr=N(5), fx=[glow(0.5, 0.45, 0.35, AQUA), rays(0.5, 0.4, '#D6F4FF')],
@@ -107,10 +107,10 @@ scenes = [sting,
  S('s05b', 5, HS, variant='night', light='divine', fx=[stars(20), rays(0.5, 0.4, '#D6F4FF')], props=[P('vasu-lights', 0.5, 0.44, 1.5, 'idle')],
    text=tag('the Vasus', 'वसु', 'eight gods', 'आठ देवता'), cam=zoom(1.0, 1.05, [0.5, 0.45]), notes='The eight Vasus as lights in the sky (1.92.50).'),
  # 6 the cow and the curse
- S('s06', 6, HM, variant='dusk', light='dusk', narr=N(6), fx=[dust(8)], props=[P('homa-cow', 0.46, 0.80, 0.9, 'walk-left'), P('vasu-lights', 0.74, 0.66, 0.5, 'slide-right')],
+ S('s06', 6, HM, variant='dusk', light='dusk', narr=N(6), fx=[dust(8)], props=[P('homa-cow', 0.40, 0.80, 0.9, 'slide-right'), P('vasu-lights', 0.44, 0.54, 0.75, 'slide-right')],
    text=tag("Vasishtha's cow", 'वसिष्ठ की गाय'), cam=zoom(1.0, 1.04), cues=[cut('So', 'तो', 's06b')], sfx=[snd('temple-bells', at=0, vol=0.3)],
    notes="The sage's forest: his cow being led off by glowing figures (1.93.13-27)."),
- S('s06b', 6, HM, variant='dusk', light='fire', fx=[dust(6), glow(0.42, 0.5, 0.22, FIRE)], chars=[VA('cursing', 0.42, 0.98, 1.5, expression='angry')], props=[STAMP(0.24)],
+ S('s06b', 6, HM, variant='dusk', light='fire', fx=[dust(6), glow(0.42, 0.5, 0.22, FIRE)], chars=[VA('cursing', 0.42, 1.08, 1.45, expression='angry')], props=[STAMP(0.24)],
    text=stamp('CURSED', 'शाप'), cam=zoom(1.0, 1.05, [0.42, 0.42]), cues=[stampcue('eight', 'शाप')], sfx=[snd('stamp-thud', 'eight', 'शाप', vol=0.9)],
    notes='The sage, furious, hand raised: the curse lands (1.93.28-33). NEW character.'),
  # 7 the softened curse
@@ -129,7 +129,7 @@ scenes = [sting,
  # 10 she takes him, brings him back grown
  S('s10', 10, YB, variant='dusk', light='dusk', narr=N(10), fx=[dust(6)], chars=[GA('holding-light', 0.5, 0.86, 1.0, action='step-forward')],
    cam=zoom(1.0, 1.03), cues=[cut('Years', 'बरसों', 's10b')], notes='Ganga goes into the river, the light in her arms.'),
- S('s10b', 10, YB, variant='dawn', light='dawn', fx=[glow(0.4, 0.6, 0.25, AQUA)], props=[P('arrow-wall', 0.70, 0.74, 1.1, 'still')], chars=[GA('rising', 0.24, 0.86, 0.95), BH('standing-bow', 0.50, 0.86, 0.95)],
+ S('s10b', 10, YB, variant='dawn', light='dawn', fx=[glow(0.4, 0.6, 0.25, AQUA)], props=[P('arrow-wall', 0.70, 0.60, 0.85, 'still')], chars=[GA('rising', 0.24, 0.86, 0.95), BH('standing-bow', 0.50, 0.86, 0.95)],
    cam=zoom(1.0, 1.04), notes='She brings him back grown, a young archer; a wall of arrows across the calm river shows his skill (1.94.21-36). NEW prop.'),
  # 11 the vow
  S('s11', 11, HP, variant='dawn', light='dawn', narr=N(11), fx=[dust(6)], chars=[BH('vow-hand-raised', 0.5, 0.90, 1.05)],
@@ -137,9 +137,9 @@ scenes = [sting,
  S('s11b', 11, HP, variant='dawn', light='divine', fx=[rays(0.5, 0.35), glow(0.5, 0.45, 0.28, GOLD)], props=[P('flower-rain', 0.5, 0.30, 1.2, 'descend')], chars=[BH('vow-hand-raised', 0.5, 1.00, 1.4)],
    text=tag('Bhishma', 'भीष्म'), cam=zoom(1.0, 1.05, [0.5, 0.45]), sfx=[snd('temple-bells', at=0, vol=0.4)], notes='Flowers fall from the sky; they name him Bhishma (1.94.90). NEW prop.'),
  # 12 the curse had said it first
- S('s12', 12, BR, variant='dusk', light='dusk', narr=N(12), fx=[dust(10)], chars=[BH('bow-still', 0.5, 0.84, 0.75)], props=[STAMP(0.22)],
+ S('s12', 12, YB, variant='night', light='night', narr=N(12), fx=[stars(20)], chars=[BH('bow-still', 0.5, 0.86, 0.85)], props=[STAMP(0.22)],
    text=stamp('CURSED', 'शाप'), cam=zoom(1.0, 1.03, move='slow-zoom-out'), cues=[stampcue('curse', 'शाप')], sfx=[snd('stamp-thud', 'curse', 'शाप', vol=0.8), snd('wind-desolate', at=0, vol=0.4)], music=0.7,
-   notes='Old Bhishma, alone, small, on an empty road; the stamp lands on "curse".'),
+   notes='Old Bhishma, alone at night by his mother\'s river; the stamp lands on "curse".'),
  # 13 tease
  S('s13', 13, RS, variant='dusk', light='dusk', narr=N(13), fx=[dust(8)], chars=[C('arjuna', 'standing-bow', 0.5, 0.82, 1.05, action='still', expression='worried')],
    text=tag('Arjuna', 'अर्जुन', 'next, on Shraap', 'आगे, शाप में'), cam=zoom(1.0, 1.06, [0.5, 0.5]), sfx=[snd('drum-boom-deep', 'Arjuna', 'अर्जुन', vol=0.6)], transition='cut-to-black',

@@ -1,0 +1,29 @@
+{
+  "id": "vasishtha",
+  "divine": false,
+  "name": {
+    "en": "Vasishtha",
+    "hi": "वसिष्ठ"
+  },
+  "role": "The sage whose cow the Vasus stole, and who cursed them",
+  "look": "The sage rig, white hair and beard, ochre-yellow cloth, a bead string.",
+  "sourceNotes": "MBh CE 1.93.5-39 (Apava, son of Varuna).",
+  "poses": [
+    "cursing",
+    "palm-raised"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E03"
+  ],
+  "files": {
+    "cursing": "cursing.svg",
+    "palm-raised": "palm-raised.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "cursing": "right",
+    "palm-raised": "right"
+  },
+  "notes": "Made in code by episodes/S02E03-vasus-cursed-to-be-born/svg/make-cast.py. Mirror with flip."
+}
