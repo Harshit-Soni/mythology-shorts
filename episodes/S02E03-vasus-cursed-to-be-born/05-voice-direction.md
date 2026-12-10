@@ -4,13 +4,14 @@
 **ElevenLabs flow:** `u1x1ba4uzVgVPpHBK5Xb` ("S02E03 The Mother Who Drowned Her Sons: voice").
 **Narration:** script v1.1, after the owner approved the silent preview (Stage 4b, 2026-12-10).
 
-## Status: waiting for credits (2026-12-10)
-| Lang | Estimate | Status |
-|---|---|---|
-| HI | 1,237 credits | Tried once: refused, "You have 720 credits remaining, while 1237 credits are required". Nothing generated or charged |
-| EN | 1,336 credits | Not tried |
+## Takes (2026-12-10)
+| Lang | Status |
+|---|---|
+| HI | ✅ node `RhqjW7mVnKV3GFzKRlfu`, generation `UZQYmjSC48HpisYhnvIk`, 618 credits · 81.0 s take · word times from Scribe node `ZObTi9AyPdt9TB1gQd0f`, tags dropped · 213/213 words · **speech ends 82.9 s with the sting** · **needs a human listen:** Scribe returned the prompt itself, so it timed the words but doesn't prove each was spoken |
+| EN | ✅ node `BULP45hrYq4zywfemq1P`, generation `PvXq6XhhRADCIiEMy2ws`, 668 credits · 79.2 s take · word times from offline Whisper, spellings corrected ("Gunga" → Ganga, "Shropp" → Shraap) · 212/212 words, every word heard, no tag read aloud · **speech ends 80.7 s with the sting** |
 
-Both need 2,573 credits. The account page showed 1,364 left (8,636 of 10,000 used), but the generator said 720: trust the generator. The reset it lists (8 Dec 2026) has passed without resetting.
+**Edit:** 0.35 s of silence added to beat 12's pause in each language (HI 0.40 → 0.75 s, EN 0.43 → 0.78 s), as the script asks. `audio/<lang>.take.mp3` is the raw take; `en.whisper.json` has the raw times.
+**Sync:** 0 off-sync in both; every shot is at least 1.4 s. The first HI try was refused for lack of credits (nothing charged).
 
 ## Prompts (the tags are not spoken)
 ### HI

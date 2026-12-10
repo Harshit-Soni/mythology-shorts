@@ -1,0 +1,1281 @@
+{
+ "episode": "S02E03",
+ "lang": "en",
+ "source": "elevenlabs-flow + scribe",
+ "matched": "212/212",
+ "total": 80.72,
+ "words": [
+  {
+   "beat": 1,
+   "text": "A",
+   "start": 1.15,
+   "end": 1.43
+  },
+  {
+   "beat": 1,
+   "text": "goddess",
+   "start": 1.43,
+   "end": 1.89
+  },
+  {
+   "beat": 1,
+   "text": "drowned",
+   "start": 1.89,
+   "end": 2.25
+  },
+  {
+   "beat": 1,
+   "text": "seven",
+   "start": 2.25,
+   "end": 2.77
+  },
+  {
+   "beat": 1,
+   "text": "of",
+   "start": 2.77,
+   "end": 3.05
+  },
+  {
+   "beat": 1,
+   "text": "her",
+   "start": 3.05,
+   "end": 3.17
+  },
+  {
+   "beat": 1,
+   "text": "newborn",
+   "start": 3.17,
+   "end": 3.53
+  },
+  {
+   "beat": 1,
+   "text": "sons.",
+   "start": 3.53,
+   "end": 3.99
+  },
+  {
+   "beat": 1,
+   "text": "She",
+   "start": 4.99,
+   "end": 5.23
+  },
+  {
+   "beat": 1,
+   "text": "was",
+   "start": 5.23,
+   "end": 5.39
+  },
+  {
+   "beat": 1,
+   "text": "saving",
+   "start": 5.39,
+   "end": 5.75
+  },
+  {
+   "beat": 1,
+   "text": "them.",
+   "start": 5.75,
+   "end": 6.17
+  },
+  {
+   "beat": 2,
+   "text": "She",
+   "start": 6.69,
+   "end": 6.91
+  },
+  {
+   "beat": 2,
+   "text": "was",
+   "start": 6.91,
+   "end": 7.13
+  },
+  {
+   "beat": 2,
+   "text": "Ganga,",
+   "start": 7.13,
+   "end": 7.67
+  },
+  {
+   "beat": 2,
+   "text": "the",
+   "start": 7.99,
+   "end": 8.07
+  },
+  {
+   "beat": 2,
+   "text": "river",
+   "start": 8.07,
+   "end": 8.33
+  },
+  {
+   "beat": 2,
+   "text": "goddess.",
+   "start": 8.33,
+   "end": 8.71
+  },
+  {
+   "beat": 2,
+   "text": "She",
+   "start": 9.37,
+   "end": 9.45
+  },
+  {
+   "beat": 2,
+   "text": "married",
+   "start": 9.45,
+   "end": 9.73
+  },
+  {
+   "beat": 2,
+   "text": "King",
+   "start": 9.73,
+   "end": 10.07
+  },
+  {
+   "beat": 2,
+   "text": "Shantanu",
+   "start": 10.07,
+   "end": 10.59
+  },
+  {
+   "beat": 2,
+   "text": "on",
+   "start": 10.59,
+   "end": 10.91
+  },
+  {
+   "beat": 2,
+   "text": "one",
+   "start": 10.91,
+   "end": 11.21
+  },
+  {
+   "beat": 2,
+   "text": "condition:",
+   "start": 11.21,
+   "end": 11.75
+  },
+  {
+   "beat": 2,
+   "text": "he",
+   "start": 12.21,
+   "end": 12.41
+  },
+  {
+   "beat": 2,
+   "text": "must",
+   "start": 12.41,
+   "end": 12.59
+  },
+  {
+   "beat": 2,
+   "text": "never",
+   "start": 12.59,
+   "end": 13.01
+  },
+  {
+   "beat": 2,
+   "text": "stop",
+   "start": 13.01,
+   "end": 13.37
+  },
+  {
+   "beat": 2,
+   "text": "her,",
+   "start": 13.37,
+   "end": 13.63
+  },
+  {
+   "beat": 2,
+   "text": "or",
+   "start": 13.63,
+   "end": 14.03
+  },
+  {
+   "beat": 2,
+   "text": "she",
+   "start": 14.03,
+   "end": 14.21
+  },
+  {
+   "beat": 2,
+   "text": "would",
+   "start": 14.21,
+   "end": 14.35
+  },
+  {
+   "beat": 2,
+   "text": "leave.",
+   "start": 14.35,
+   "end": 14.67
+  },
+  {
+   "beat": 3,
+   "text": "Each",
+   "start": 15.33,
+   "end": 15.55
+  },
+  {
+   "beat": 3,
+   "text": "time",
+   "start": 15.55,
+   "end": 15.83
+  },
+  {
+   "beat": 3,
+   "text": "a",
+   "start": 15.83,
+   "end": 16.01
+  },
+  {
+   "beat": 3,
+   "text": "son",
+   "start": 16.01,
+   "end": 16.15
+  },
+  {
+   "beat": 3,
+   "text": "was",
+   "start": 16.15,
+   "end": 16.37
+  },
+  {
+   "beat": 3,
+   "text": "born,",
+   "start": 16.37,
+   "end": 16.77
+  },
+  {
+   "beat": 3,
+   "text": "she",
+   "start": 17.13,
+   "end": 17.39
+  },
+  {
+   "beat": 3,
+   "text": "gave",
+   "start": 17.39,
+   "end": 17.59
+  },
+  {
+   "beat": 3,
+   "text": "him",
+   "start": 17.59,
+   "end": 17.79
+  },
+  {
+   "beat": 3,
+   "text": "to",
+   "start": 17.79,
+   "end": 17.95
+  },
+  {
+   "beat": 3,
+   "text": "the",
+   "start": 17.95,
+   "end": 18.09
+  },
+  {
+   "beat": 3,
+   "text": "river.",
+   "start": 18.09,
+   "end": 18.29
+  },
+  {
+   "beat": 3,
+   "text": "The",
+   "start": 19.03,
+   "end": 19.19
+  },
+  {
+   "beat": 3,
+   "text": "king",
+   "start": 19.19,
+   "end": 19.37
+  },
+  {
+   "beat": 3,
+   "text": "said",
+   "start": 19.37,
+   "end": 19.69
+  },
+  {
+   "beat": 3,
+   "text": "nothing,",
+   "start": 19.69,
+   "end": 20.13
+  },
+  {
+   "beat": 3,
+   "text": "afraid",
+   "start": 20.51,
+   "end": 20.89
+  },
+  {
+   "beat": 3,
+   "text": "of",
+   "start": 20.89,
+   "end": 21.11
+  },
+  {
+   "beat": 3,
+   "text": "losing",
+   "start": 21.11,
+   "end": 21.37
+  },
+  {
+   "beat": 3,
+   "text": "her.",
+   "start": 21.37,
+   "end": 21.69
+  },
+  {
+   "beat": 4,
+   "text": "When",
+   "start": 22.15,
+   "end": 22.29
+  },
+  {
+   "beat": 4,
+   "text": "the",
+   "start": 22.29,
+   "end": 22.47
+  },
+  {
+   "beat": 4,
+   "text": "eighth",
+   "start": 22.47,
+   "end": 22.65
+  },
+  {
+   "beat": 4,
+   "text": "was",
+   "start": 22.65,
+   "end": 22.91
+  },
+  {
+   "beat": 4,
+   "text": "born,",
+   "start": 22.91,
+   "end": 23.29
+  },
+  {
+   "beat": 4,
+   "text": "he",
+   "start": 23.53,
+   "end": 23.77
+  },
+  {
+   "beat": 4,
+   "text": "broke:",
+   "start": 23.77,
+   "end": 24.05
+  },
+  {
+   "beat": 4,
+   "text": "\"Stop!",
+   "start": 24.61,
+   "end": 24.89
+  },
+  {
+   "beat": 4,
+   "text": "Who",
+   "start": 25.45,
+   "end": 25.65
+  },
+  {
+   "beat": 4,
+   "text": "are",
+   "start": 25.65,
+   "end": 25.87
+  },
+  {
+   "beat": 4,
+   "text": "you?",
+   "start": 25.87,
+   "end": 26.15
+  },
+  {
+   "beat": 4,
+   "text": "Why",
+   "start": 26.45,
+   "end": 26.71
+  },
+  {
+   "beat": 4,
+   "text": "kill",
+   "start": 26.71,
+   "end": 26.99
+  },
+  {
+   "beat": 4,
+   "text": "your",
+   "start": 26.99,
+   "end": 27.17
+  },
+  {
+   "beat": 4,
+   "text": "own",
+   "start": 27.17,
+   "end": 27.37
+  },
+  {
+   "beat": 4,
+   "text": "sons?\"",
+   "start": 27.37,
+   "end": 27.73
+  },
+  {
+   "beat": 5,
+   "text": "\"I",
+   "start": 28.53,
+   "end": 28.69
+  },
+  {
+   "beat": 5,
+   "text": "am",
+   "start": 28.69,
+   "end": 28.87
+  },
+  {
+   "beat": 5,
+   "text": "Ganga.",
+   "start": 28.87,
+   "end": 29.37
+  },
+  {
+   "beat": 5,
+   "text": "Your",
+   "start": 29.87,
+   "end": 29.99
+  },
+  {
+   "beat": 5,
+   "text": "sons",
+   "start": 29.99,
+   "end": 30.31
+  },
+  {
+   "beat": 5,
+   "text": "were",
+   "start": 30.31,
+   "end": 30.63
+  },
+  {
+   "beat": 5,
+   "text": "gods,",
+   "start": 30.63,
+   "end": 31.01
+  },
+  {
+   "beat": 5,
+   "text": "the",
+   "start": 31.45,
+   "end": 31.57
+  },
+  {
+   "beat": 5,
+   "text": "Vasus,",
+   "start": 31.57,
+   "end": 32.05
+  },
+  {
+   "beat": 5,
+   "text": "cursed",
+   "start": 32.63,
+   "end": 32.83
+  },
+  {
+   "beat": 5,
+   "text": "to",
+   "start": 32.83,
+   "end": 33.23
+  },
+  {
+   "beat": 5,
+   "text": "be",
+   "start": 33.23,
+   "end": 33.39
+  },
+  {
+   "beat": 5,
+   "text": "born",
+   "start": 33.39,
+   "end": 33.59
+  },
+  {
+   "beat": 5,
+   "text": "as",
+   "start": 33.59,
+   "end": 33.79
+  },
+  {
+   "beat": 5,
+   "text": "men.\"",
+   "start": 33.79,
+   "end": 34.05
+  },
+  {
+   "beat": 6,
+   "text": "One",
+   "start": 34.57,
+   "end": 34.71
+  },
+  {
+   "beat": 6,
+   "text": "of",
+   "start": 34.71,
+   "end": 34.85
+  },
+  {
+   "beat": 6,
+   "text": "them,",
+   "start": 34.85,
+   "end": 35.09
+  },
+  {
+   "beat": 6,
+   "text": "helped",
+   "start": 35.23,
+   "end": 35.53
+  },
+  {
+   "beat": 6,
+   "text": "by",
+   "start": 35.53,
+   "end": 35.73
+  },
+  {
+   "beat": 6,
+   "text": "the",
+   "start": 35.73,
+   "end": 35.87
+  },
+  {
+   "beat": 6,
+   "text": "rest,",
+   "start": 35.87,
+   "end": 36.17
+  },
+  {
+   "beat": 6,
+   "text": "stole",
+   "start": 36.73,
+   "end": 36.75
+  },
+  {
+   "beat": 6,
+   "text": "the",
+   "start": 36.75,
+   "end": 37.01
+  },
+  {
+   "beat": 6,
+   "text": "sage",
+   "start": 37.01,
+   "end": 37.19
+  },
+  {
+   "beat": 6,
+   "text": "Vasishtha's",
+   "start": 37.19,
+   "end": 38.05
+  },
+  {
+   "beat": 6,
+   "text": "sacred",
+   "start": 38.05,
+   "end": 38.31
+  },
+  {
+   "beat": 6,
+   "text": "cow.",
+   "start": 38.31,
+   "end": 38.69
+  },
+  {
+   "beat": 6,
+   "text": "So",
+   "start": 39.17,
+   "end": 39.33
+  },
+  {
+   "beat": 6,
+   "text": "the",
+   "start": 39.33,
+   "end": 39.47
+  },
+  {
+   "beat": 6,
+   "text": "sage",
+   "start": 39.47,
+   "end": 39.79
+  },
+  {
+   "beat": 6,
+   "text": "cursed",
+   "start": 39.79,
+   "end": 40.27
+  },
+  {
+   "beat": 6,
+   "text": "all",
+   "start": 40.27,
+   "end": 40.63
+  },
+  {
+   "beat": 6,
+   "text": "eight.",
+   "start": 40.63,
+   "end": 40.95
+  },
+  {
+   "beat": 7,
+   "text": "Then",
+   "start": 41.45,
+   "end": 41.73
+  },
+  {
+   "beat": 7,
+   "text": "he",
+   "start": 41.73,
+   "end": 42.01
+  },
+  {
+   "beat": 7,
+   "text": "softened",
+   "start": 42.01,
+   "end": 42.33
+  },
+  {
+   "beat": 7,
+   "text": "it:",
+   "start": 42.33,
+   "end": 42.83
+  },
+  {
+   "beat": 7,
+   "text": "seven",
+   "start": 43.21,
+   "end": 43.39
+  },
+  {
+   "beat": 7,
+   "text": "would",
+   "start": 43.39,
+   "end": 43.61
+  },
+  {
+   "beat": 7,
+   "text": "be",
+   "start": 43.61,
+   "end": 43.83
+  },
+  {
+   "beat": 7,
+   "text": "free",
+   "start": 43.83,
+   "end": 44.09
+  },
+  {
+   "beat": 7,
+   "text": "within",
+   "start": 44.09,
+   "end": 44.39
+  },
+  {
+   "beat": 7,
+   "text": "a",
+   "start": 44.39,
+   "end": 44.57
+  },
+  {
+   "beat": 7,
+   "text": "year.",
+   "start": 44.57,
+   "end": 44.87
+  },
+  {
+   "beat": 7,
+   "text": "But",
+   "start": 45.25,
+   "end": 45.47
+  },
+  {
+   "beat": 7,
+   "text": "the",
+   "start": 45.47,
+   "end": 45.61
+  },
+  {
+   "beat": 7,
+   "text": "thief",
+   "start": 45.61,
+   "end": 45.95
+  },
+  {
+   "beat": 7,
+   "text": "would",
+   "start": 45.95,
+   "end": 46.23
+  },
+  {
+   "beat": 7,
+   "text": "live",
+   "start": 46.23,
+   "end": 46.43
+  },
+  {
+   "beat": 7,
+   "text": "long",
+   "start": 46.43,
+   "end": 46.75
+  },
+  {
+   "beat": 7,
+   "text": "on",
+   "start": 46.75,
+   "end": 47.07
+  },
+  {
+   "beat": 7,
+   "text": "earth,",
+   "start": 47.07,
+   "end": 47.31
+  },
+  {
+   "beat": 7,
+   "text": "and",
+   "start": 47.31,
+   "end": 47.79
+  },
+  {
+   "beat": 7,
+   "text": "never",
+   "start": 47.79,
+   "end": 48.09
+  },
+  {
+   "beat": 7,
+   "text": "have",
+   "start": 48.09,
+   "end": 48.37
+  },
+  {
+   "beat": 7,
+   "text": "children.",
+   "start": 48.37,
+   "end": 48.69
+  },
+  {
+   "beat": 8,
+   "text": "So",
+   "start": 49.29,
+   "end": 49.47
+  },
+  {
+   "beat": 8,
+   "text": "they",
+   "start": 49.47,
+   "end": 49.61
+  },
+  {
+   "beat": 8,
+   "text": "asked",
+   "start": 49.61,
+   "end": 49.93
+  },
+  {
+   "beat": 8,
+   "text": "Ganga",
+   "start": 49.93,
+   "end": 50.37
+  },
+  {
+   "beat": 8,
+   "text": "to",
+   "start": 50.37,
+   "end": 50.53
+  },
+  {
+   "beat": 8,
+   "text": "be",
+   "start": 50.53,
+   "end": 50.67
+  },
+  {
+   "beat": 8,
+   "text": "their",
+   "start": 50.67,
+   "end": 50.83
+  },
+  {
+   "beat": 8,
+   "text": "mother,",
+   "start": 50.83,
+   "end": 51.07
+  },
+  {
+   "beat": 8,
+   "text": "and",
+   "start": 51.07,
+   "end": 51.61
+  },
+  {
+   "beat": 8,
+   "text": "to",
+   "start": 51.61,
+   "end": 51.75
+  },
+  {
+   "beat": 8,
+   "text": "drown",
+   "start": 51.75,
+   "end": 52.01
+  },
+  {
+   "beat": 8,
+   "text": "each",
+   "start": 52.01,
+   "end": 52.35
+  },
+  {
+   "beat": 8,
+   "text": "one",
+   "start": 52.35,
+   "end": 52.67
+  },
+  {
+   "beat": 8,
+   "text": "at",
+   "start": 52.67,
+   "end": 52.89
+  },
+  {
+   "beat": 8,
+   "text": "birth.",
+   "start": 52.89,
+   "end": 53.13
+  },
+  {
+   "beat": 9,
+   "text": "Seven",
+   "start": 53.69,
+   "end": 54.01
+  },
+  {
+   "beat": 9,
+   "text": "were",
+   "start": 54.01,
+   "end": 54.39
+  },
+  {
+   "beat": 9,
+   "text": "freed.",
+   "start": 54.39,
+   "end": 54.79
+  },
+  {
+   "beat": 9,
+   "text": "The",
+   "start": 55.23,
+   "end": 55.43
+  },
+  {
+   "beat": 9,
+   "text": "eighth,",
+   "start": 55.43,
+   "end": 55.71
+  },
+  {
+   "beat": 9,
+   "text": "the",
+   "start": 56.17,
+   "end": 56.29
+  },
+  {
+   "beat": 9,
+   "text": "thief,",
+   "start": 56.29,
+   "end": 56.61
+  },
+  {
+   "beat": 9,
+   "text": "was",
+   "start": 56.89,
+   "end": 57.13
+  },
+  {
+   "beat": 9,
+   "text": "the",
+   "start": 57.13,
+   "end": 57.35
+  },
+  {
+   "beat": 9,
+   "text": "son",
+   "start": 57.35,
+   "end": 57.59
+  },
+  {
+   "beat": 9,
+   "text": "the",
+   "start": 57.59,
+   "end": 57.83
+  },
+  {
+   "beat": 9,
+   "text": "king",
+   "start": 57.83,
+   "end": 58.09
+  },
+  {
+   "beat": 9,
+   "text": "had",
+   "start": 58.09,
+   "end": 58.33
+  },
+  {
+   "beat": 9,
+   "text": "saved.",
+   "start": 58.33,
+   "end": 58.81
+  },
+  {
+   "beat": 10,
+   "text": "Ganga",
+   "start": 59.39,
+   "end": 59.63
+  },
+  {
+   "beat": 10,
+   "text": "took",
+   "start": 59.63,
+   "end": 59.83
+  },
+  {
+   "beat": 10,
+   "text": "him",
+   "start": 59.83,
+   "end": 59.99
+  },
+  {
+   "beat": 10,
+   "text": "away.",
+   "start": 59.99,
+   "end": 60.33
+  },
+  {
+   "beat": 10,
+   "text": "Years",
+   "start": 60.89,
+   "end": 61.07
+  },
+  {
+   "beat": 10,
+   "text": "later,",
+   "start": 61.07,
+   "end": 61.47
+  },
+  {
+   "beat": 10,
+   "text": "she",
+   "start": 61.61,
+   "end": 61.81
+  },
+  {
+   "beat": 10,
+   "text": "brought",
+   "start": 61.81,
+   "end": 61.99
+  },
+  {
+   "beat": 10,
+   "text": "him",
+   "start": 61.99,
+   "end": 62.17
+  },
+  {
+   "beat": 10,
+   "text": "back,",
+   "start": 62.17,
+   "end": 62.51
+  },
+  {
+   "beat": 10,
+   "text": "grown.",
+   "start": 62.99,
+   "end": 63.03
+  },
+  {
+   "beat": 11,
+   "text": "To",
+   "start": 63.59,
+   "end": 63.69
+  },
+  {
+   "beat": 11,
+   "text": "win",
+   "start": 63.69,
+   "end": 63.89
+  },
+  {
+   "beat": 11,
+   "text": "his",
+   "start": 63.89,
+   "end": 64.11
+  },
+  {
+   "beat": 11,
+   "text": "father",
+   "start": 64.11,
+   "end": 64.39
+  },
+  {
+   "beat": 11,
+   "text": "a",
+   "start": 64.39,
+   "end": 64.59
+  },
+  {
+   "beat": 11,
+   "text": "bride,",
+   "start": 64.59,
+   "end": 64.89
+  },
+  {
+   "beat": 11,
+   "text": "he",
+   "start": 65.21,
+   "end": 65.33
+  },
+  {
+   "beat": 11,
+   "text": "swore",
+   "start": 65.33,
+   "end": 65.69
+  },
+  {
+   "beat": 11,
+   "text": "never",
+   "start": 65.69,
+   "end": 66.09
+  },
+  {
+   "beat": 11,
+   "text": "to",
+   "start": 66.09,
+   "end": 66.39
+  },
+  {
+   "beat": 11,
+   "text": "marry.",
+   "start": 66.39,
+   "end": 66.63
+  },
+  {
+   "beat": 11,
+   "text": "The",
+   "start": 67.15,
+   "end": 67.29
+  },
+  {
+   "beat": 11,
+   "text": "gods",
+   "start": 67.29,
+   "end": 67.57
+  },
+  {
+   "beat": 11,
+   "text": "rained",
+   "start": 67.57,
+   "end": 68.01
+  },
+  {
+   "beat": 11,
+   "text": "flowers,",
+   "start": 68.01,
+   "end": 68.49
+  },
+  {
+   "beat": 11,
+   "text": "and",
+   "start": 68.49,
+   "end": 69.01
+  },
+  {
+   "beat": 11,
+   "text": "named",
+   "start": 69.01,
+   "end": 69.25
+  },
+  {
+   "beat": 11,
+   "text": "him",
+   "start": 69.25,
+   "end": 69.61
+  },
+  {
+   "beat": 11,
+   "text": "Bhishma.",
+   "start": 69.61,
+   "end": 70.09
+  },
+  {
+   "beat": 12,
+   "text": "The",
+   "start": 70.49,
+   "end": 70.69
+  },
+  {
+   "beat": 12,
+   "text": "curse",
+   "start": 70.69,
+   "end": 70.97
+  },
+  {
+   "beat": 12,
+   "text": "had",
+   "start": 70.97,
+   "end": 71.25
+  },
+  {
+   "beat": 12,
+   "text": "said",
+   "start": 71.25,
+   "end": 71.47
+  },
+  {
+   "beat": 12,
+   "text": "it",
+   "start": 71.47,
+   "end": 71.61
+  },
+  {
+   "beat": 12,
+   "text": "first:",
+   "start": 71.61,
+   "end": 71.95
+  },
+  {
+   "beat": 12,
+   "text": "a",
+   "start": 72.9,
+   "end": 73.04
+  },
+  {
+   "beat": 12,
+   "text": "long",
+   "start": 73.04,
+   "end": 73.24
+  },
+  {
+   "beat": 12,
+   "text": "life,",
+   "start": 73.24,
+   "end": 73.7
+  },
+  {
+   "beat": 12,
+   "text": "and",
+   "start": 73.7,
+   "end": 74.2
+  },
+  {
+   "beat": 12,
+   "text": "no",
+   "start": 74.2,
+   "end": 74.44
+  },
+  {
+   "beat": 12,
+   "text": "children.",
+   "start": 74.44,
+   "end": 74.82
+  },
+  {
+   "beat": 13,
+   "text": "Next",
+   "start": 75.62,
+   "end": 75.86
+  },
+  {
+   "beat": 13,
+   "text": "on",
+   "start": 75.86,
+   "end": 76.1
+  },
+  {
+   "beat": 13,
+   "text": "Shraap:",
+   "start": 76.1,
+   "end": 76.52
+  },
+  {
+   "beat": 13,
+   "text": "why",
+   "start": 76.9,
+   "end": 77.1
+  },
+  {
+   "beat": 13,
+   "text": "the",
+   "start": 77.1,
+   "end": 77.28
+  },
+  {
+   "beat": 13,
+   "text": "Vasus",
+   "start": 77.28,
+   "end": 77.7
+  },
+  {
+   "beat": 13,
+   "text": "cursed",
+   "start": 77.7,
+   "end": 78.18
+  },
+  {
+   "beat": 13,
+   "text": "Arjuna",
+   "start": 78.18,
+   "end": 78.6
+  },
+  {
+   "beat": 13,
+   "text": "to",
+   "start": 78.6,
+   "end": 78.9
+  },
+  {
+   "beat": 13,
+   "text": "fall",
+   "start": 78.9,
+   "end": 79.2
+  },
+  {
+   "beat": 13,
+   "text": "to",
+   "start": 79.2,
+   "end": 79.44
+  },
+  {
+   "beat": 13,
+   "text": "his",
+   "start": 79.44,
+   "end": 79.6
+  },
+  {
+   "beat": 13,
+   "text": "own",
+   "start": 79.6,
+   "end": 79.9
+  },
+  {
+   "beat": 13,
+   "text": "son.",
+   "start": 79.9,
+   "end": 80.32
+  }
+ ]
+}

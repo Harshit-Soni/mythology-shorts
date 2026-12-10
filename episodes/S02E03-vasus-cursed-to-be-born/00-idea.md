@@ -12,7 +12,7 @@
 - [x] 3 Storyboard: 2026-12-10, 24 shots
 - [x] 4 Assets: 2026-12-10, made in code and filed
 - [x] 4b Silent preview: approved 2026-12-10
-- [ ] 5 Voice: waiting for ElevenLabs credits (720 left, 2,573 needed; prompts in 05-voice-direction.md)
+- [x] 5 Voice: 2026-12-10, EN 80.7 s, HI 82.9 s (HI needs a listen)
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)
