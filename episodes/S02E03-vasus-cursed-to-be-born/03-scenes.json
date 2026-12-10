@@ -1,85 +1,1636 @@
 {
   "id": "S02E03",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Mother Who Drowned Her Sons",
+    "hi": "गंगा ने सात बेटे क्यों डुबोए"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Mahabharata (Adi Parva)",
+    "hi": "महाभारत (आदि पर्व)"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
-    "scene": "s01",
+    "scene": "s01b",
     "at": 0.5,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Shraap · Season 2 · Episode 3",
+      "hi": "शाप · सीज़न 2 · भाग 3"
     },
     "title": {
       "en": "The Mother Who Drowned Her Sons",
-      "hi": "{{TITLE_HI}}"
+      "hi": "गंगा ने सात बेटे क्यों डुबोए"
+    },
+    "titleLines": {
+      "en": [
+        "She Drowned",
+        "Seven Sons."
+      ],
+      "hi": [
+        "सात बेटे",
+        "क्यों डुबोए?"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.49,
+          "y": 0.43,
+          "scale": 1.25,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CURSED III",
+        "hi": "शाप III",
+        "style": "stamp-gold",
+        "sub": {
+          "en": "SEASON 2",
+          "hi": "सीज़न 2"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.7
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.9
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Shraap series sting: CURSED III / शाप III, SEASON 2 / सीज़न 2 under it."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 20
+        },
+        {
+          "type": "glow",
+          "x": 0.46,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "river-lamp",
+          "x": 0.4,
+          "y": 0.72,
+          "scale": 0.9,
+          "action": "slide-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.45,
+          0.65
+        ]
+      },
+      "narration": {
+        "en": "A goddess drowned seven of her newborn sons. She was saving them.",
+        "hi": "एक देवी ने अपने सात नवजात बेटों को डुबो दिया। वो उन्हें बचा रही थीं।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "She",
+            "hi": "वो"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.5
+        },
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.8,
+      "transition": "cut",
+      "notes": "Hook: a small lamp carried away on the dark river (a son, never shown as a baby). 1.92.44."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 16
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.28,
+          "color": "#B8F0FF",
+          "pulse": true
+        }
+      ],
       "characters": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
+          "id": "ganga",
+          "pose": "rising",
           "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
+          "y": 0.86,
+          "scale": 1.05,
           "flip": false,
-          "action": "idle"
+          "action": "still"
         }
       ],
       "props": [],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ganga, rising from the river, calm. Thumbnail."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.32,
+          "y": 0.55,
+          "r": 0.2,
+          "color": "#B8F0FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.3,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "shantanu",
+          "pose": "hunting",
+          "x": 0.72,
+          "y": 0.84,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "She was Ganga, the river goddess. She married King Shantanu on one condition: he must never stop her, or she would leave.",
+        "hi": "वो थीं नदी की देवी, गंगा। राजा शांतनु से विवाह की उनकी एक ही शर्त थी: उन्हें कभी रोका न जाए।"
+      },
+      "onScreenText": {
+        "en": "Ganga",
+        "hi": "गंगा",
+        "style": "name-tag",
+        "sub": {
+          "en": "Mahabharata, Adi Parva",
+          "hi": "महाभारत, आदि पर्व"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Shantanu",
+            "hi": "शांतनु"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "The meeting by the river (1.92.24-36). Shantanu faces her (flipped)."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "shantanu",
+          "pose": "hunting",
+          "x": 0.5,
+          "y": 1.02,
+          "scale": 1.6,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "King Shantanu",
+        "hi": "राजा शांतनु",
+        "style": "name-tag"
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: the king, smitten."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 18
+        },
+        {
+          "type": "glow",
+          "x": 0.45,
+          "y": 0.7,
+          "r": 0.18,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.72,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "river-lamp",
+          "x": 0.42,
+          "y": 0.72,
+          "scale": 0.9,
+          "action": "slide-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Each time a son was born, she gave him to the river. The king said nothing, afraid of losing her.",
+        "hi": "हर बार बेटा होता, तो वो उसे नदी को सौंप देतीं। राजा चुप रहे, उन्हें खोने के डर से।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "king",
+            "hi": "राजा"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.5,
+      "transition": "cut",
+      "notes": "The goddess by the river at night; a lamp drifting off."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 12
+        }
+      ],
+      "characters": [
+        {
+          "id": "shantanu",
+          "pose": "grieving",
+          "x": 0.42,
+          "y": 0.84,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The king turned away, silent, grieving. NEW pose."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 12
+        },
+        {
+          "type": "glow",
+          "x": 0.42,
+          "y": 0.5,
+          "r": 0.22,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "shantanu",
+          "pose": "stopping",
+          "x": 0.42,
+          "y": 1.02,
+          "scale": 1.55,
+          "flip": false,
+          "action": "still",
+          "expression": "shocked",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "push-in-fast",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.42,
+          0.42
+        ]
+      },
+      "narration": {
+        "en": "When the eighth was born, he broke: \"Stop! Who are you? Why kill your own sons?\"",
+        "hi": "आठवें पर राजा टूट गए: \"रुको! कौन हो तुम? अपने ही बेटों को क्यों मार रही हो?\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Who",
+            "hi": "कौन"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.6
+        }
+      ],
+      "transition": "cut",
+      "notes": "Close: arm out, shouting \"Stop!\" (1.92.46-47). NEW pose."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 12
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.25,
+          "color": "#B8F0FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.5,
+          "y": 1.02,
+          "scale": 1.5,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: Ganga, turning to him, calm."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.35,
+          "color": "#B8F0FF",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.4,
+          "color": "#D6F4FF"
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.1,
+          "flip": false,
+          "action": "still",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "\"I am Ganga. Your sons were gods, the Vasus, cursed to be born as men.\"",
+        "hi": "\"मैं गंगा हूँ। तुम्हारे बेटे देवता थे, वसु, जिन्हें मनुष्य बनने का शाप मिला था।\""
+      },
+      "onScreenText": {
+        "en": "Ganga",
+        "hi": "गंगा",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "gods",
+            "hi": "देवता"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "\"I am Ganga\": the goddess in glory (1.92.49)."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 20
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.4,
+          "color": "#D6F4FF"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "vasu-lights",
+          "x": 0.5,
+          "y": 0.44,
+          "scale": 1.5,
+          "action": "idle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "the Vasus",
+        "hi": "वसु",
+        "style": "name-tag",
+        "sub": {
+          "en": "eight gods",
+          "hi": "आठ देवता"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The eight Vasus as lights in the sky (1.92.50)."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "homa-cow",
+          "x": 0.46,
+          "y": 0.8,
+          "scale": 0.9,
+          "action": "walk-left"
+        },
+        {
+          "id": "vasu-lights",
+          "x": 0.74,
+          "y": 0.66,
+          "scale": 0.5,
+          "action": "slide-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "One of them, helped by the rest, stole the sage Vasishtha's sacred cow. So the sage cursed all eight.",
+        "hi": "उनमें से एक ने, बाक़ियों की मदद से, ऋषि वसिष्ठ की दिव्य गाय चुराई। तो ऋषि ने आठों को शाप दे दिया।"
+      },
+      "onScreenText": {
+        "en": "Vasishtha's cow",
+        "hi": "वसिष्ठ की गाय",
+        "style": "name-tag"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "So",
+            "hi": "तो"
+          },
+          "do": "hard-cut-to",
+          "target": "s06b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "cut",
+      "notes": "The sage's forest: his cow being led off by glowing figures (1.93.13-27)."
+    },
+    {
+      "id": "s06b",
+      "beat": 6,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        },
+        {
+          "type": "glow",
+          "x": 0.42,
+          "y": 0.5,
+          "r": 0.22,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vasishtha",
+          "pose": "cursing",
+          "x": 0.42,
+          "y": 0.98,
+          "scale": 1.5,
+          "flip": false,
+          "action": "still",
+          "expression": "angry"
+        }
+      ],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.5,
+          "y": 0.24,
+          "scale": 0.7,
+          "action": "stamp-in"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.42,
+          0.42
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "CURSED",
+        "hi": "शाप",
+        "style": "stamp-gold"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "eight",
+            "hi": "शाप"
+          },
+          "do": "stamp-next",
+          "target": "shaap-stamp"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "onWord": {
+            "en": "eight",
+            "hi": "शाप"
+          },
+          "volume": 0.9,
+          "offset": 0
+        }
+      ],
+      "transition": "cut",
+      "notes": "The sage, furious, hand raised: the curse lands (1.93.28-33). NEW character."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "hermitage",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        },
+        {
+          "type": "glow",
+          "x": 0.4,
+          "y": 0.5,
+          "r": 0.22,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "vasishtha",
+          "pose": "palm-raised",
+          "x": 0.38,
+          "y": 0.8,
+          "scale": 1.1,
+          "flip": false,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.4,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "Then he softened it: seven would be free within a year. But the thief would live long on earth, and never have children.",
+        "hi": "फिर ऋषि ने शाप हल्का किया: सात एक साल में मुक्त होंगे। पर चोर लंबा जिएगा, बिना संतान के।"
+      },
+      "onScreenText": {
+        "en": "Vasishtha",
+        "hi": "वसिष्ठ",
+        "style": "name-tag",
+        "sub": {
+          "en": "the sage",
+          "hi": "ऋषि"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "thief",
+            "hi": "चोर"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The sage, calmer, palm raised: seven freed within a year (1.93.34-38). NEW pose."
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 24
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "seven-and-one",
+          "x": 0.5,
+          "y": 0.46,
+          "scale": 1.1,
+          "action": "idle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Seven lights bright, one small and dim: the thief, left on earth. NEW prop."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 16
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.35,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "vasu-lights",
+          "x": 0.5,
+          "y": 0.36,
+          "scale": 0.8,
+          "action": "idle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "So they asked Ganga to be their mother, and to drown each one at birth.",
+        "hi": "तो वसुओं ने गंगा से कहा: हमारी माँ बनो, और जन्म लेते ही हमें डुबो दो।"
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "The eight lights above Ganga on the night river; she agrees (1.91.14-19)."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 24
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.5,
+          "color": "#D6F4FF"
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "rising-lights",
+          "x": 0.5,
+          "y": 0.55,
+          "scale": 1.2,
+          "action": "ascend"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "Seven were freed. The eighth, the thief, was the son the king had saved.",
+        "hi": "सात मुक्त हो गए। आठवाँ वही चोर था, जिसे राजा ने बचाया।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "eighth",
+            "hi": "आठवाँ"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Seven lights rise into the sky, freed (1.93.41)."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 14
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.2,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "holding-light",
+          "x": 0.5,
+          "y": 0.9,
+          "scale": 1.15,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "One small light left, in Ganga's arms. NEW pose."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "holding-light",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": false,
+          "action": "step-forward"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "Ganga took him away. Years later, she brought him back, grown.",
+        "hi": "गंगा उसे ले गईं। बरसों बाद, उसे बड़ा करके लौटा गईं।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "Years",
+            "hi": "बरसों"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Ganga goes into the river, the light in her arms."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.4,
+          "y": 0.6,
+          "r": 0.25,
+          "color": "#B8F0FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.24,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "bhishma",
+          "pose": "standing-bow",
+          "x": 0.5,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "arrow-wall",
+          "x": 0.7,
+          "y": 0.74,
+          "scale": 1.1,
+          "action": "still"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "She brings him back grown, a young archer; a wall of arrows across the calm river shows his skill (1.94.21-36). NEW prop."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "bhishma",
+          "pose": "vow-hand-raised",
+          "x": 0.5,
+          "y": 0.9,
+          "scale": 1.05,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "To win his father a bride, he swore never to marry. The gods rained flowers, and named him Bhishma.",
+        "hi": "पिता के विवाह के लिए, उन्होंने आजीवन ब्रह्मचर्य की प्रतिज्ञा ली। देवताओं ने फूल बरसाए, और नाम दिया: भीष्म।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "gods",
+            "hi": "देवताओं"
+          },
+          "do": "hard-cut-to",
+          "target": "s11b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The young prince in white, hand raised, swearing (1.94.86-88)."
+    },
+    {
+      "id": "s11b",
+      "beat": 11,
+      "type": "character",
+      "background": "hastinapura-palace",
+      "backgroundVariant": "dawn",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.35,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.28,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "bhishma",
+          "pose": "vow-hand-raised",
+          "x": 0.5,
+          "y": 1.0,
+          "scale": 1.4,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "flower-rain",
+          "x": 0.5,
+          "y": 0.3,
+          "scale": 1.2,
+          "action": "descend"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Bhishma",
+        "hi": "भीष्म",
+        "style": "name-tag"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Flowers fall from the sky; they name him Bhishma (1.94.90). NEW prop."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "banyan-road",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        }
+      ],
+      "characters": [
+        {
+          "id": "bhishma",
+          "pose": "bow-still",
+          "x": 0.5,
+          "y": 0.84,
+          "scale": 0.75,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.5,
+          "y": 0.22,
+          "scale": 0.7,
+          "action": "stamp-in"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 1.03
+      },
+      "narration": {
+        "en": "The curse had said it first: a long life, and no children.",
+        "hi": "शाप ने पहले ही कह दिया था: लंबी उम्र, और कोई संतान नहीं।"
+      },
+      "onScreenText": {
+        "en": "CURSED",
+        "hi": "शाप",
+        "style": "stamp-gold"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "curse",
+            "hi": "शाप"
+          },
+          "do": "stamp-next",
+          "target": "shaap-stamp"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "onWord": {
+            "en": "curse",
+            "hi": "शाप"
+          },
+          "volume": 0.8,
+          "offset": 0
+        },
+        {
+          "id": "wind-desolate",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "music": 0.7,
+      "transition": "cut",
+      "notes": "Old Bhishma, alone, small, on an empty road; the stamp lands on \"curse\"."
+    },
+    {
+      "id": "s13",
+      "beat": 13,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "standing-bow",
+          "x": 0.5,
+          "y": 0.82,
+          "scale": 1.05,
+          "flip": false,
+          "action": "still",
+          "expression": "worried"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Next on Shraap: why the Vasus cursed Arjuna to fall to his own son.",
+        "hi": "शाप में आगे: अर्जुन, जिसे अपने ही बेटे के हाथों गिरने का शाप मिला।"
+      },
+      "onScreenText": {
+        "en": "Arjuna",
+        "hi": "अर्जुन",
+        "style": "name-tag",
+        "sub": {
+          "en": "next, on Shraap",
+          "hi": "आगे, शाप में"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "onWord": {
+            "en": "Arjuna",
+            "hi": "अर्जुन"
+          },
+          "volume": 0.6,
+          "offset": 0
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "Tease: Arjuna (the Vasus' curse; Ashvamedhika 14.82)."
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "ganga",
+        "status": "new",
+        "poses": {
+          "rising": "library",
+          "holding-light": "new"
+        }
+      },
+      {
+        "id": "shantanu",
+        "status": "new",
+        "poses": {
+          "hunting": "library",
+          "grieving": "new",
+          "stopping": "new"
+        }
+      },
+      {
+        "id": "vasishtha",
+        "status": "new",
+        "poses": {
+          "cursing": "new",
+          "palm-raised": "new"
+        }
+      },
+      {
+        "id": "bhishma",
+        "status": "library",
+        "poses": {
+          "standing-bow": "library",
+          "vow-hand-raised": "library",
+          "bow-still": "library"
+        }
+      },
+      {
+        "id": "arjuna",
+        "status": "library",
+        "poses": {
+          "standing-bow": "library"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "yamuna-bank",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "hermitage",
+        "status": "library"
+      },
+      {
+        "id": "hastinapura-palace",
+        "status": "library"
+      },
+      {
+        "id": "banyan-road",
+        "status": "library"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "shaap-stamp",
+        "status": "library"
+      },
+      {
+        "id": "river-lamp",
+        "status": "new"
+      },
+      {
+        "id": "vasu-lights",
+        "status": "library"
+      },
+      {
+        "id": "homa-cow",
+        "status": "library"
+      },
+      {
+        "id": "seven-and-one",
+        "status": "new"
+      },
+      {
+        "id": "rising-lights",
+        "status": "library"
+      },
+      {
+        "id": "arrow-wall",
+        "status": "new"
+      },
+      {
+        "id": "flower-rain",
+        "status": "new"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
