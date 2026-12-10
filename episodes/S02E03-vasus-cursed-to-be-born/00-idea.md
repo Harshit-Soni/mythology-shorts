@@ -7,7 +7,7 @@
 - **Created:** 2026-12-10
 
 ## Status
-- [ ] 1 Research (verified by me)
+- [ ] 1 Research (verified by me): written 2026-12-10, 22 rows; to verify
 - [ ] 2 Script (read aloud, EN + HI)
 - [ ] 3 Storyboard
 - [ ] 4 Assets
