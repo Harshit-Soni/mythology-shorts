@@ -11,8 +11,8 @@
 - [ ] 2 Script (read aloud, EN + HI): v1 written 2026-12-10
 - [x] 3 Storyboard: 2026-12-10, 24 shots
 - [x] 4 Assets: 2026-12-10, made in code and filed
-- [ ] 4b Silent preview (approved by me before any voice credits): rendered 2026-12-10 (EN ≈ 94 s, HI ≈ 83 s estimated); waiting for approval
-- [ ] 5 Voice
+- [x] 4b Silent preview: approved 2026-12-10
+- [ ] 5 Voice: waiting for ElevenLabs credits (720 left, 2,573 needed; prompts in 05-voice-direction.md)
 - [ ] 6 Render (watched on phone, sound on + off)
 - [ ] 7 Published (links in INDEX.md)
 - [ ] 8 Reviewed (7 days after upload)
