@@ -1,0 +1,32 @@
+{
+  "id": "ulupi",
+  "divine": false,
+  "name": {
+    "en": "Ulupi",
+    "hi": "उलूपी"
+  },
+  "role": "A Naga princess, daughter of Kauravya; Arjuna's wife",
+  "look": "The women's build in teal and jade with gold; a five-hooded serpent crown behind her head; jade jewels.",
+  "sourceNotes": "MBh CE 1.206.13-34; 14.78.8-12; 14.81-82.",
+  "poses": [
+    "rising",
+    "holding-jewel",
+    "speaking"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E04"
+  ],
+  "files": {
+    "holding-jewel": "holding-jewel.svg",
+    "rising": "rising.svg",
+    "speaking": "speaking.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "rising": "right",
+    "holding-jewel": "right",
+    "speaking": "right"
+  },
+  "notes": "Made in code by episodes/S02E04-vasus-curse-arjuna/svg/make-cast.py. Mirror with flip."
+}

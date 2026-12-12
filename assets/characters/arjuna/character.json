@@ -14,7 +14,11 @@
     "kneeling-folded-hands",
     "dance-step",
     "blessing",
-    "drawing-bow"
+    "drawing-bow",
+    "struck",
+    "pointing",
+    "lying",
+    "sitting-up"
   ],
   "expressions": [
     "calm",
@@ -29,19 +33,24 @@
     "S01E02",
     "S01E03",
     "S01E04",
-    "S01E05"
+    "S01E05",
+    "S02E04"
   ],
   "files": {
-    "standing-bow": "standing-bow.svg",
-    "standing-bow__awed": "standing-bow__awed.svg",
-    "standing-bow__worried": "standing-bow__worried.svg",
+    "blessing": "blessing.svg",
     "bowing-eyes-closed": "bowing-eyes-closed.svg",
+    "dance-step": "dance-step.svg",
+    "drawing-bow": "drawing-bow.svg",
     "kneeling-folded-hands": "kneeling-folded-hands.svg",
     "kneeling-folded-hands__eyes-closed": "kneeling-folded-hands__eyes-closed.svg",
     "kneeling-folded-hands__shocked": "kneeling-folded-hands__shocked.svg",
-    "dance-step": "dance-step.svg",
-    "blessing": "blessing.svg",
-    "drawing-bow": "drawing-bow.svg"
+    "lying": "lying.svg",
+    "pointing": "pointing.svg",
+    "sitting-up": "sitting-up.svg",
+    "standing-bow": "standing-bow.svg",
+    "standing-bow__awed": "standing-bow__awed.svg",
+    "standing-bow__worried": "standing-bow__worried.svg",
+    "struck": "struck.svg"
   },
   "facing": "per pose, see facingByPose (ear rule)",
   "facingByPose": {
@@ -50,7 +59,11 @@
     "kneeling-folded-hands": "right",
     "dance-step": "right",
     "blessing": "right",
-    "drawing-bow": "right"
+    "drawing-bow": "right",
+    "struck": "right",
+    "pointing": "right",
+    "lying": "right (lying, head at the left)",
+    "sitting-up": "right"
   },
-  "notes": "Made in code by episodes/S01E03-urvashi-curses-arjuna/svg/make-cast.py from the pandu rig (the women via S01E02 make-concepts.py). All poses face right; mirror with flip."
+  "notes": "Made in code by episodes/S01E03-urvashi-curses-arjuna/svg/make-cast.py from the pandu rig (the women via S01E02 make-concepts.py). All poses face right; mirror with flip. S02E04 poses (struck, pointing, lying, sitting-up) by episodes/S02E04-vasus-curse-arjuna/svg/make-cast.py."
 }

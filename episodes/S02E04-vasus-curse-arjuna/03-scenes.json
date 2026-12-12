@@ -217,7 +217,7 @@
           "y": 0.9,
           "scale": 1.2,
           "flip": true,
-          "action": "fall"
+          "action": "still"
         }
       ],
       "props": [],
@@ -796,7 +796,7 @@
           "y": 0.9,
           "scale": 1.2,
           "flip": true,
-          "action": "fall"
+          "action": "still"
         }
       ],
       "props": [],
@@ -853,10 +853,10 @@
         {
           "id": "arjuna",
           "pose": "lying",
-          "x": 0.64,
-          "y": 0.86,
-          "scale": 0.85,
-          "flip": true,
+          "x": 0.62,
+          "y": 0.88,
+          "scale": 1.35,
+          "flip": false,
           "action": "still"
         }
       ],
@@ -1310,9 +1310,9 @@
         {
           "type": "glow",
           "x": 0.5,
-          "y": 0.76,
-          "r": 0.36,
-          "color": "#8A1C1C",
+          "y": 0.6,
+          "r": 0.3,
+          "color": "#B02A1E",
           "pulse": true
         }
       ],
@@ -1544,35 +1544,35 @@
     "characters": [
       {
         "id": "babruvahana",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "drawing-bow": "new",
-          "standing": "new",
-          "greeting-gifts": "new",
-          "kneeling-weeping": "new",
-          "bowing": "new"
+          "drawing-bow": "library",
+          "standing": "library",
+          "greeting-gifts": "library",
+          "kneeling-weeping": "library",
+          "bowing": "library"
         }
       },
       {
         "id": "arjuna",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "struck": "new",
+          "struck": "library",
           "standing-bow": "library",
-          "pointing": "new",
+          "pointing": "library",
           "drawing-bow": "library",
-          "lying": "new",
-          "sitting-up": "new",
+          "lying": "library",
+          "sitting-up": "library",
           "blessing": "library"
         }
       },
       {
         "id": "ulupi",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "holding-jewel": "new",
-          "rising": "new",
-          "speaking": "new"
+          "holding-jewel": "library",
+          "rising": "library",
+          "speaking": "library"
         }
       },
       {
@@ -1598,9 +1598,9 @@
       },
       {
         "id": "yayati",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "old-reaching": "new"
+          "old-reaching": "library"
         }
       }
     ],
@@ -1645,11 +1645,11 @@
       },
       {
         "id": "yajna-horse",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "naga-mani",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "vasu-lights",

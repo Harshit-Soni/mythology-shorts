@@ -1,0 +1,26 @@
+{
+  "id": "yayati",
+  "divine": false,
+  "name": {
+    "en": "Yayati",
+    "hi": "ययाति"
+  },
+  "role": "The king Shukracharya cursed with sudden old age",
+  "look": "The sage rig as an old king: white hair and beard, a gold crown, royal blue and gold.",
+  "sourceNotes": "MBh CE 1.78.30-40; 1.79.",
+  "poses": [
+    "old-reaching"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E04"
+  ],
+  "files": {
+    "old-reaching": "old-reaching.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "old-reaching": "right"
+  },
+  "notes": "Made in code by episodes/S02E04-vasus-curse-arjuna/svg/make-cast.py. Mirror with flip."
+}

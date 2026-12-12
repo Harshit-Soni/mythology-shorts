@@ -1,0 +1,41 @@
+{
+  "id": "babruvahana",
+  "divine": false,
+  "name": {
+    "en": "Babruvahana",
+    "hi": "बभ्रुवाहन"
+  },
+  "role": "Arjuna's son by Chitrangada; king of Manipura",
+  "look": "The pandu rig in Arjuna's colouring, a shade lighter; forest green and gold; a smaller crown; a little smaller than Arjuna.",
+  "sourceNotes": "MBh CE 1.209.24; 14.78-82.",
+  "poses": [
+    "standing",
+    "drawing-bow",
+    "greeting-gifts",
+    "kneeling-weeping",
+    "bowing"
+  ],
+  "expressions": [
+    "resolute"
+  ],
+  "appearsIn": [
+    "S02E04"
+  ],
+  "files": {
+    "bowing": "bowing.svg",
+    "drawing-bow": "drawing-bow.svg",
+    "greeting-gifts": "greeting-gifts.svg",
+    "kneeling-weeping": "kneeling-weeping.svg",
+    "standing": "standing.svg",
+    "standing__resolute": "standing__resolute.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "standing": "right",
+    "drawing-bow": "right",
+    "greeting-gifts": "right",
+    "kneeling-weeping": "right",
+    "bowing": "right"
+  },
+  "notes": "Made in code by episodes/S02E04-vasus-curse-arjuna/svg/make-cast.py. Mirror with flip."
+}
