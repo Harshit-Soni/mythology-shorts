@@ -1,4 +1,4 @@
-# S02E04: The Son Who Killed Arjuna
+# S02E04: The Son Who Shot Arjuna
 
 - **Series:** S02 Shraap, Season 2 (episode 4)
 - **Idea (one line):** After the war, Arjuna rides into a son's kingdom, and that son, young King Babruvahana, shoots him dead. It was arranged by Ulupi, Arjuna's own wife, to save him: for killing Bhishma unfairly, the Vasus (Bhishma's brothers) had cursed Arjuna, and falling to his own son was the only way free. Then she brings him back with a jewel (Ashvamedhika Parva 14.77–82; the curse at 14.82.8–20).
@@ -9,7 +9,7 @@
 
 ## Status
 - [ ] 1 Research (verified by me): written 2026-12-12, 17 rows; to verify
-- [ ] 2 Script (read aloud, EN + HI)
+- [ ] 2 Script (read aloud, EN + HI): v1 written 2026-12-12
 - [ ] 3 Storyboard
 - [ ] 4 Assets
 - [ ] 4b Silent preview (approved by me before any voice credits)
