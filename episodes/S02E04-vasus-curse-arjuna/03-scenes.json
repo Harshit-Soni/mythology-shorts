@@ -1,85 +1,1665 @@
 {
   "id": "S02E04",
   "title": {
-    "en": "",
-    "hi": ""
+    "en": "The Son Who Shot Arjuna",
+    "hi": "बेटे ने ही अर्जुन को गिराया"
   },
   "format": "short",
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "sourceCredit": {
-    "en": "",
-    "hi": ""
+    "en": "Mahabharata (Ashvamedhika Parva)",
+    "hi": "महाभारत (आश्वमेधिक पर्व)"
+  },
+  "safeZone": {
+    "bottom": 0.2,
+    "right": 0.12
   },
   "grade": {
     "grain": 0.12,
     "vignette": 0.45,
     "shadows": true
   },
+  "sound": {
+    "music": {
+      "id": "mythic-drone",
+      "volume": 0.7,
+      "duckTo": 0.45,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 1.5
+    },
+    "sfxVolume": 0.8
+  },
   "thumbnail": {
-    "scene": "s01",
-    "at": 0.5,
+    "scene": "s01b",
+    "at": 0.3,
     "series": {
-      "en": "Indian Mythology",
-      "hi": "Indian Mythology"
+      "en": "Shraap · Season 2 · Episode 4",
+      "hi": "शाप · सीज़न 2 · भाग 4"
     },
     "title": {
-      "en": "The Son Who Killed Arjuna",
-      "hi": "{{TITLE_HI}}"
+      "en": "The Son Who Shot Arjuna",
+      "hi": "बेटे ने ही अर्जुन को गिराया"
+    },
+    "titleLines": {
+      "en": [
+        "His Own Son",
+        "Shot Him."
+      ],
+      "hi": [
+        "अपने ही बेटे",
+        "का बाण"
+      ]
     }
   },
   "scenes": [
     {
+      "id": "s00",
+      "beat": 0,
+      "type": "title-card",
+      "background": "parchment-card",
+      "characters": [],
+      "props": [
+        {
+          "id": "shaap-stamp",
+          "x": 0.49,
+          "y": 0.43,
+          "scale": 1.25,
+          "action": "stamp-in"
+        }
+      ],
+      "overlay": "folk-art-border",
+      "camera": {
+        "move": "static"
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "fixedDurationSec": 1.0,
+      "onScreenText": {
+        "en": "CURSED IV",
+        "hi": "शाप IV",
+        "style": "stamp-gold",
+        "sub": {
+          "en": "SEASON 2",
+          "hi": "सीज़न 2"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.7
+        },
+        {
+          "id": "stamp-thud",
+          "at": 0.15,
+          "volume": 0.9
+        }
+      ],
+      "transition": "border-wipe",
+      "music": 0.6,
+      "notes": "Shraap series sting: CURSED IV / शाप IV, SEASON 2 / सीज़न 2 under it."
+    },
+    {
       "id": "s01",
       "beat": 1,
       "type": "character",
-      "background": "background-id",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 10
+        },
+        {
+          "type": "glow",
+          "x": 0.38,
+          "y": 0.45,
+          "r": 0.18,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
       "characters": [
         {
-          "id": "character-id",
-          "pose": "standing",
-          "expression": "neutral",
-          "x": 0.5,
-          "y": 0.62,
-          "scale": 1,
+          "id": "babruvahana",
+          "pose": "drawing-bow",
+          "x": 0.34,
+          "y": 0.86,
+          "scale": 1.05,
           "flip": false,
-          "action": "idle"
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "glowing-arrow",
+          "x": 0.62,
+          "y": 0.44,
+          "scale": 0.7,
+          "action": "fly-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.08,
+        "focus": [
+          0.55,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "After the great war, Arjuna was shot down by his own son. His wife had planned it, to save him.",
+        "hi": "महायुद्ध के बाद, अर्जुन को उनके अपने ही बेटे ने बाण से गिरा दिया। ये योजना उनकी पत्नी की थी, उन्हें बचाने के लिए।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "shot",
+            "hi": "गिरा"
+          },
+          "do": "hard-cut-to",
+          "target": "s01b"
+        },
+        {
+          "onWord": {
+            "en": "wife",
+            "hi": "पत्नी"
+          },
+          "do": "hard-cut-to",
+          "target": "s01c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.8,
+      "transition": "cut",
+      "notes": "Hook: a young king looses an arrow of light (14.78.33). NEW character."
+    },
+    {
+      "id": "s01b",
+      "beat": 1,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        },
+        {
+          "type": "glow",
+          "x": 0.46,
+          "y": 0.42,
+          "r": 0.16,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "struck",
+          "x": 0.54,
+          "y": 0.9,
+          "scale": 1.2,
+          "flip": true,
+          "action": "fall"
         }
       ],
       "props": [],
       "camera": {
         "move": "slow-zoom-in",
         "from": 1.0,
-        "to": 1.08
+        "to": 1.05,
+        "focus": [
+          0.54,
+          0.45
+        ]
       },
       "narration": {
         "en": "",
         "hi": ""
       },
       "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "at": 0.1,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Arjuna struck, a gold light at his chest, falling back (no blood). NEW pose. Thumbnail."
+    },
+    {
+      "id": "s01c",
+      "beat": 1,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.55,
+          "r": 0.26,
+          "color": "#7FE0B0",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ulupi",
+          "pose": "holding-jewel",
+          "x": 0.5,
+          "y": 0.88,
+          "scale": 1.1,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ulupi, calm, a glowing jewel in her hands: she planned it, to save him. NEW character."
+    },
+    {
+      "id": "s02",
+      "beat": 2,
+      "type": "character",
+      "background": "gopuram",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "standing-bow",
+          "x": 0.18,
+          "y": 0.86,
+          "scale": 0.85,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "yajna-horse",
+          "x": 0.42,
+          "y": 0.78,
+          "scale": 0.9,
+          "action": "slide-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Arjuna followed his brother's sacred horse into Manipura. Its young king was his son, Babruvahana.",
+        "hi": "अर्जुन बड़े भाई के यज्ञ के घोड़े के पीछे मणिपुर पहुँचे। वहाँ का युवा राजा उनका बेटा था, बभ्रुवाहन।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "young",
+            "hi": "युवा"
+          },
+          "do": "hard-cut-to",
+          "target": "s02b"
+        }
+      ],
       "sfx": [],
       "transition": "cut",
-      "notes": ""
+      "notes": "The sacrificial horse, gold cloth on its back, walks into a southern city; Arjuna behind (14.77.46). NEW prop."
+    },
+    {
+      "id": "s02b",
+      "beat": 2,
+      "type": "character",
+      "background": "gopuram",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "babruvahana",
+          "pose": "standing",
+          "x": 0.5,
+          "y": 0.96,
+          "scale": 1.4,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Babruvahana",
+        "hi": "बभ्रुवाहन",
+        "style": "name-tag",
+        "sub": {
+          "en": "Mahabharata, Ashvamedhika Parva",
+          "hi": "महाभारत, आश्वमेधिक पर्व"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The young king of Manipura, Arjuna's son. NEW character."
+    },
+    {
+      "id": "s03",
+      "beat": 3,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "babruvahana",
+          "pose": "greeting-gifts",
+          "x": 0.3,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "arjuna",
+          "pose": "standing-bow",
+          "x": 0.72,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "The son came out with gifts to welcome him. But Arjuna was angry: \"A warrior fights. Why didn't you?\"",
+        "hi": "बेटा भेंट लेकर स्वागत को आया। पर अर्जुन क्रोधित हुए: \"योद्धा लड़ता है। तुम क्यों नहीं लड़े?\""
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "angry",
+            "hi": "क्रोधित"
+          },
+          "do": "hard-cut-to",
+          "target": "s03b"
+        }
+      ],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The son, head bowed, a tray of gifts; his father faces him (14.78.1). NEW pose."
+    },
+    {
+      "id": "s03b",
+      "beat": 3,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.58,
+          "y": 0.45,
+          "r": 0.2,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "pointing",
+          "x": 0.58,
+          "y": 1.0,
+          "scale": 1.45,
+          "flip": true,
+          "action": "still",
+          "expression": "angry",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "push-in-fast",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.58,
+          0.42
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Close: Arjuna, frowning, pointing: \"Why didn't you fight?\" (14.78.3-7). NEW pose."
+    },
+    {
+      "id": "s04",
+      "beat": 4,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.8,
+          "r": 0.3,
+          "color": "#7FE0B0",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.85,
+          "color": "#CFFFE6"
+        }
+      ],
+      "characters": [
+        {
+          "id": "ulupi",
+          "pose": "rising",
+          "x": 0.5,
+          "y": 0.88,
+          "scale": 1.1,
+          "flip": false,
+          "action": "still",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Then another of Arjuna's wives, Ulupi, a serpent princess, rose from the earth: \"Fight him, my son. It will please him.\"",
+        "hi": "तभी धरती से प्रकट हुईं अर्जुन की एक और पत्नी, नागकन्या उलूपी: \"पुत्र, इनसे युद्ध करो। इससे ये प्रसन्न होंगे।\""
+      },
+      "onScreenText": {
+        "en": "Ulupi",
+        "hi": "उलूपी",
+        "style": "name-tag",
+        "sub": {
+          "en": "a serpent princess",
+          "hi": "नागकन्या"
+        }
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "Fight",
+            "hi": "युद्ध"
+          },
+          "do": "hard-cut-to",
+          "target": "s04b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ulupi rising through the earth in a green-gold glow, serpent crown (14.78.8-12). NEW pose."
+    },
+    {
+      "id": "s04b",
+      "beat": 4,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 4
+        }
+      ],
+      "characters": [
+        {
+          "id": "babruvahana",
+          "pose": "standing",
+          "x": 0.5,
+          "y": 1.0,
+          "scale": 1.45,
+          "flip": false,
+          "action": "still",
+          "expression": "resolute"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Close: the son lifts his head; he will fight (14.78.13)."
+    },
+    {
+      "id": "s05",
+      "beat": 5,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 12
+        }
+      ],
+      "characters": [
+        {
+          "id": "babruvahana",
+          "pose": "drawing-bow",
+          "x": 0.26,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "arjuna",
+          "pose": "drawing-bow",
+          "x": 0.74,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": true,
+          "action": "still",
+          "expression": "calm"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "So they fought, each proud of the other, until the son's arrow struck Arjuna's heart. He fell.",
+        "hi": "पिता-पुत्र लड़े, एक-दूसरे पर गर्व करते हुए। फिर बेटे का बाण अर्जुन के हृदय में लगा, और वो गिर पड़े।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "until",
+            "hi": "फिर"
+          },
+          "do": "hard-cut-to",
+          "target": "s05b"
+        },
+        {
+          "onWord": {
+            "en": "heart",
+            "hi": "हृदय"
+          },
+          "do": "hard-cut-to",
+          "target": "s05c"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "drum-hit",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "Father and son draw on each other, both pleased (14.78.20)."
+    },
+    {
+      "id": "s05b",
+      "beat": 5,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 8
+        }
+      ],
+      "characters": [
+        {
+          "id": "babruvahana",
+          "pose": "drawing-bow",
+          "x": 0.22,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "glowing-arrow",
+          "x": 0.55,
+          "y": 0.48,
+          "scale": 0.8,
+          "action": "fly-right"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.45,
+          0.48
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "The arrow of light leaves the son's bow (14.78.33)."
+    },
+    {
+      "id": "s05c",
+      "beat": 5,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.54,
+          "y": 0.42,
+          "r": 0.18,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "struck",
+          "x": 0.54,
+          "y": 0.9,
+          "scale": 1.2,
+          "flip": true,
+          "action": "fall"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.54,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "at": 0.1,
+          "volume": 0.5
+        }
+      ],
+      "music": 0.4,
+      "transition": "cut",
+      "notes": "Struck in the chest, a burst of gold light; he falls (14.78.34-35)."
+    },
+    {
+      "id": "s06",
+      "beat": 6,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 4
+        }
+      ],
+      "characters": [
+        {
+          "id": "babruvahana",
+          "pose": "kneeling-weeping",
+          "x": 0.3,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still",
+          "speaking": true
+        },
+        {
+          "id": "arjuna",
+          "pose": "lying",
+          "x": 0.64,
+          "y": 0.86,
+          "scale": 0.85,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.45,
+          0.6
+        ]
+      },
+      "narration": {
+        "en": "The son wept: \"I have killed my own father!\"",
+        "hi": "बेटा रो पड़ा: \"मैंने अपने ही पिता को मार डाला!\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "music": 0.4,
+      "transition": "cut",
+      "notes": "The son on his knees, bow dropped, beside his fallen father (14.80.2-8). NEW poses."
+    },
+    {
+      "id": "s07",
+      "beat": 7,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dusk",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.24,
+          "color": "#7FE0B0",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ulupi",
+          "pose": "holding-jewel",
+          "x": 0.5,
+          "y": 0.88,
+          "scale": 1.1,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "narration": {
+        "en": "But Ulupi brought a serpent jewel that wakes the dead. She laid it on his chest, and he rose, as if from sleep.",
+        "hi": "पर उलूपी एक नागमणि लाईं, जो मृतकों को जिला देती है। मणि अर्जुन के सीने पर रखते ही, वो जैसे नींद से जाग उठे।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "chest",
+            "hi": "सीने"
+          },
+          "do": "hard-cut-to",
+          "target": "s07b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "shimmer-descend",
+          "at": 0,
+          "volume": 0.5
+        }
+      ],
+      "transition": "cut",
+      "notes": "Ulupi brings the life-giving jewel (14.81.2, 9)."
+    },
+    {
+      "id": "s07b",
+      "beat": 7,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 0.56,
+          "y": 0.7,
+          "r": 0.2,
+          "color": "#7FE0B0",
+          "pulse": true
+        },
+        {
+          "type": "rays",
+          "x": 0.56,
+          "y": 0.7,
+          "color": "#CFFFE6"
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "sitting-up",
+          "x": 0.56,
+          "y": 0.86,
+          "scale": 1.0,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [
+        {
+          "id": "naga-mani",
+          "x": 0.56,
+          "y": 0.7,
+          "scale": 0.35,
+          "action": "glint"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.56,
+          0.6
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "The jewel on his chest; he sits up as if from sleep (14.81.11-12). NEW pose and prop."
+    },
+    {
+      "id": "s08",
+      "beat": 8,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 4
+        }
+      ],
+      "characters": [
+        {
+          "id": "ulupi",
+          "pose": "speaking",
+          "x": 0.3,
+          "y": 0.88,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "arjuna",
+          "pose": "sitting-up",
+          "x": 0.7,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "Then she told him why. In the war, Arjuna had brought down Bhishma, shooting from behind a warrior Bhishma would not fight.",
+        "hi": "फिर उलूपी ने कारण बताया। युद्ध में अर्जुन ने भीष्म को एक ऐसे योद्धा की आड़ से गिराया था, जिससे भीष्म लड़ते नहीं थे।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "war",
+            "hi": "युद्ध"
+          },
+          "do": "hard-cut-to",
+          "target": "s08b"
+        }
+      ],
+      "sfx": [],
+      "transition": "memory-ripple",
+      "notes": "Ulupi tells him why (14.82.6)."
+    },
+    {
+      "id": "s08b",
+      "beat": 8,
+      "type": "character",
+      "background": "red-sky-plain",
+      "backgroundVariant": "dusk",
+      "light": "fire",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 14
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.2,
+          "color": "#E07A2E",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "arjuna",
+          "pose": "drawing-bow",
+          "x": 0.2,
+          "y": 0.82,
+          "scale": 0.8,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "shikhandi",
+          "pose": "standing-bow",
+          "x": 0.42,
+          "y": 0.82,
+          "scale": 0.85,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "bhishma",
+          "pose": "bow-still",
+          "x": 0.76,
+          "y": 0.81,
+          "scale": 0.9,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Bhishma",
+        "hi": "भीष्म",
+        "style": "name-tag"
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "war-drums",
+          "at": 0,
+          "volume": 0.3
+        }
+      ],
+      "transition": "memory-ripple",
+      "notes": "Flashback: old Bhishma, bow lowered, won't fight the warrior in front; Arjuna shoots from behind him (14.82.8-9; 6.114.55-60)."
+    },
+    {
+      "id": "s09",
+      "beat": 9,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 20
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.38,
+          "r": 0.26,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "vasu-lights",
+          "x": 0.5,
+          "y": 0.4,
+          "scale": 1.0,
+          "action": "idle"
+        },
+        {
+          "id": "shaap-stamp",
+          "x": 0.5,
+          "y": 0.2,
+          "scale": 0.7,
+          "action": "stamp-in"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "So Bhishma's brothers, the gods called Vasus, cursed Arjuna. And Ganga, Bhishma's mother, said: \"So be it.\"",
+        "hi": "तो भीष्म के भाइयों, वसु देवताओं ने, अर्जुन को शाप दिया। और भीष्म की माँ गंगा ने कहा: \"ऐसा ही हो।\""
+      },
+      "onScreenText": {
+        "en": "CURSED",
+        "hi": "शाप",
+        "style": "stamp-gold"
+      },
+      "cues": [
+        {
+          "onWord": {
+            "en": "cursed",
+            "hi": "शाप"
+          },
+          "do": "stamp-next",
+          "target": "shaap-stamp"
+        },
+        {
+          "onWord": {
+            "en": "Ganga",
+            "hi": "गंगा"
+          },
+          "do": "hard-cut-to",
+          "target": "s09b"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "stamp-thud",
+          "onWord": {
+            "en": "cursed",
+            "hi": "शाप"
+          },
+          "volume": 0.9,
+          "offset": 0
+        }
+      ],
+      "transition": "cut",
+      "notes": "Bhishma's brothers, the eight lights (S02E03), over the Ganga at night: the curse (14.82.12-15)."
+    },
+    {
+      "id": "s09b",
+      "beat": 9,
+      "type": "character",
+      "background": "yamuna-bank",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 12
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.25,
+          "color": "#B8F0FF",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ganga",
+          "pose": "rising",
+          "x": 0.5,
+          "y": 0.96,
+          "scale": 1.4,
+          "flip": true,
+          "action": "still",
+          "speaking": true
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": {
+        "en": "Ganga",
+        "hi": "गंगा",
+        "style": "name-tag",
+        "sub": {
+          "en": "Bhishma's mother",
+          "hi": "भीष्म की माँ"
+        }
+      },
+      "cues": [],
+      "sfx": [],
+      "transition": "cut",
+      "notes": "Ganga, grave: \"So be it\" (14.82.15)."
+    },
+    {
+      "id": "s10",
+      "beat": 10,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "night",
+      "light": "night",
+      "fx": [
+        {
+          "type": "stars",
+          "n": 10
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.76,
+          "r": 0.36,
+          "color": "#8A1C1C",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "vasu-lights",
+          "x": 0.5,
+          "y": 0.36,
+          "scale": 0.8,
+          "action": "idle"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-out",
+        "from": 1.0,
+        "to": 1.04
+      },
+      "narration": {
+        "en": "With that curse, he would have gone to hell. But the Vasus gave one way out: his own son would bring him down.",
+        "hi": "उस शाप के साथ अर्जुन नरक जाते। पर वसुओं ने एक रास्ता दिया: उनका अपना बेटा उन्हें गिराएगा।"
+      },
+      "onScreenText": null,
+      "cues": [
+        {
+          "onWord": {
+            "en": "way",
+            "hi": "रास्ता"
+          },
+          "do": "hard-cut-to",
+          "target": "s10b"
+        }
+      ],
+      "sfx": [],
+      "music": 0.6,
+      "transition": "cut",
+      "notes": "A dark red glow below: the hell the curse meant (14.82.10)."
+    },
+    {
+      "id": "s10b",
+      "beat": 10,
+      "type": "character",
+      "background": "heaven-sky",
+      "backgroundVariant": "dawn",
+      "light": "divine",
+      "fx": [
+        {
+          "type": "rays",
+          "x": 0.5,
+          "y": 0.45,
+          "color": "#FFE6B0"
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.45,
+          "r": 0.25,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [],
+      "props": [
+        {
+          "id": "glowing-arrow",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 0.9,
+          "action": "ascend"
+        }
+      ],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.05
+      },
+      "narration": {
+        "en": "",
+        "hi": ""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [
+        {
+          "id": "temple-bells",
+          "at": 0,
+          "volume": 0.4
+        }
+      ],
+      "transition": "cut",
+      "notes": "The son's arrow again, now rising gold: the way out (14.82.18-19)."
+    },
+    {
+      "id": "s11",
+      "beat": 11,
+      "type": "character",
+      "background": "spring-forest",
+      "backgroundVariant": "dawn",
+      "light": "dawn",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        },
+        {
+          "type": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.22,
+          "color": "#E8B53A",
+          "pulse": true
+        }
+      ],
+      "characters": [
+        {
+          "id": "ulupi",
+          "pose": "speaking",
+          "x": 0.2,
+          "y": 0.88,
+          "scale": 0.9,
+          "flip": false,
+          "action": "still",
+          "speaking": true
+        },
+        {
+          "id": "arjuna",
+          "pose": "blessing",
+          "x": 0.48,
+          "y": 0.86,
+          "scale": 0.95,
+          "flip": false,
+          "action": "still"
+        },
+        {
+          "id": "babruvahana",
+          "pose": "bowing",
+          "x": 0.76,
+          "y": 0.86,
+          "scale": 0.9,
+          "flip": true,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.04,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "\"No one could beat you, not even Indra,\" she said. \"But a son is your own self.\"",
+        "hi": "उलूपी बोलीं: \"आपको इंद्र भी नहीं हरा सकते। पर पुत्र तो अपनी ही आत्मा होता है।\""
+      },
+      "onScreenText": null,
+      "cues": [],
+      "sfx": [],
+      "music": 0.9,
+      "transition": "cut",
+      "notes": "Arjuna, risen, a hand on his son's head; the son bows; Ulupi beside them (14.81.13-16; 14.82.20-21)."
+    },
+    {
+      "id": "s12",
+      "beat": 12,
+      "type": "character",
+      "background": "king-court",
+      "backgroundVariant": "dusk",
+      "light": "dusk",
+      "fx": [
+        {
+          "type": "dust",
+          "n": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "yayati",
+          "pose": "old-reaching",
+          "x": 0.5,
+          "y": 0.88,
+          "scale": 1.0,
+          "flip": false,
+          "action": "still"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "move": "slow-zoom-in",
+        "from": 1.0,
+        "to": 1.06,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "narration": {
+        "en": "Next on Shraap: the king cursed to grow old in a day, who asked his sons for their youth.",
+        "hi": "शाप में आगे: वो राजा, जो शाप से अचानक बूढ़ा हुआ, और जिसने बेटों से उनकी जवानी माँगी।"
+      },
+      "onScreenText": {
+        "en": "King Yayati",
+        "hi": "राजा ययाति",
+        "style": "name-tag",
+        "sub": {
+          "en": "next, on Shraap",
+          "hi": "आगे, शाप में"
+        }
+      },
+      "cues": [],
+      "sfx": [
+        {
+          "id": "drum-boom-deep",
+          "onWord": {
+            "en": "king",
+            "hi": "राजा"
+          },
+          "volume": 0.6,
+          "offset": 0
+        }
+      ],
+      "transition": "cut-to-black",
+      "notes": "Tease: King Yayati, suddenly old, a hand out (Adi 1.78.30-40). NEW character."
     }
   ],
   "assets": {
     "characters": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "babruvahana",
+        "status": "new",
+        "poses": {
+          "drawing-bow": "new",
+          "standing": "new",
+          "greeting-gifts": "new",
+          "kneeling-weeping": "new",
+          "bowing": "new"
+        }
+      },
+      {
+        "id": "arjuna",
+        "status": "new",
+        "poses": {
+          "struck": "new",
+          "standing-bow": "library",
+          "pointing": "new",
+          "drawing-bow": "library",
+          "lying": "new",
+          "sitting-up": "new",
+          "blessing": "library"
+        }
+      },
+      {
+        "id": "ulupi",
+        "status": "new",
+        "poses": {
+          "holding-jewel": "new",
+          "rising": "new",
+          "speaking": "new"
+        }
+      },
+      {
+        "id": "shikhandi",
+        "status": "library",
+        "poses": {
+          "standing-bow": "library"
+        }
+      },
+      {
+        "id": "bhishma",
+        "status": "library",
+        "poses": {
+          "bow-still": "library"
+        }
+      },
+      {
+        "id": "ganga",
+        "status": "library",
+        "poses": {
+          "rising": "library"
+        }
+      },
+      {
+        "id": "yayati",
+        "status": "new",
+        "poses": {
+          "old-reaching": "new"
+        }
       }
     ],
     "backgrounds": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "parchment-card",
+        "status": "library"
+      },
+      {
+        "id": "spring-forest",
+        "status": "library"
+      },
+      {
+        "id": "gopuram",
+        "status": "library"
+      },
+      {
+        "id": "red-sky-plain",
+        "status": "library"
+      },
+      {
+        "id": "yamuna-bank",
+        "status": "library"
+      },
+      {
+        "id": "heaven-sky",
+        "status": "library"
+      },
+      {
+        "id": "king-court",
+        "status": "library"
       }
     ],
     "props": [
       {
-        "id": "",
-        "status": "new | library"
+        "id": "shaap-stamp",
+        "status": "library"
+      },
+      {
+        "id": "glowing-arrow",
+        "status": "library"
+      },
+      {
+        "id": "yajna-horse",
+        "status": "new"
+      },
+      {
+        "id": "naga-mani",
+        "status": "new"
+      },
+      {
+        "id": "vasu-lights",
+        "status": "library"
+      }
+    ],
+    "overlays": [
+      {
+        "id": "folk-art-border",
+        "status": "library"
       }
     ]
   }
