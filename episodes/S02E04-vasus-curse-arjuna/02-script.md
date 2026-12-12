@@ -1,5 +1,7 @@
 # Script: S02E04, The Son Who Shot Arjuna
 
+**v1.1 (2026-12-12).** A pasted review, checked against the text: beat 8 restores "a warrior Bhishma would not fight" (the narration had cut it while the sensitivity note still promised it); beat 4 "another of Arjuna's wives" (no other wife is named, so "other" pointed at nobody); Hindi beat 2 without the commas; Hindi beat 5 shorter; Hindi beats 4 and 7 trimmed (−3) to pay for beat 8; Hindi beat 7 says "मणि" rather than "उसे" (the review called "रखा" a gender error; it isn't, since a को-marked object takes the masculine, but "उसे" could be read as "him", so it's clearer); the HI ready-cut count corrected. Not applied as suggested: cutting Hindi beat 5's "each proud of the other" outright (the English keeps it, and it keeps the fight loving); shortened instead.
+
 **v1 (2026-12-12),** tightened once (EN 241 → 217, HI 249 → 229 words). Written to the lessons from S02E01–E03: open on the outcome; one thread; few names, each explained where it appears; then / so / but between beats; the twist (it saved him) said in the hook and paid off at the end. **The research rows are not yet verified by the owner.**
 
 **Working title changed:** "The Son Who Killed Arjuna" → **"The Son Who Shot Arjuna"**. Ulupi tells the son "this is not Jishnu killed by you" (14.81.4), so the script never says Arjuna was killed, only that he fell; "killed" is said once, as the son's belief (beat 6).
@@ -20,9 +22,9 @@
 
 **Opening:** the Shraap sting, **CURSED IV** with **SEASON 2** under it (**शाप IV / सीज़न 2**), ≈1 s.
 
-**Names (6):** Arjuna, Babruvahana, Ulupi ("a serpent princess"), Bhishma, the Vasus ("Bhishma's brothers, gods"), Ganga ("Bhishma's mother"). Indra once, in a quote. Not named: Chitrangada, Shikhandi ("another warrior, one Bhishma would not fight"), Kauravya (Ulupi's father), Yudhishthira ("his brother").
+**Names (6):** Arjuna, Babruvahana, Ulupi ("a serpent princess"), Bhishma, the Vasus ("Bhishma's brothers, gods"), Ganga ("Bhishma's mother"). Indra once, in a quote. Not named: Chitrangada, Shikhandi ("a warrior Bhishma would not fight"), Kauravya (Ulupi's father), Yudhishthira ("his brother").
 
-**Length:** EN 217 words, HI 229 words. Expect **EN ≈ 83 s, HI ≈ 89 s** (S02E03's real rates); HI just over the 75–85 s band, ready cuts below.
+**Length:** EN 222 words, HI 231 words. Expect **EN ≈ 84 s, HI ≈ 90 s** (S02E03's real rates); HI a little over the 75–85 s band (the ready cuts bring it to ≈ 86 s).
 
 **Sources used:** Mahabharata, critical edition: Ashvamedhika 14.77.46 (beat 2), 14.78 (beats 3–5), 14.80 (beat 6), 14.81 (beat 7), 14.82 (beats 8–11); Bhishma 6.103, 6.114 (beat 8); Adi 1.78 (the tease).
 
@@ -37,43 +39,44 @@
 | 1 (hook) | After the great war, Arjuna was shot down by his own son. His wife had planned it, to save him. | A young king lowering his bow; Arjuna falling back, a gold light where the arrow struck (no blood); gold stamp **CURSED** | 12, 10, 16 |
 | 2 | Arjuna followed his brother's sacred horse into Manipura. Its young king was his son, Babruvahana. | A white horse with a gold cloth crossing into a green hill kingdom; Arjuna behind; tag *Babruvahana* on the young king | 8 |
 | 3 | The son came out with gifts to welcome him. But Arjuna was angry: "A warrior fights. Why didn't you?" | The son, head bowed, a tray of gifts; Arjuna, frowning, pointing | 9 |
-| 4 | Then Arjuna's other wife, Ulupi, a serpent princess, rose from the earth: "Fight him, my son. It will please him." | Ulupi rising from the ground in a green-gold glow, serpent crown; tag *Ulupi* | 10 |
+| 4 | Then another of Arjuna's wives, Ulupi, a serpent princess, rose from the earth: "Fight him, my son. It will please him." | Ulupi rising from the ground in a green-gold glow, serpent crown; tag *Ulupi* | 10 |
 | 5 | So they fought, each proud of the other, until the son's arrow struck Arjuna's heart. He fell. | Arrows crossing; Arjuna smiling; a bright arrow of light; Arjuna falling | 11, 12 |
 | 6 | The son wept: "I have killed my own father!" | The son kneeling, bow dropped, hands over his face | 14 |
 | 7 | But Ulupi brought a serpent jewel that wakes the dead. She laid it on his chest, and he rose, as if from sleep. | A glowing jewel in Ulupi's hands; its light on Arjuna's chest; Arjuna sitting up | 15 |
-| 8 | Then she told him why. In the war, Arjuna had brought down Bhishma, shooting from behind another warrior. | Flashback, red sky: old Bhishma lowering his bow; arrows coming from behind a shielding chariot; tag *Bhishma* | 3 |
+| 8 | Then she told him why. In the war, Arjuna had brought down Bhishma, shooting from behind a warrior Bhishma would not fight. | Flashback, red sky: old Bhishma lowering his bow; arrows coming from behind a shielding chariot; tag *Bhishma* | 3 |
 | 9 | So Bhishma's brothers, the gods called Vasus, cursed Arjuna. And Ganga, Bhishma's mother, said: "So be it." | Eight lights over the river (S02E03's), one dim; Ganga by the river, grave; stamp | 5 |
 | 10 | With that curse, he would have gone to hell. But the Vasus gave one way out: his own son would bring him down. | A dark glow below; the lights turning gold; the son's arrow seen again, now as a light that frees | 6, 7 |
 | 11 | "No one could beat you, not even Indra," she said. "But a son is your own self." | Arjuna, risen, embracing his son; Ulupi beside them, calm | 16 |
 | 12 (tease) | Next on Shraap: the king cursed to grow old in a day, who asked his sons for their youth. | An old king, hand out to a young prince | Adi 1.78.30–40, 1.79 |
 
-**Word count:** 217 · **Read-aloud time:** ≈ 83 s with the sting
+**Word count:** 222 · **Read-aloud time:** ≈ 84 s with the sting
 
 **Ready cuts (EN):**
 - Beat 5: drop *", each proud of the other,"* (−5).
 - Beat 7: drop *", as if from sleep"* (−4).
+- Beat 8: *"a warrior Bhishma would not fight"* → *"another warrior"* (−4).
 
 ## हिंदी
 | Beat | Narration | On-screen |
 |---|---|---|
 | 1 (hook) | महायुद्ध के बाद, अर्जुन को उनके अपने ही बेटे ने बाण से गिरा दिया। ये योजना उनकी पत्नी की थी, उन्हें बचाने के लिए। | Same as EN |
-| 2 | अर्जुन, बड़े भाई के यज्ञ के घोड़े के पीछे, मणिपुर पहुँचे। वहाँ का युवा राजा उनका बेटा था, बभ्रुवाहन। | Same as EN |
+| 2 | अर्जुन बड़े भाई के यज्ञ के घोड़े के पीछे मणिपुर पहुँचे। वहाँ का युवा राजा उनका बेटा था, बभ्रुवाहन। | Same as EN |
 | 3 | बेटा भेंट लेकर स्वागत को आया। पर अर्जुन क्रोधित हुए: "योद्धा लड़ता है। तुम क्यों नहीं लड़े?" | Same as EN |
-| 4 | तभी धरती से प्रकट हुईं अर्जुन की दूसरी पत्नी, नागकन्या उलूपी: "पुत्र, इनसे युद्ध करो। इसी में इनकी प्रसन्नता है।" | Same as EN |
-| 5 | पिता-पुत्र लड़े, और दोनों को एक-दूसरे पर गर्व था। फिर बेटे का बाण अर्जुन के हृदय में लगा, और वो गिर पड़े। | Same as EN |
+| 4 | तभी धरती से प्रकट हुईं अर्जुन की एक और पत्नी, नागकन्या उलूपी: "पुत्र, इनसे युद्ध करो। इससे ये प्रसन्न होंगे।" | Same as EN |
+| 5 | पिता-पुत्र लड़े, एक-दूसरे पर गर्व करते हुए। फिर बेटे का बाण अर्जुन के हृदय में लगा, और वो गिर पड़े। | Same as EN |
 | 6 | बेटा रो पड़ा: "मैंने अपने ही पिता को मार डाला!" | Same as EN |
-| 7 | पर उलूपी एक नागमणि लाईं, जो मृतकों को जीवित कर देती है। उसे अर्जुन के सीने पर रखा, और वो जैसे नींद से जाग उठे। | Same as EN |
-| 8 | फिर उलूपी ने कारण बताया। युद्ध में अर्जुन ने भीष्म को दूसरे योद्धा की आड़ से गिराया था। | Same as EN |
+| 7 | पर उलूपी एक नागमणि लाईं, जो मृतकों को जिला देती है। मणि अर्जुन के सीने पर रखते ही, वो जैसे नींद से जाग उठे। | Same as EN |
+| 8 | फिर उलूपी ने कारण बताया। युद्ध में अर्जुन ने भीष्म को एक ऐसे योद्धा की आड़ से गिराया था, जिससे भीष्म लड़ते नहीं थे। | Same as EN |
 | 9 | तो भीष्म के भाइयों, वसु देवताओं ने, अर्जुन को शाप दिया। और भीष्म की माँ गंगा ने कहा: "ऐसा ही हो।" | Same as EN |
 | 10 | उस शाप के साथ अर्जुन नरक जाते। पर वसुओं ने एक रास्ता दिया: उनका अपना बेटा उन्हें गिराएगा। | Same as EN |
 | 11 | उलूपी बोलीं: "आपको इंद्र भी नहीं हरा सकते। पर पुत्र तो अपनी ही आत्मा होता है।" | Same as EN |
 | 12 (tease) | शाप में आगे: वो राजा, जो शाप से अचानक बूढ़ा हुआ, और जिसने बेटों से उनकी जवानी माँगी। | Same as EN |
 
-**Word count:** 229 · **Read-aloud time:** ≈ 89 s with the sting
+**Word count:** 231 · **Read-aloud time:** ≈ 90 s with the sting
 
 **Ready cuts (HI):**
-- Beat 5: drop *"और दोनों को एक-दूसरे पर गर्व था।"* (−8).
-- Beat 7: *"और वो जैसे नींद से जाग उठे"* → *"और वो जाग उठे"* (−3).
+- Beat 5: drop *", एक-दूसरे पर गर्व करते हुए"* (−4).
+- Beat 7: *"वो जैसे नींद से जाग उठे"* → *"वो जाग उठे"* (−3).
 - **Not** beat 1's *"उन्हें बचाने के लिए"*: it is the hook's twist.
 
 ## The hook, and how it's paid off
@@ -103,7 +106,7 @@ Every quote names its speaker: 3 Arjuna; 4 Ulupi; 6 the son; 9 Ganga; 11 Ulupi (
 - **Beat 5:** "both delighted" (*ubhayoḥ prīyamāṇayoḥ*, 14.78.20); "in the heart" (*hr̥di*, 14.78.33); he fell (14.78.35).
 - **Beat 6:** his lament, shortened: "my father, killed by me, his son" (14.80.4, 8). He believes it; the script lets him.
 - **Beat 7:** the *saṁjīvana maṇi* "revives dead Naga lords" (14.81.2, 9); placed on his chest (14.81.10–11); "rose as if from sleep" (*suptotthita iva*, 14.81.12).
-- **Beat 8:** "Shooting from behind another warrior" (v1 also said "one Bhishma would not fight"; cut for length). Ulupi: "Bhishma was killed by you unrighteously… not fighting you, but engaged with Shikhandi; sheltering behind him, you killed him" (14.82.8–9). The reason Bhishma wouldn't fight Shikhandi (born a woman, 6.103.73–78) is left for the replies.
+- **Beat 8:** "a warrior Bhishma would not fight" (v1.1: restored; it says why shooting from behind him was unfair): Bhishma refused to fight Shikhandi (6.103.73–78; 6.114.32). Ulupi: "Bhishma was killed by you unrighteously… not fighting you, but engaged with Shikhandi; sheltering behind him, you killed him" (14.82.8–9). The reason Bhishma wouldn't fight Shikhandi (born a woman, 6.103.73–78) is left for the replies.
 - **Beat 9:** the Vasus at the Ganga's bank: "we will join Arjuna to a curse"; Ganga: "so be it" (14.82.12–15). The Vasus are Bhishma's brothers (Adi 1.93, S02E03); "gods" for *devā vasavaḥ* (14.82.13).
 - **Beat 10:** "you would surely have fallen into hell" (14.82.10); the Vasus gave the way out when Ulupi's father begged them again and again (cut for length, said in the replies): his son, the young lord of Manipura, will bring him down with arrows, and he will be freed (14.82.16–19). "Would have gone to hell" = if he died without atoning (14.82.10).
 - **Beat 11:** "Not even the king of the gods could defeat you in battle. But the son is said to be one's own self; so you were defeated by him" (14.82.20–21). Arjuna's answer, "All you did pleases me" (14.82.22), cut for length.
@@ -112,6 +115,6 @@ Every quote names its speaker: 3 Arjuna; 4 Ulupi; 6 the son; 9 Ganga; 11 Ulupi (
 ## Sensitivity
 - **Beat 5:** the arrow as a streak of light, no blood; Arjuna falls back, not shown dead on the ground for long.
 - **Beat 6:** grief, not horror.
-- **Beat 8:** say "another warrior, one Bhishma would not fight"; nothing about Shikhandi's gender.
+- **Beat 8:** "a warrior Bhishma would not fight" / "जिससे भीष्म लड़ते नहीं थे"; nothing about Shikhandi's gender.
 - **Ulupi:** calm and loving, never scheming. **Babruvahana:** a dutiful son.
 - **Hindi:** respectful forms for every adult (अर्जुन, उलूपी, भीष्म, गंगा); the son speaks to his father as "पिता".
