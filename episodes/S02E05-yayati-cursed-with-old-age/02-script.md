@@ -2,6 +2,10 @@
 
 **v1 (2026-12-15).** Written to the lessons from S02E01–E04: open on the outcome; one thread; few names, each explained where it appears; then / so / but between beats; the way out inside the curse. As the **season finale** it ends by closing Season 2 instead of a "Next on Shraap" tease (beat 12). **The research rows are not yet verified by the owner.**
 
+**v1.1 (2026-12-15).** A pasted review, checked against the text: its points on beats 6, 8, 10 and 11 confirm what the script already says (1.78.38–41, 1.79.7, 1.80.10–24, 1.80.26–27, 1.163.23); no narration changed. Added from it: the voice note below.
+
+**Voice note:** a clear half-second pause in beat 12 before "This was Shraap, Season 2." / "ये था शाप का सीज़न 2।" (a tag in the voice prompt, never in the narration cells).
+
 **Spine (one thread):**
 1. A king grew old in a moment, and asked his sons for their youth.
 2. Who: Yayati; the warning about Sharmishtha.
