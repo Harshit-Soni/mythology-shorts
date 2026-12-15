@@ -41,7 +41,7 @@
   - **A thousand years:** the length of the exchange (1.79.4, 1.80.7).
   - **Two tellings in the Adi:** the short one (1.70.29–46) doesn't mention Shukra's reason or the sons' curses; the long one (1.71–80) does.
 - **Puranic:** the **Bhagavata Purana** (9.18–19) tells the same story and gives the desire verse (9.19.14); its commentary on 10.45.13 says that because of Yayati's curse no Yadu sits on the throne, which is why Krishna crowns Ugrasena instead ([vedabase](https://vedabase.io/en/library/sb/10/45/13/)). The **Matsya Purana** also has the verse ([vedapath](https://vedapath.app/en/matsya-purana/yayatis-rule-the-limits-of-desire-and-purus-coronation/10)).
-- **Later or popular retellings:** V. S. Khandekar's Marathi novel *Yayati* (1959, Jnanpith Award) and Girish Karnad's play *Yayati* (1961) retell it freely ( for their details; don't name them as sources).
+- **Later or popular retellings:** V. S. Khandekar's Marathi novel *Yayati* (1959, Jnanpith Award) and Girish Karnad's play *Yayati* (1961) retell it freely (`UNSOURCED` for their details; don't name them as sources).
 
 ## Sensitivity
 - **Sharmishtha and Yayati:** keep it plain ("secretly fathered sons with Sharmishtha, his queen's servant"); nothing sensual.
