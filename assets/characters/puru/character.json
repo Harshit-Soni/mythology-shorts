@@ -1,0 +1,29 @@
+{
+  "id": "puru",
+  "divine": false,
+  "name": {
+    "en": "Puru",
+    "hi": "पुरु"
+  },
+  "role": "Yayati's youngest son; ancestor of the Kurus",
+  "look": "The pandu rig, cream and gold, a small crown, a little smaller than his brothers.",
+  "sourceNotes": "MBh CE 1.79.24-30; 1.80.",
+  "poses": [
+    "offering",
+    "kneeling"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E05"
+  ],
+  "files": {
+    "kneeling": "kneeling.svg",
+    "offering": "offering.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "offering": "right",
+    "kneeling": "right"
+  },
+  "notes": "Made in code by episodes/S02E05-yayati-cursed-with-old-age/svg/make-cast.py. Mirror with flip."
+}

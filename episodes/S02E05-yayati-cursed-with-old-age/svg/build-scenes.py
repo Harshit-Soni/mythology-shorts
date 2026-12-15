@@ -89,7 +89,7 @@ scenes = [sting,
    text=tag('Shukracharya', 'शुक्राचार्य', "his wife's father", 'उनके ससुर'), cam=zoom(1.0, 1.05, [0.5, 0.45]),
    notes='The sage, a finger raised: "never call her to your bed" (1.76.34).'),
  # 3 he broke it; three sons
- S('s03', 3, SF, variant='night', light='night', narr=N(3), fx=[stars(18), glow(0.5, 0.62, 0.2, GOLD)], props=[P('three-lamps', 0.5, 0.66, 1.0, 'idle')],
+ S('s03', 3, SF, variant='night', light='night', narr=N(3), fx=[stars(18), glow(0.5, 0.52, 0.24, GOLD)], props=[P('three-lamps', 0.5, 0.58, 1.5, 'idle')],
    cam=zoom(1.0, 1.05, [0.5, 0.6]), music=0.6, notes='A garden at night; three small lamps glowing: the three sons (1.77.26, 1.78.10). NEW prop. Never figures in bed.'),
  # 4 his wife runs to her father; the curse
  S('s04', 4, HM, variant='dusk', light='dusk', narr=N(4), fx=[dust(4)], chars=[C('devayani', 'weeping', 0.30, 0.80, 0.95, action='still'), SK('warning', 0.72, 0.80, 1.0, flip=True)],
@@ -102,7 +102,7 @@ scenes = [sting,
    cam=zoom(1.0, 1.07, [0.5, 0.45], move='push-in-fast'), music=0.6, notes='The king, white-haired and stooped (1.78.36).'),
  # 6 the way out
  S('s06', 6, HM, variant='dusk', light='dusk', narr=N(6), fx=[dust(4), glow(0.66, 0.5, 0.2, GOLD)],
-   chars=[YA('old-kneeling', 0.30, 0.80, 0.95), SK('warning', 0.72, 0.80, 1.0, flip=True, speaking=True)],
+   chars=[YA('old-pleading', 0.30, 0.80, 0.95), SK('warning', 0.72, 0.80, 1.0, flip=True, speaking=True)],
    cam=zoom(1.0, 1.04), cues=[cut('son', 'बेटे', 's06b')], notes='The old king kneeling; the sage, calmer, gives a way out (1.78.37-41). NEW pose.'),
  S('s06b', 6, KC, variant='dusk', light='divine', fx=[dust(4), glow(0.5, 0.42, 0.26, GOLD), rays(0.5, 0.42)],
    cam=zoom(1.0, 1.08, [0.5, 0.42]), notes='The empty throne, lit: the son who takes it will be king (1.78.41).'),

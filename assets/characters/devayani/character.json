@@ -1,0 +1,26 @@
+{
+  "id": "devayani",
+  "divine": false,
+  "name": {
+    "en": "Devayani",
+    "hi": "देवयानी"
+  },
+  "role": "Shukracharya's daughter; Yayati's queen",
+  "look": "The women's build in rose and gold, a gold diadem.",
+  "sourceNotes": "MBh CE 1.71-80.",
+  "poses": [
+    "weeping"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E05"
+  ],
+  "files": {
+    "weeping": "weeping.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "weeping": "right"
+  },
+  "notes": "Made in code by episodes/S02E05-yayati-cursed-with-old-age/svg/make-cast.py. Mirror with flip."
+}

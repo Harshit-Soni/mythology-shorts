@@ -6,21 +6,37 @@
     "hi": "ययाति"
   },
   "role": "The king Shukracharya cursed with sudden old age",
-  "look": "The sage rig as an old king: white hair and beard, a gold crown, royal blue and gold.",
+  "look": "Young: the pandu rig in royal blue and gold, a tall crown, a moustache. Old: the sage rig as an old king, white hair and beard, a gold crown, royal blue and gold.",
   "sourceNotes": "MBh CE 1.78.30-40; 1.79.",
   "poses": [
-    "old-reaching"
+    "old-reaching",
+    "young-standing",
+    "young-crowning",
+    "old-stooped",
+    "old-pleading",
+    "old-pointing"
   ],
   "expressions": [],
   "appearsIn": [
-    "S02E04"
+    "S02E04",
+    "S02E05"
   ],
   "files": {
-    "old-reaching": "old-reaching.svg"
+    "old-pleading": "old-pleading.svg",
+    "old-pointing": "old-pointing.svg",
+    "old-reaching": "old-reaching.svg",
+    "old-stooped": "old-stooped.svg",
+    "young-crowning": "young-crowning.svg",
+    "young-standing": "young-standing.svg"
   },
   "facing": "right",
   "facingByPose": {
-    "old-reaching": "right"
+    "old-reaching": "right",
+    "young-standing": "right",
+    "young-crowning": "right",
+    "old-stooped": "right",
+    "old-pleading": "right",
+    "old-pointing": "right"
   },
-  "notes": "Made in code by episodes/S02E04-vasus-curse-arjuna/svg/make-cast.py. Mirror with flip."
+  "notes": "Made in code by episodes/S02E04-vasus-curse-arjuna/svg/make-cast.py. Mirror with flip. S02E05 poses (young-standing, young-crowning, old-stooped, old-pleading, old-pointing) by episodes/S02E05-yayati-cursed-with-old-age/svg/make-cast.py."
 }

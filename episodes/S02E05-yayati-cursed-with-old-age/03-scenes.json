@@ -399,8 +399,8 @@
         {
           "type": "glow",
           "x": 0.5,
-          "y": 0.62,
-          "r": 0.2,
+          "y": 0.52,
+          "r": 0.24,
           "color": "#E8B53A",
           "pulse": true
         }
@@ -410,8 +410,8 @@
         {
           "id": "three-lamps",
           "x": 0.5,
-          "y": 0.66,
-          "scale": 1.0,
+          "y": 0.58,
+          "scale": 1.5,
           "action": "idle"
         }
       ],
@@ -646,7 +646,7 @@
       "characters": [
         {
           "id": "yayati",
-          "pose": "old-kneeling",
+          "pose": "old-pleading",
           "x": 0.3,
           "y": 0.8,
           "scale": 0.95,
@@ -1357,14 +1357,14 @@
     "characters": [
       {
         "id": "yayati",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "young-standing": "new",
-          "old-stooped": "new",
+          "young-standing": "library",
+          "old-stooped": "library",
           "old-reaching": "library",
-          "old-kneeling": "new",
-          "old-pointing": "new",
-          "young-crowning": "new"
+          "old-pleading": "library",
+          "old-pointing": "library",
+          "young-crowning": "library"
         }
       },
       {
@@ -1377,24 +1377,24 @@
       },
       {
         "id": "devayani",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "weeping": "new"
+          "weeping": "library"
         }
       },
       {
         "id": "yadu",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "refusing": "new"
+          "refusing": "library"
         }
       },
       {
         "id": "puru",
-        "status": "new",
+        "status": "library",
         "poses": {
-          "offering": "new",
-          "kneeling": "new"
+          "offering": "library",
+          "kneeling": "library"
         }
       },
       {
@@ -1459,7 +1459,7 @@
       },
       {
         "id": "three-lamps",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "fallen-crown",
@@ -1467,11 +1467,11 @@
       },
       {
         "id": "three-brothers",
-        "status": "new"
+        "status": "library"
       },
       {
         "id": "two-families-tree",
-        "status": "new"
+        "status": "library"
       }
     ],
     "overlays": [

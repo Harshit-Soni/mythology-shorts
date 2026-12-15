@@ -1,0 +1,26 @@
+{
+  "id": "yadu",
+  "divine": false,
+  "name": {
+    "en": "Yadu",
+    "hi": "यदु"
+  },
+  "role": "Yayati's eldest son; ancestor of the Yadavas",
+  "look": "The pandu rig, saffron and gold, a small crown.",
+  "sourceNotes": "MBh CE 1.79.1-7; 1.80.26.",
+  "poses": [
+    "refusing"
+  ],
+  "expressions": [],
+  "appearsIn": [
+    "S02E05"
+  ],
+  "files": {
+    "refusing": "refusing.svg"
+  },
+  "facing": "right",
+  "facingByPose": {
+    "refusing": "right"
+  },
+  "notes": "Made in code by episodes/S02E05-yayati-cursed-with-old-age/svg/make-cast.py. Mirror with flip."
+}
