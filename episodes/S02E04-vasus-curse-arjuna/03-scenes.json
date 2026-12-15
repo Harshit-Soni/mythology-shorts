@@ -1264,6 +1264,7 @@
           "scale": 1.4,
           "flip": true,
           "action": "still",
+          "expression": "calm",
           "speaking": true
         }
       ],

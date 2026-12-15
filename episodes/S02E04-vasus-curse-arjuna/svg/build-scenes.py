@@ -131,7 +131,7 @@ scenes = [sting,
  S('s09', 9, YB, variant='night', light='night', narr=N(9), fx=[stars(20), glow(0.5, 0.38, 0.26, GOLD)], props=[P('vasu-lights', 0.5, 0.40, 1.0, 'idle'), STAMP(0.20)],
    text=stamp('CURSED', 'शाप'), cam=zoom(1.0, 1.04), cues=[stampcue('cursed', 'शाप'), cut('Ganga', 'गंगा', 's09b')], sfx=[snd('stamp-thud', 'cursed', 'शाप', vol=0.9)],
    notes="Bhishma's brothers, the eight lights (S02E03), over the Ganga at night: the curse (14.82.12-15)."),
- S('s09b', 9, YB, variant='night', light='night', fx=[stars(12), glow(0.5, 0.45, 0.25, AQUA)], chars=[GA('rising', 0.5, 0.96, 1.4, flip=True, speaking=True)],
+ S('s09b', 9, YB, variant='night', light='night', fx=[stars(12), glow(0.5, 0.45, 0.25, AQUA)], chars=[GA('rising', 0.5, 0.96, 1.4, flip=True, expression='calm', speaking=True)],
    text=tag('Ganga', 'गंगा', "Bhishma's mother", 'भीष्म की माँ'), cam=zoom(1.0, 1.04, [0.5, 0.4]), notes='Ganga, grave: "So be it" (14.82.15).'),
  # 10 hell, unless: the son's arrow is the way out
  S('s10', 10, HS, variant='night', light='night', narr=N(10), fx=[stars(10), glow(0.5, 0.60, 0.30, '#B02A1E')], props=[P('vasu-lights', 0.5, 0.36, 0.8, 'idle')],
