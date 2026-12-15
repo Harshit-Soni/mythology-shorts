@@ -1,7 +1,7 @@
 # Series 2: Shraap, Season 2
 **Hindi title:** शाप: सीज़न 2 *(working title)*
 
-**Status (2026-12-15):** S02E01 (Ashwatthama) and S02E02 (Maitreya → Duryodhana's thigh) at 7 Ready to publish (suggested HI Sat 9 / EN Sun 10 Jan, and HI Wed 13 / EN Thu 14 Jan). S02E03 (the Vasus, Ganga and Bhishma) is at 7 too (suggested HI Sat 16 / EN Sun 17 Jan). S02E04 (the Vasus curse Arjuna) is at 7 too (suggested HI Wed 20 / EN Thu 21 Jan); its last line teases King Yayati as S02E05, to confirm. (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
+**Status (2026-12-15):** S02E01 (Ashwatthama) and S02E02 (Maitreya → Duryodhana's thigh) at 7 Ready to publish (suggested HI Sat 9 / EN Sun 10 Jan, and HI Wed 13 / EN Thu 14 Jan). S02E03 (the Vasus, Ganga and Bhishma) is at 7 too (suggested HI Sat 16 / EN Sun 17 Jan). S02E04 (the Vasus curse Arjuna) is at 7 too (suggested HI Wed 20 / EN Thu 21 Jan); its last line teases King Yayati as S02E05. **S02E05 (Yayati) is the season finale** (owner, 2026-12-15): Season 2 has five episodes. (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
 
 ## The promise S1 made
 S01E08's last line, in both languages, on a **SEASON 2** stamp over Ashwatthama's silhouette:
