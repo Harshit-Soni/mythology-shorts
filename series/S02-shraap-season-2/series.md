@@ -1,7 +1,7 @@
 # Series 2: Shraap, Season 2
 **Hindi title:** शाप: सीज़न 2 *(working title)*
 
-**Status (2026-12-15):** S02E01 (Ashwatthama) and S02E02 (Maitreya → Duryodhana's thigh) at 7 Ready to publish (suggested HI Sat 9 / EN Sun 10 Jan, and HI Wed 13 / EN Thu 14 Jan). S02E03 (the Vasus, Ganga and Bhishma) is at 7 too (suggested HI Sat 16 / EN Sun 17 Jan). S02E04 (the Vasus curse Arjuna) is at 7 too (suggested HI Wed 20 / EN Thu 21 Jan); its last line teases King Yayati as S02E05. **S02E05 (Yayati) is the season finale** (owner, 2026-12-15): Season 2 has five episodes. (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
+**Status (2026-12-15): Season 2 complete (five episodes, all at 7 Ready to publish).** S02E01 (Ashwatthama) and S02E02 (Maitreya → Duryodhana's thigh) at 7 Ready to publish (suggested HI Sat 9 / EN Sun 10 Jan, and HI Wed 13 / EN Thu 14 Jan). S02E03 (the Vasus, Ganga and Bhishma) is at 7 too (suggested HI Sat 16 / EN Sun 17 Jan). S02E04 (the Vasus curse Arjuna) is at 7 too (suggested HI Wed 20 / EN Thu 21 Jan); its last line teases King Yayati as S02E05. **S02E05 (Yayati) is the season finale** (owner, 2026-12-15): Season 2 has five episodes. S02E05 is at 7 too (suggested HI Sat 23 / EN Sun 24 Jan); it closes the season ("This was Shraap, Season 2") with no tease. (`episodes/S02E01-ashwatthama-cursed-to-wander/`). S03E07 (Vyasa) also ends by promising Ashwatthama "next, on Shraap". Season 1 (`series/S01-curses-of-the-mahabharata/`) ends on a promise, and **Season 2 must open with it**.
 
 ## The promise S1 made
 S01E08's last line, in both languages, on a **SEASON 2** stamp over Ashwatthama's silhouette:
@@ -61,3 +61,14 @@ So **S02E01 is Ashwatthama**.
 | 1 | **Sarama → Janamejaya**: the epic's first curse | Links to E07's snake sacrifice | ★★★ |
 
 A natural Season 2 shape: open on Ashwatthama (the war's last night), then go back to the beginnings (Vasus, Yayati, Sarama), and close on a chain that pays off, like S1 closed on Krishna.
+
+## Season 2 as made (2026-12-15)
+| # | Episode | Curse | EN / HI length | Suggested slots (IST) |
+|---|---|---|---|---|
+| 1 | The Warrior Cursed to Wander | Krishna → Ashwatthama | 72.3 / 78.5 s | HI Sat 9 Jan · EN Sun 10 Jan |
+| 2 | The Prince Who Slapped His Thigh | Maitreya → Duryodhana | 80.1 / 84.7 s | HI Wed 13 · EN Thu 14 Jan |
+| 3 | The Mother Who Drowned Her Sons | Vasishtha → the Vasus | 82.9 / 85.0 s | HI Sat 16 · EN Sun 17 Jan |
+| 4 | The Son Who Shot Arjuna | the Vasus → Arjuna | 84.7 / 94.3 s | HI Wed 20 · EN Thu 21 Jan |
+| 5 | The King Who Borrowed His Son's Youth (finale) | Shukracharya → Yayati | 75.9 / 84.6 s | HI Sat 23 · EN Sun 24 Jan |
+
+Each episode's last line promises the next; the finale closes the season. All five still need the owner's phone check, Hindi listen, read-aloud and research check before posting.
