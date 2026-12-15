@@ -399,8 +399,8 @@
         {
           "type": "glow",
           "x": 0.5,
-          "y": 0.52,
-          "r": 0.24,
+          "y": 0.56,
+          "r": 0.3,
           "color": "#E8B53A",
           "pulse": true
         }
@@ -410,8 +410,8 @@
         {
           "id": "three-lamps",
           "x": 0.5,
-          "y": 0.58,
-          "scale": 1.5,
+          "y": 0.5,
+          "scale": 2.0,
           "action": "idle"
         }
       ],
@@ -1154,8 +1154,8 @@
         },
         {
           "onWord": {
-            "en": "Kurus",
-            "hi": "कुरु"
+            "en": "Puru",
+            "hi": "पुरु"
           },
           "do": "hard-cut-to",
           "target": "s11c"
@@ -1329,28 +1329,36 @@
       "cues": [
         {
           "onWord": {
-            "en": "Season",
-            "hi": "सीज़न"
+            "en": "Shraap",
+            "hi": "शाप"
           },
           "do": "stamp-next",
-          "target": "shaap-stamp"
+          "target": "shaap-stamp",
+          "nth": {
+            "en": 1,
+            "hi": 2
+          }
         }
       ],
       "sfx": [
         {
           "id": "stamp-thud",
           "onWord": {
-            "en": "Season",
-            "hi": "सीज़न"
+            "en": "Shraap",
+            "hi": "शाप"
           },
           "volume": 0.9,
-          "offset": 0
+          "offset": 0,
+          "nth": {
+            "en": 1,
+            "hi": 2
+          }
         }
       ],
       "overlay": "folk-art-border",
       "music": 1.2,
       "transition": "cut-to-black",
-      "notes": "The finale: the whole vine; the season stamp lands on \"Season\"."
+      "notes": "The finale: the whole vine; the season stamp lands on \"Shraap\" (Hindi: the second शाप)."
     }
   ],
   "assets": {

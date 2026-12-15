@@ -39,7 +39,7 @@ export const Sound: React.FC<{ spec: EpisodeSpec; tl: Timeline; lang: Lang; fps:
         const f = MANIFEST.sfx[o.id];
         if (!f) continue; // not generated yet: a note only
         const r = o;
-        const t0 = o.onWord ? cueTime(seg, { onWord: o.onWord, do: 'sfx' }, lang) : seg.start + (o.at ?? 0);
+        const t0 = o.onWord ? cueTime(seg, { onWord: o.onWord, nth: o.nth, do: 'sfx' }, lang) : seg.start + (o.at ?? 0);
         list.push({ key: `${seg.scene.id}-${i}-${r.id}`, file: f.file, t: Math.max(0, t0 + (o.offset ?? 0)), volume: base * (o.volume ?? 1) });
       }
     });

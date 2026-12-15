@@ -29,7 +29,7 @@ Everything the renderer understands. If a storyboard needs something not listed 
 | `cues[]` | `{ onWord: {en, hi}, nth?: {en, hi}, do, target? }`: fires on the first narration word **containing** `onWord` (each language separately, so check that both words exist); `nth` picks a later occurrence. In an insert shot it's matched against the words spoken while that shot is up |
 | `transition` | how this scene hands over to the next (below) |
 | `fixedDurationSec` | only for scenes with no narration that aren't insert shots (the series sting) |
-| `sfx[]` | sound effects: `{ id, onWord?: {en, hi}, at?, offset?, volume? }`. Plays `assets/sfx/<id>.mp3` on the first narration word containing `onWord` (each language), else `at` seconds after the scene starts; `offset` nudges it. A plain string is a note until that file exists |
+| `sfx[]` | sound effects: `{ id, onWord?: {en, hi}, at?, offset?, volume? }`. Plays `assets/sfx/<id>.mp3` on the first narration word containing `onWord` (each language; `nth: {en, hi}` picks a later one, as for cues), else `at` seconds after the scene starts; `offset` nudges it. A plain string is a note until that file exists |
 | `music` | this scene's music level, 0–1+ (default 1), eased over 0.5 s across the cut (e.g. `0.15` for a silence beat, `1.3` for a climax swell) |
 | `notes` | for humans; not rendered |
 

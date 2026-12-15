@@ -89,7 +89,7 @@ scenes = [sting,
    text=tag('Shukracharya', 'शुक्राचार्य', "his wife's father", 'उनके ससुर'), cam=zoom(1.0, 1.05, [0.5, 0.45]),
    notes='The sage, a finger raised: "never call her to your bed" (1.76.34).'),
  # 3 he broke it; three sons
- S('s03', 3, SF, variant='night', light='night', narr=N(3), fx=[stars(18), glow(0.5, 0.52, 0.24, GOLD)], props=[P('three-lamps', 0.5, 0.58, 1.5, 'idle')],
+ S('s03', 3, SF, variant='night', light='night', narr=N(3), fx=[stars(18), glow(0.5, 0.56, 0.3, GOLD)], props=[P('three-lamps', 0.5, 0.50, 2.0, 'idle')],
    cam=zoom(1.0, 1.05, [0.5, 0.6]), music=0.6, notes='A garden at night; three small lamps glowing: the three sons (1.77.26, 1.78.10). NEW prop. Never figures in bed.'),
  # 4 his wife runs to her father; the curse
  S('s04', 4, HM, variant='dusk', light='dusk', narr=N(4), fx=[dust(4)], chars=[C('devayani', 'weeping', 0.30, 0.80, 0.95, action='still'), SK('warning', 0.72, 0.80, 1.0, flip=True)],
@@ -129,7 +129,7 @@ scenes = [sting,
    cam=zoom(1.0, 1.05, [0.5, 0.5]), sfx=[snd('temple-bells', at=0, vol=0.4)], notes='He places the crown on Puru, over his elder brothers (1.80.10-24). NEW poses.'),
  # 11 the two families
  S('s11', 11, PC, narr=N(11), props=[P('two-families-tree', 0.5, 0.46, 1.45, 'idle')], overlay='sepia-folk-frame',
-   cam=zoom(1.0, 1.04, [0.5, 0.45]), cues=[cut('Krishna', 'श्रीकृष्ण', 's11b'), cut('Kurus', 'कुरु', 's11c')],
+   cam=zoom(1.0, 1.04, [0.5, 0.45]), cues=[cut('Krishna', 'श्रीकृष्ण', 's11b'), cut('Puru', 'पुरु', 's11c')],
    notes='A folk family vine splitting in two: Yadu\'s branch, Puru\'s branch (1.80.26-27). NEW prop.'),
  S('s11b', 11, DV, variant='dusk', light='dusk', fx=[dust(4)], chars=[C('krishna', 'standing', 0.5, 0.88, 1.1, action='still', expression='smile')],
    text=tag('the Yadavas', 'यादव', "Krishna's people", 'श्रीकृष्ण का कुल'), cam=zoom(1.0, 1.04, [0.5, 0.45]), notes="Krishna at Dvaraka: Yadu's line."),
@@ -139,8 +139,8 @@ scenes = [sting,
  # 12 the season closes
  S('s12', 12, PC, narr=N(12), props=[P('two-families-tree', 0.5, 0.50, 1.25, 'idle'), STAMP(0.22)], overlay='folk-art-border',
    text={'en': 'CURSED', 'hi': 'शाप', 'style': 'stamp-gold', 'sub': {'en': 'SEASON 2', 'hi': 'सीज़न 2'}}, cam=zoom(1.0, 1.03, move='slow-zoom-out'),
-   cues=[stampcue('Season', 'सीज़न')], sfx=[snd('stamp-thud', 'Season', 'सीज़न', vol=0.9)], transition='cut-to-black', music=1.2,
-   notes='The finale: the whole vine; the season stamp lands on "Season".'),
+   cues=[{**stampcue('Shraap', 'शाप'), 'nth': {'en': 1, 'hi': 2}}], sfx=[{**snd('stamp-thud', 'Shraap', 'शाप', vol=0.9), 'nth': {'en': 1, 'hi': 2}}], transition='cut-to-black', music=1.2,
+   notes='The finale: the whole vine; the season stamp lands on "Shraap" (Hindi: the second शाप).'),
 ]
 
 have = lambda kind, i: os.path.exists(f'{root}/assets/{kind}/{i}.svg')
